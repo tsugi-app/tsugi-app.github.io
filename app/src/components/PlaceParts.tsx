@@ -1,5 +1,6 @@
-import type { CSSProperties } from 'react';
+import { type CSSProperties, useState } from 'react';
 import { track } from '../lib/analytics';
+import { imageUrl } from '../lib/channel';
 import type { PlaceView } from '../lib/content';
 import { activeUpdate, daysLeft, formatDate, isUpdateEnded, type Trip } from '../lib/dates';
 import { toggleSaved, useSaved } from '../lib/storage';
@@ -86,11 +87,14 @@ export function Thumb({
   ended?: boolean;
 }) {
   const tag = place.tags[0];
-  const cls = `thumb thumb--${variant}${place.image ? '' : ' is-placeholder'}${ended ? ' ended' : ''}`;
+  // 이미지를 못 받으면(네트워크·파일 없음) 깨진 그림 대신 자리표시를 그린다.
+  const [broken, setBroken] = useState(false);
+  const image = broken ? undefined : place.image;
+  const cls = `thumb thumb--${variant}${image ? '' : ' is-placeholder'}${ended ? ' ended' : ''}`;
   return (
     <div className={cls} style={typeVars(ended ? 'neutral' : type)}>
-      {place.image ? (
-        <img src={`/images/${place.image.file}`} alt="" loading="lazy" />
+      {image ? (
+        <img src={imageUrl(image.file)} alt="" loading="lazy" onError={() => setBroken(true)} />
       ) : (
         <>
           {/* 취향 이름이 곧 아이콘 이름이다 (Icon.tsx) */}
