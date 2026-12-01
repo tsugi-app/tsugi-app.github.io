@@ -5,9 +5,10 @@ import { Icon } from '../components/Icon';
 import { cardTypeOf, Thumb } from '../components/PlaceParts';
 import { showSnackbar } from '../components/Snackbar';
 import { track } from '../lib/analytics';
-import { googleMapsUrl, openExternal, shareOrCopy, shareUrl, SUPPORTS_KEEP_LINK } from '../lib/channel';
+import { googleMapsUrl, openExternal, shareOrCopy, sharePageUrl, SUPPORTS_CALENDAR, SUPPORTS_KEEP_LINK } from '../lib/channel';
 import { viewOf } from '../lib/content';
 import { todayTokyo } from '../lib/dates';
+import { buildIcs, saveIcs } from '../lib/ics';
 import { go, hrefTo } from '../lib/router';
 import { countNew, encodeKeep, parseKeep } from '../lib/savedLink';
 import { importKeep, setVisitDate, toggleSaved, useSaved } from '../lib/storage';
@@ -39,9 +40,26 @@ export function Saved({ content, query }: Props) {
     // 진입 시 한 번만 센다 (저장 개수가 바뀔 때마다 다시 세지 않는다).
   }, []);
 
+  // 저장 목록 링크는 미리보기가 붙는 정적 페이지(/k/)를 거쳐 #/saved?keep=…로 들어온다 (scripts/build-share.mjs).
+  const keepUrl = (items: SavedItem[]) => `${sharePageUrl('/k/')}?keep=${encodeKeep(items)}`;
   const keepLink = async () => {
-    showSnackbar(await shareOrCopy(shareUrl(`/saved?keep=${encodeKeep(saved)}`), '츠기 — 내 저장 목록'));
+    showSnackbar(await shareOrCopy(keepUrl(saved), '츠기 — 내 저장 목록'));
   };
+  // 같이 갈 사람에게 보낼 때는 장소만 보낸다. 방문 예정일은 내 일정이라 뺀다.
+  const shareList = async () => {
+    const places = saved.map((s) => ({ placeId: s.placeId, savedAt: s.savedAt }));
+    showSnackbar(
+      await shareOrCopy(keepUrl(places), `츠기 — 같이 볼 곳 ${saved.length}곳`, '링크를 복사했어요. 같이 갈 사람에게 보내 보세요.'),
+    );
+  };
+
+  // 받은 링크에 든 곳 중 이 기기에 없는 곳의 이름 (세 곳까지).
+  const have = new Set(saved.map((s) => s.placeId));
+  const newNames = incoming
+    .filter((i) => !have.has(i.placeId))
+    .map((i) => content.places.find((p) => p.id === i.placeId)?.name.ko)
+    .filter((n): n is string => !!n);
+  const NAMES_SHOWN = 3;
 
   return (
     <>
@@ -50,6 +68,14 @@ export function Saved({ content, query }: Props) {
           <h1 className="app-bar-title">
             저장{saved.length > 0 && <span className="meta"> {saved.length}곳</span>}
           </h1>
+        }
+        right={
+          SUPPORTS_KEEP_LINK &&
+          saved.length > 0 && (
+            <button className="icon-btn" aria-label="저장 목록 공유" onClick={shareList}>
+              <Icon name="share" />
+            </button>
+          )
         }
       />
 
@@ -60,8 +86,14 @@ export function Saved({ content, query }: Props) {
             {incomingNew > 0 ? (
               <>
                 <p>
-                  <b>보관 링크에 {incoming.length}곳</b>이 들어 있어요. 이 기기에 없는 {incomingNew}곳을 저장에 더할까요?
+                  <b>링크에 {incoming.length}곳</b>이 들어 있어요. 이 기기에 없는 {incomingNew}곳을 저장에 더할까요?
                 </p>
+                {newNames.length > 0 && (
+                  <p>
+                    {newNames.slice(0, NAMES_SHOWN).join(', ')}
+                    {newNames.length > NAMES_SHOWN && ` 외 ${newNames.length - NAMES_SHOWN}곳`}
+                  </p>
+                )}
                 <div className="callout-actions">
                   <button
                     className="btn btn--sm btn--brand-solid"
@@ -80,7 +112,7 @@ export function Saved({ content, query }: Props) {
               </>
             ) : (
               <>
-                <p>보관 링크의 장소는 이미 모두 저장되어 있어요.</p>
+                <p>링크의 장소는 이미 모두 저장되어 있어요.</p>
                 <div className="callout-actions">
                   <button className="btn btn--sm btn--neutral-outline" onClick={() => go('/saved')}>
                     닫기
@@ -188,6 +220,29 @@ function SavedList({ content, saved, today }: { content: Content; saved: SavedIt
                         >
                           지도 열기
                         </button>
+                        {SUPPORTS_CALENDAR && s.visitDate && (
+                          <button
+                            className="btn btn--sm btn--neutral-weak"
+                            onClick={() => {
+                              const link = sharePageUrl(`/p/${v.place.id}/`);
+                              saveIcs(
+                                `tsugi-${v.place.id}.ics`,
+                                buildIcs({
+                                  uid: `visit-${v.place.id}`,
+                                  date: s.visitDate!,
+                                  title: `${v.place.name.ko} 방문`,
+                                  location: v.place.address ?? v.place.name.ja,
+                                  description: link,
+                                  url: link,
+                                }),
+                              );
+                              track('calendar_added', { placeId: v.place.id, from: 'saved' });
+                              showSnackbar('캘린더 파일을 받았어요. 열어서 일정에 넣어 주세요.');
+                            }}
+                          >
+                            캘린더에 넣기
+                          </button>
+                        )}
                       </div>
                     </div>
                   </div>

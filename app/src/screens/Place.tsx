@@ -1,16 +1,19 @@
-import { type ReactNode, useEffect } from 'react';
+import { type ReactNode, useEffect, useMemo } from 'react';
 import { AdBanner } from '../components/AdBanner';
 import { AppBar } from '../components/AppBar';
 import { Icon, type IconName } from '../components/Icon';
 import { cardTypeOf, dday, SaveButton, Thumb, typeVars } from '../components/PlaceParts';
 import { showSnackbar } from '../components/Snackbar';
 import { track } from '../lib/analytics';
-import { googleMapsUrl, openExternal, sharePlace } from '../lib/channel';
+import { googleMapsUrl, openExternal, sharePageUrl, sharePlace, SUPPORTS_CALENDAR } from '../lib/channel';
 import { type PlaceView, viewOf } from '../lib/content';
 import { daysLeft, formatDate, isUpdateActive, todayTokyo } from '../lib/dates';
+import { distanceLabel, nearby } from '../lib/geo';
+import { buildIcs, saveIcs } from '../lib/ics';
 import { hrefTo } from '../lib/router';
 import {
   areaLabel,
+  cityOf,
   type Content,
   HOOD_LABEL,
   type Media,
@@ -26,6 +29,9 @@ interface Props {
   content: Content;
   id: string;
 }
+
+// 「어떻게 끼워 넣을까」에 보여 줄 근처 장소 수 (짝 장소 포함).
+const NEARBY_SHOWN = 3;
 
 // 상세는 기획안의 5블록 순서를 그대로 따른다. 빈 블록은 숨기지 않고 "확인 중"으로 보인다.
 export function Place({ content, id }: Props) {
@@ -67,6 +73,17 @@ function PlaceDetail({ view, content }: { view: PlaceView; content: Content }) {
   // 끝나지 않은 소식을 시작일 순으로 모두 보여 준다 (예: 지금 전시 + 다음 전시).
   const current = view.updates.filter((u) => isUpdateActive(u, today)).sort((a, b) => a.start.localeCompare(b.start));
   const pair = take?.pairWith ? content.places.find((p) => p.id === take.pairWith) : undefined;
+  // 같은 도시에서 가까운 곳(직선 NEAR_MAX_M 안쪽, 끝난 곳 제외). 편집자가 고른 짝 장소 다음에 놓고, 합쳐 세 곳까지 보여 준다.
+  const { near, more } = useMemo(() => {
+    const others = content.places
+      .filter((p) => p.id !== place.id && p.id !== pair?.id && cityOf(p) === cityOf(place))
+      .map((p) => viewOf(content, p.id)!)
+      .map((v) => ({ ...cardTypeOf(v, today), place: v.place, geo: v.place.geo }))
+      .filter((x) => !x.ended);
+    const all = nearby(others, place.geo);
+    const shown = all.slice(0, pair ? NEARBY_SHOWN - 1 : NEARBY_SHOWN);
+    return { near: shown, more: all.length > shown.length };
+  }, [content, place, pair, today]);
 
   const share = async () => {
     showSnackbar(await sharePlace(place.id, `${place.name.ko} — 츠기`));
@@ -76,6 +93,27 @@ function PlaceDetail({ view, content }: { view: PlaceView; content: Content }) {
     if (u.start > today) return '시작 전';
     const n = daysLeft(u, today);
     return n === null ? null : dday(n);
+  };
+
+  // 끝나는 날이 정해진 소식 중 가장 먼저 끝나는 것. 그 마지막 날을 캘린더 파일로 내려받을 수 있다(웹만).
+  const closing = SUPPORTS_CALENDAR
+    ? current.filter((u) => u.end).sort((a, b) => a.end!.localeCompare(b.end!))[0]
+    : undefined;
+  const addLastDay = (u: Update) => {
+    const link = sharePageUrl(`/p/${place.id}/`);
+    saveIcs(
+      `tsugi-${place.id}.ics`,
+      buildIcs({
+        uid: `${u.id}-last`,
+        date: u.end!,
+        title: `${place.name.ko} ${TYPE_LABEL[u.type]} 마지막 날`,
+        location: place.address ?? place.name.ja,
+        description: [u.note, link].filter(Boolean).join('\n'),
+        url: link,
+      }),
+    );
+    track('calendar_added', { placeId: place.id, from: 'detail' });
+    showSnackbar('캘린더 파일을 받았어요. 열어서 일정에 넣어 주세요.');
   };
 
   const when =
@@ -97,6 +135,12 @@ function PlaceDetail({ view, content }: { view: PlaceView; content: Content }) {
           ))}
         </ul>
         {take?.evergreen && <p className="block-note">소식이 끝난 뒤에도 갈 수 있어요.</p>}
+        {closing && (
+          <button className="btn btn--sm btn--neutral-weak block-action" onClick={() => addLastDay(closing)}>
+            <Icon name="calendar" size={16} />
+            마지막 날({formatDate(closing.end!)}) 캘린더에 넣기
+          </button>
+        )}
       </>
     ) : take?.evergreen ? (
       '상시 방문할 수 있어요'
@@ -166,15 +210,37 @@ function PlaceDetail({ view, content }: { view: PlaceView; content: Content }) {
         <Block title="언제 갈 수 있을까">{when}</Block>
         <Block title="무엇이 다를까">{take?.differsFrom}</Block>
         <Block title="어떻게 끼워 넣을까">
-          {pair && (
-            <a className="pair-link" href={hrefTo(`/p/${pair.id}`)}>
-              <Thumb place={pair} type="editorial" variant="mini" />
-              <span className="pair-link-text">
-                <span className="meta">근처 한 곳 · {HOOD_LABEL[pair.hood]}</span>
-                <b>{pair.name.ko}</b>
-              </span>
-              <Icon name="forward" size={20} />
-            </a>
+          {(pair || near.length > 0) && (
+            <div className="pair-list">
+              {pair && (
+                <a className="pair-link" href={hrefTo(`/p/${pair.id}`)}>
+                  <Thumb place={pair} type="editorial" variant="mini" />
+                  <span className="pair-link-text">
+                    <span className="meta">근처 한 곳 · {HOOD_LABEL[pair.hood]}</span>
+                    <b>{pair.name.ko}</b>
+                  </span>
+                  <Icon name="forward" size={20} />
+                </a>
+              )}
+              {near.map(({ item }) => (
+                <a key={item.place.id} className="pair-link" href={hrefTo(`/p/${item.place.id}`)}>
+                  <Thumb place={item.place} type={item.type} variant="mini" />
+                  <span className="pair-link-text">
+                    <span className="meta">
+                      {distanceLabel(place.geo, item.place.geo)} · {HOOD_LABEL[item.place.hood]}
+                    </span>
+                    <b>{item.place.name.ko}</b>
+                  </span>
+                  <Icon name="forward" size={20} />
+                </a>
+              ))}
+              {more && (
+                // 발견 화면 맨 위의 「○○ 근처」 칩부터 보이게 올려 두고 넘어간다.
+                <a className="btn btn--sm btn--neutral-weak" href={hrefTo(`/?near=${place.id}`)} onClick={() => window.scrollTo(0, 0)}>
+                  이 근처 더 보기
+                </a>
+              )}
+            </div>
           )}
         </Block>
         {place.media && place.media.length > 0 && <MediaBlock place={place} media={place.media} />}

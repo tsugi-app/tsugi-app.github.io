@@ -52,6 +52,17 @@ export function daysLeft(u: Update, today: string): number | null {
   return Math.round(ms / 86_400_000);
 }
 
+// 「곧 끝나요」로 묶는 남은 날 수.
+export const SOON_DAYS = 7;
+
+// 곧 끝나는 소식인가. 종료일이 정해져 있고 이미 시작한 소식만 본다.
+// 여행 기간이 있으면 그 기간 안에 끝나는 소식, 없으면 오늘부터 SOON_DAYS일 안에 끝나는 소식.
+export function endsSoon(u: Update, today: string, trip?: Trip): boolean {
+  if (!u.end) return false;
+  if (trip) return u.start <= trip.to && u.end >= trip.from && u.end <= trip.to;
+  return u.start <= today && u.end >= today && u.end <= addDays(today, SOON_DAYS);
+}
+
 export function formatDate(d: string): string {
   const [, m, day] = d.split('-');
   return `${Number(m)}.${Number(day)}`;

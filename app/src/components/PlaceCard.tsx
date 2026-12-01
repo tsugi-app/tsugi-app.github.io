@@ -10,10 +10,12 @@ interface Props {
   today: string;
   trip?: Trip;
   pairName?: string;
+  /** 기준 장소에서의 거리 문구 (발견의 「○○ 근처」). */
+  distance?: string;
 }
 
 // 장소 리스트 아이템 — docs/DESIGN.md §2.1
-export function PlaceCard({ view, today, trip, pairName }: Props) {
+export function PlaceCard({ view, today, trip, pairName, distance }: Props) {
   const { place, take } = view;
   const { type, ended, update } = cardTypeOf(view, today, trip);
 
@@ -30,7 +32,10 @@ export function PlaceCard({ view, today, trip, pairName }: Props) {
         <div className="place-item-meta-top">
           <TypeBadge type={type} update={update} today={today} ended={ended} />
           {ended && <span className="badge badge--neutral">종료됨</span>}
-          <span>{HOOD_LABEL[place.hood]}</span>
+          <span>
+            {HOOD_LABEL[place.hood]}
+            {distance && ` · ${distance}`}
+          </span>
         </div>
         <h3 className="place-name">{place.name.ko}</h3>
         {place.name.ja && <p className="place-name-ja ja">{place.name.ja}</p>}

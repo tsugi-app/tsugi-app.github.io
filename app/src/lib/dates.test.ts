@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { activeUpdate, addDays, addMonths, daysLeft, formatYmd, isUpdateActive, isUpdateEnded, monthGrid } from './dates';
+import { activeUpdate, addDays, addMonths, daysLeft, endsSoon, formatYmd, isUpdateActive, isUpdateEnded, monthGrid } from './dates';
 import type { Update } from './types';
 
 const base: Update = {
@@ -69,5 +69,23 @@ describe('activeUpdate', () => {
     expect(activeUpdate([next, now], '2026-11-10')?.id).toBe('z-now');
     expect(activeUpdate([next, now], '2026-11-24')?.id).toBe('a-next');
     expect(activeUpdate([next, now], '2027-01-12')).toBeUndefined();
+  });
+});
+
+describe('endsSoon', () => {
+  it('오늘부터 7일 안에 끝나는 진행 중 소식', () => {
+    expect(endsSoon(base, '2026-12-07')).toBe(true); // D-7
+    expect(endsSoon(base, '2026-12-14')).toBe(true); // D-DAY
+    expect(endsSoon(base, '2026-12-06')).toBe(false); // D-8
+    expect(endsSoon(base, '2026-12-15')).toBe(false); // 끝남
+  });
+  it('시작 전이거나 종료일이 없으면 아니다', () => {
+    expect(endsSoon({ ...base, start: '2026-12-10' }, '2026-12-08')).toBe(false);
+    expect(endsSoon({ ...base, type: 'new', end: undefined }, '2026-12-10')).toBe(false);
+  });
+  it('여행 기간이 있으면 그 기간 안에 끝나는 소식', () => {
+    expect(endsSoon(base, '2026-11-07', { from: '2026-12-10', to: '2026-12-16' })).toBe(true);
+    expect(endsSoon(base, '2026-11-07', { from: '2026-12-10', to: '2026-12-13' })).toBe(false); // 여행 뒤에 끝남
+    expect(endsSoon(base, '2026-11-07', { from: '2026-12-15', to: '2026-12-20' })).toBe(false); // 여행 전에 끝남
   });
 });

@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 
 // GitHub Pages에는 서버 리라이트가 없어 해시 라우팅을 쓴다.
-//   #/                    발견
+//   #/                    발견 (?city=…&hood=…&tag=… 필터, ?near=<placeId> 그 장소 근처, ?from=…&to=… 여행 날짜)
 //   #/p/<placeId>         장소 상세
 //   #/map                 지도 (?city=…&hood=… 도시·동네, ?view=list 목록 보기)
-//   #/saved               저장 (?keep=… 이면 보관 링크 불러오기)
+//   #/saved               저장 (?keep=… 이면 받은 링크 불러오기. 링크는 /k/?keep=… 정적 페이지를 거쳐 들어온다)
 //   #/settings            설정 (화면 테마·이용 통계)
 //   #/privacy             개인정보 처리방침
 export type Route =

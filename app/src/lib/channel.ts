@@ -22,6 +22,9 @@ export const SHOW_IN_APP_BACK = CHANNEL === 'web';
 // 앱인토스 SDK 3.1 이상은 localStorage를 미니앱 origin(<appName>.apps.tossmini.com)에 유지한다.
 export const SUPPORTS_KEEP_LINK = CHANNEL === 'web';
 
+// 캘린더 파일(.ics) 내려받기는 웹만. 토스 미니앱 안에서는 파일을 내려받아 다른 앱으로 넘길 수 없다.
+export const SUPPORTS_CALENDAR = CHANNEL === 'web';
+
 export const TOSS_APP_NAME = 'tsugi';
 
 // 인앱 광고(배너)는 토스 채널만. 웹에는 광고를 넣지 않는다.
@@ -92,20 +95,18 @@ export function imageUrl(file: string): string {
   return CHANNEL === 'toss' ? `${WEB_BASE_URL}/images/${file}` : `/images/${file}`;
 }
 
-// 공유·보관 링크는 언제나 웹 주소로 만든다 (토스 안에서 만든 링크도 브라우저에서 열려야 한다).
-export function shareUrl(hashPath: string): string {
-  const base = CHANNEL === 'toss' ? WEB_BASE_URL : `${window.location.origin}${window.location.pathname.replace(/\/$/, '')}`;
-  return `${base}/#${hashPath}`;
-}
-
 // 장소·주제 공유는 미리보기(OG)가 붙는 정적 페이지 주소로 만든다 (scripts/build-share.mjs가 생성).
-//   /p/<placeId>/ , /c/<도시|동네|취향>/
+//   /p/<placeId>/ , /c/<도시|동네|취향>/ , /k/?keep=… (저장 목록 링크)
 export function sharePageUrl(path: string): string {
   return `${WEB_BASE_URL}${path}`;
 }
 
 // 공유 시트가 있으면 쓰고, 없으면 클립보드에 복사한다. 결과를 사람이 읽을 문장으로 돌려준다.
-export async function shareOrCopy(url: string, title: string): Promise<string> {
+export async function shareOrCopy(
+  url: string,
+  title: string,
+  copied = '링크를 복사했어요. 메모나 카톡 나에게 보내기에 붙여 두세요.',
+): Promise<string> {
   try {
     if (navigator.share) {
       await navigator.share({ title, url });
@@ -116,7 +117,7 @@ export async function shareOrCopy(url: string, title: string): Promise<string> {
   }
   try {
     await navigator.clipboard.writeText(url);
-    return '링크를 복사했어요. 메모나 카톡 나에게 보내기에 붙여 두세요.';
+    return copied;
   } catch {
     window.prompt('아래 링크를 복사해 두세요.', url);
     return '';
