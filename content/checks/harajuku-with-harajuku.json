@@ -1,12 +1,11 @@
 {
   "placeId": "harajuku-with-harajuku",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-01",
   "checkedBy": "claude",
-  "recheckBy": "2026-11-28",
+  "recheckBy": "2026-12-29",
   "uncertain": [
-    "WITH HARAJUKU 공식 NEWS & EVENTS(11/25 기준 첫 페이지)에 아직 게시 없음 — 주최사 보도자료 기준",
-    "무료 제공 수량과 소진 시각",
-    "혼잡하면 입장 제한할 수 있음(보도자료)"
+    "로아커 카페 행사(11/28~29) 종료로 소식 없음 — 화면에서 빠짐",
+    "WITH HARAJUKU 공식 NEWS & EVENTS(12/1, 1~3쪽)에 로아커 행사는 끝까지 게시되지 않았고, 12/1 이후 진행 예정 행사도 없음(최신 게시 11/25)"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000023.000080247.html",

@@ -1,10 +1,11 @@
 {
   "placeId": "shibuya-parco-kankyo-records-kiosk",
-  "checkedAt": "2026-11-09",
+  "checkedAt": "2026-12-01",
   "checkedBy": "claude",
-  "recheckBy": "2026-11-27",
+  "recheckBy": "2026-12-29",
   "uncertain": [
-    "매장 영업시간(파르코 매장 페이지에 없음, 파르코 기본 11:00~21:00)"
+    "매장 영업시간(파르코 매장 페이지에 없음, 파르코 기본 11:00~21:00)",
+    "渋谷PARCO 매장 페이지는 12/1 재확인 때 작업 환경 네트워크에서 막혀 열지 못함 — 영업 중인지는 파르코 보도자료(접속 확인) 기준, 편집자가 직접 열어 볼 곳"
   ],
   "sources": [
     "https://shibuya.parco.jp/shop/detail/?cd=031589",
