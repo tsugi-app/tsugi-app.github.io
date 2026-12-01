@@ -1,7 +1,7 @@
 import { CHANNEL, logTossEvent } from './channel';
 import { getAnalyticsOff } from './storage';
 
-// 기획안의 최소 이벤트 6개. 다른 곳에서 직접 분석 SDK를 부르지 않는다.
+// 기획안의 최소 이벤트 6개에 관련 영상·글 열기, 캘린더에 넣기를 더했다. 다른 곳에서 직접 분석 SDK를 부르지 않는다.
 export type EventName =
   | 'discovery_viewed'
   | 'place_opened'
@@ -9,6 +9,7 @@ export type EventName =
   | 'map_opened'
   | 'source_opened'
   | 'media_opened'
+  | 'calendar_added'
   | 'saved_list_revisited';
 
 type Params = Record<string, string | number | boolean | undefined>;

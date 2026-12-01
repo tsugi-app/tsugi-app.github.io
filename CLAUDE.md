@@ -8,7 +8,7 @@
 - `docs/DESIGN.md` — UI/UX 가이드라인(당근 SEED 기반). 화면·컴포넌트·문구를 바꿀 땐 먼저 이 문서를 따른다.
 - `docs/IMAGES.md` — 장소 대표 이미지(Claude가 그린 SVG) 화풍·팔레트·캔버스·검토 규칙.
 - `content/` — 장소·소식·편집 판단·확인 기록 JSON. 장소 1개 = 파일 1개.
-- `scripts/` — `validate.mjs`(규칙 검사), `build-content.mjs`(→ `app/public/content.json`), `build-share.mjs`(vite build 뒤 `dist/p/<id>/`·`dist/c/<도시|동네|취향>/`에 OG 미리보기 페이지 생성, 웹 채널만). 의존성 없는 Node 스크립트.
+- `scripts/` — `validate.mjs`(규칙 검사), `build-content.mjs`(→ `app/public/content.json`), `build-share.mjs`(vite build 뒤 `dist/p/<id>/`·`dist/c/<도시|동네|취향>/`·`dist/k/`(저장 목록 링크)에 OG 미리보기 페이지, `dist/m/<YYYY-MM>/<도시|동네>/`에 검색용 월별 랜딩(이번 달부터 3개 달, 앱 CSS를 그대로 건다)과 `sitemap.xml` 생성, 웹 채널만), `build-feed.mjs`(→ `dist/feed.xml`·`dist/feed/<도시>.xml` Atom 피드, 항목 날짜는 소식 파일이 처음 커밋된 날이라 배포 워크플로는 `fetch-depth: 0`). 의존성 없는 Node 스크립트. 소식 기간 규칙(`FRESH_DAYS` 등)은 `app/src/lib/dates.ts`와 `scripts/lib.mjs` 두 곳에 있으니 같이 고친다.
 - `.github/workflows/` — `ci.yml`(PR 검사), `deploy-pages.yml`(main → Pages, 매일 03:00 KST 재빌드), `recheck.yml`(매주 월 재확인 이슈), `radar.yml`(10분마다 후보 레이더), `watchdog.yml`(매일: 레이더 24시간 무실행·리포 50일 무활동이면 이슈).
 
 ## 후보 레이더
@@ -23,10 +23,12 @@
 - 콘텐츠의 날짜·가격·예약 조건을 출처 없이 채우지 않는다. 모르면 비우고 `checks/*.json`의 `uncertain`에 적는다.
 - 컴포넌트에 색 코드를 직접 쓰지 않는다. 색·글꼴·간격·모서리는 `app/src/styles/tokens.css`에서만, 컴포넌트는 `--color-*` 시맨틱 토큰만 쓴다. 아이콘은 `components/Icon.tsx`의 인라인 SVG.
 - 분석 호출은 `lib/analytics.ts`의 `track()`을 통해서만. 웹은 PostHog Cloud 수집 API에 직접 POST한다(SDK 없음, 쿠키 없음). 토스 채널은 앱인토스 콘솔 핵심 지표(활성: 7일 이후 재방문, 전환: 장소 저장·지도 열기)를 위해 `place_saved`·`map_opened`만 토스 SDK `Analytics.log`에도 보낸다(`lib/analytics.ts`의 `TOSS_EVENTS`, 2026-11-25 사용자 결정). 이벤트·속성이나 기기 저장 항목을 바꾸면 `screens/Privacy.tsx`(`#/privacy`)의 처리방침과 시행일도 같이 고친다. 채널 분기는 `lib/channel.ts`와 `lib/analytics.ts` 두 곳에서만.
+- 캘린더 파일(.ics) 내려받기와 저장 목록 공유 링크는 웹만(`lib/channel.ts`의 `SUPPORTS_CALENDAR`·`SUPPORTS_KEEP_LINK`). 토스 미니앱은 파일을 내려받아 다른 앱으로 넘길 수 없고, 웹 주소로 내보내지 않는다.
+- 거리는 직선 거리만 쓴다(`lib/geo.ts`). 도보·이동 시간은 출처가 없어 쓰지 않는다.
 - 다크 모드는 웹만. 기본은 기기 설정을 따르고, 설정 화면(`#/settings`)에서 시스템·라이트·다크를 고를 수 있다(`lib/storage.ts`의 `tsugi:theme`). 앱인토스는 다크 모드를 지원하지 않아 라이트로 고정하고 설정의 테마 항목을 숨긴다(`lib/channel.ts`의 `SUPPORTS_THEME`·`applyColorMode`). 다크 색 값은 `tokens.css`의 `[data-theme='dark']` 블록에만 쓴다.
 
 ## 검사
-모든 PR은 `cd app && npm run validate && npm test && npm run build`와 `node --test scripts/*.test.mjs`가 통과해야 한다. 단위 테스트는 날짜 필터·만료·저장(보관 링크 포함) 로직과 레이더·감시 판정 규칙에만 쓴다.
+모든 PR은 `cd app && npm run validate && npm test && npm run build`와 `node --test scripts/*.test.mjs`가 통과해야 한다. 단위 테스트는 날짜 필터·만료·저장(보관 링크 포함) 로직(앱 `lib/dates.ts`, 스크립트 `scripts/lib.mjs`)과 레이더·감시 판정 규칙에만 쓴다.
 
 ## 콘텐츠 규칙 (scripts/validate.mjs가 강제)
 - place마다 check(확인일)가 있어야 발행된다. 없으면 빌드 실패.

@@ -7,9 +7,10 @@ import { cardTypeOf } from '../components/PlaceParts';
 import { TripDates } from '../components/TripDates';
 import { track } from '../lib/analytics';
 import { areaFilter, type PlaceView, viewOf } from '../lib/content';
-import { todayTokyo, type Trip } from '../lib/dates';
+import { effectiveEnd, endsSoon, todayTokyo, type Trip } from '../lib/dates';
+import { distanceLabel, distanceM, NEAR_MAX_M } from '../lib/geo';
 import { go, hrefTo } from '../lib/router';
-import { CITY_LABEL, type Content, HOOD_LABEL, type Tag, TAG_LABEL } from '../lib/types';
+import { CITY_LABEL, cityOf, type Content, HOOD_LABEL, type Tag, TAG_LABEL } from '../lib/types';
 
 interface Props {
   content: Content;
@@ -18,7 +19,8 @@ interface Props {
 
 const AD_AFTER = 5;
 
-// 필터 상태는 URL(#/?city=&hood=&tag=&from=&to=&c=)에만 있다. 진입 링크가 곧 필터다.
+// 필터 상태는 URL(#/?city=&hood=&tag=&near=&from=&to=&c=)에만 있다. 진입 링크가 곧 필터다.
+// near=<placeId>는 「○○ 근처」: 그 장소에서 직선 NEAR_MAX_M 안쪽만 가까운 순으로 보여 주고, 도시·동네 칩 대신 기준 칩 하나를 둔다.
 export function Discover({ content, query }: Props) {
   const today = todayTokyo();
   const area = useMemo(() => areaFilter(content.places, query), [content, query]);
@@ -27,23 +29,50 @@ export function Discover({ content, query }: Props) {
   const from = query.get('from');
   const to = query.get('to');
   const trip = useMemo<Trip | undefined>(() => (from && to ? { from, to } : undefined), [from, to]);
+  const nearId = query.get('near');
+  const anchor = useMemo(() => (nearId ? content.places.find((p) => p.id === nearId) : undefined), [content, nearId]);
 
   useEffect(() => {
-    track('discovery_viewed', { city: city || undefined, hood: hood || undefined, tag: tag || undefined, hasTrip: !!trip });
-  }, [city, hood, tag, trip]);
+    track('discovery_viewed', {
+      city: city || undefined,
+      hood: hood || undefined,
+      tag: tag || undefined,
+      hasTrip: !!trip,
+      hasNear: !!anchor,
+    });
+  }, [city, hood, tag, trip, anchor]);
 
-  // 끝난 소식만 남은 곳은 빼고, 살아 있는 소식이 있으면 "새 소식", 없으면 "편집 추천"으로 나눈다.
-  const { fresh, editorial } = useMemo(() => {
+  // 끝난 소식만 남은 곳은 빼고, 살아 있는 소식이 있으면 "새 소식"(그중 곧 끝나는 것은 따로), 없으면 "편집 추천"으로 나눈다.
+  const { soon, fresh, editorial, distance } = useMemo(() => {
+    const soon: PlaceView[] = [];
     const fresh: PlaceView[] = [];
     const editorial: PlaceView[] = [];
+    const meters = new Map<string, number>();
+    const end = new Map<string, string>();
     for (const p of content.places) {
-      if (!area.match(p) || (tag && !p.tags.includes(tag))) continue;
+      if (tag && !p.tags.includes(tag)) continue;
+      if (anchor) {
+        if (p.id === anchor.id || cityOf(p) !== cityOf(anchor)) continue;
+        const m = distanceM(anchor.geo, p.geo);
+        if (m > NEAR_MAX_M) continue;
+        meters.set(p.id, m);
+      } else if (!area.match(p)) continue;
       const v = viewOf(content, p.id)!;
       const card = cardTypeOf(v, today, trip);
-      if (!card.ended) (card.update ? fresh : editorial).push(v);
+      if (card.ended) continue;
+      if (!card.update) editorial.push(v);
+      else if (endsSoon(card.update, today, trip)) {
+        end.set(p.id, effectiveEnd(card.update));
+        soon.push(v);
+      } else fresh.push(v);
     }
-    return { fresh, editorial };
-  }, [content, area, tag, today, trip]);
+    // 기준 장소가 있으면 가까운 순, 없으면 곧 끝나는 묶음만 먼저 끝나는 순.
+    const byNear = (a: PlaceView, b: PlaceView) => meters.get(a.place.id)! - meters.get(b.place.id)!;
+    if (anchor) for (const l of [soon, fresh, editorial]) l.sort(byNear);
+    else soon.sort((a, b) => end.get(a.place.id)!.localeCompare(end.get(b.place.id)!));
+    const distance = (v: PlaceView) => (anchor ? distanceLabel(anchor.geo, v.place.geo) : undefined);
+    return { soon, fresh, editorial, distance };
+  }, [content, area, tag, today, trip, anchor]);
 
   const setParams = (patch: Record<string, string>) => {
     const q = new URLSearchParams(query);
@@ -58,15 +87,15 @@ export function Discover({ content, query }: Props) {
   const pairName = (v: PlaceView) =>
     v.take?.pairWith ? content.places.find((p) => p.id === v.take!.pairWith)?.name.ko : undefined;
 
-  // 배너는 다섯 번째 카드 뒤에 한 번만 — 새 소식이 다섯 곳 이상이면 거기, 아니면 편집 추천에 (토스 채널만, components/AdBanner.tsx).
-  const list = (items: PlaceView[], withAd = false) => (
+  // 배너는 목록 전체에서 다섯 번째 카드 뒤에 한 번만 (토스 채널만, components/AdBanner.tsx). 카드가 다섯 곳보다 적으면 없다.
+  const list = (items: PlaceView[], offset: number) => (
     <ul className="place-list">
       {items.map((v, i) => (
         <Fragment key={v.place.id}>
           <li>
-            <PlaceCard view={v} today={today} trip={trip} pairName={pairName(v)} />
+            <PlaceCard view={v} today={today} trip={trip} pairName={pairName(v)} distance={distance(v)} />
           </li>
-          {withAd && i === AD_AFTER - 1 && (
+          {offset + i === AD_AFTER - 1 && (
             <li>
               <AdBanner slot="discover" />
             </li>
@@ -75,6 +104,13 @@ export function Discover({ content, query }: Props) {
       ))}
     </ul>
   );
+
+  const sections = [
+    { key: 'soon', title: trip ? '여행 중에 끝나요' : '곧 끝나요', items: soon },
+    { key: 'fresh', title: trip ? '여행 기간 중 새 소식' : '지금 새 소식', items: fresh },
+    { key: 'editorial', title: '편집 추천', items: editorial },
+  ].filter((x) => x.items.length > 0);
+  const total = sections.reduce((n, x) => n + x.items.length, 0);
 
   return (
     <>
@@ -86,7 +122,15 @@ export function Discover({ content, query }: Props) {
         }
       />
       <section>
-        {area.cities.length > 1 && (
+        {anchor && (
+          <div className="chip-row" role="group" aria-label="기준 장소">
+            <button className="chip" aria-pressed onClick={() => setParam('near', '')}>
+              <Icon name="pin" size={16} />
+              {anchor.name.ko} 근처
+            </button>
+          </div>
+        )}
+        {!anchor && area.cities.length > 1 && (
           <div className="chip-row" role="group" aria-label="도시">
             <button className="chip" aria-pressed={!city} onClick={() => setParams({ city: '', hood: '' })}>
               전체
@@ -103,7 +147,7 @@ export function Discover({ content, query }: Props) {
             ))}
           </div>
         )}
-        {area.hoods.length > 0 && (
+        {!anchor && area.hoods.length > 0 && (
           <div className="chip-row" role="group" aria-label="동네">
             <button className="chip" aria-pressed={!hood} onClick={() => setParams({ city, hood: '' })}>
               {area.cities.length > 1 && city ? `${CITY_LABEL[city]} 전체` : '전체'}
@@ -131,34 +175,28 @@ export function Discover({ content, query }: Props) {
         />
         <div className="divider-band" />
 
-        {fresh.length + editorial.length === 0 && (
+        {total === 0 && (
           <div className="empty">
             <Icon name="discover" size={48} />
-            <p>이 조건엔 아직 후보가 없어요.</p>
-            <button className="btn btn--neutral-weak" onClick={() => setParams({ city: '', hood: '', tag: '' })}>
-              동네·취향 조건 풀기
+            <p>{anchor ? `${anchor.name.ko} 근처엔 아직 후보가 없어요.` : '이 조건엔 아직 후보가 없어요.'}</p>
+            <button className="btn btn--neutral-weak" onClick={() => setParams({ city: '', hood: '', tag: '', near: '' })}>
+              {anchor ? '근처·취향 조건 풀기' : '동네·취향 조건 풀기'}
             </button>
           </div>
         )}
 
-        {fresh.length > 0 && (
-          <>
+        {sections.map((x, i) => (
+          <Fragment key={x.key}>
             <h2 className="list-header">
-              {trip ? '여행 기간 중 새 소식' : '지금 새 소식'}
-              <small>{fresh.length}곳</small>
+              {x.title}
+              <small>{x.items.length}곳</small>
             </h2>
-            {list(fresh, fresh.length >= AD_AFTER)}
-          </>
-        )}
-
-        {editorial.length > 0 && (
-          <>
-            <h2 className="list-header">
-              편집 추천<small>{editorial.length}곳</small>
-            </h2>
-            {list(editorial, fresh.length < AD_AFTER)}
-          </>
-        )}
+            {list(
+              x.items,
+              sections.slice(0, i).reduce((n, y) => n + y.items.length, 0),
+            )}
+          </Fragment>
+        ))}
       </section>
     </>
   );

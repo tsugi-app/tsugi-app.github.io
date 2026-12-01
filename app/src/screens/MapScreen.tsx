@@ -8,7 +8,7 @@ import { track } from '../lib/analytics';
 import { getPosition, googleMapsUrl, openExternal } from '../lib/channel';
 import { areaFilter, type PlaceView, viewOf } from '../lib/content';
 import { todayTokyo } from '../lib/dates';
-import { distanceM, formatDistance } from '../lib/geo';
+import { distanceLabel, distanceM, formatDistance } from '../lib/geo';
 import { go, hrefTo } from '../lib/router';
 import { useSaved } from '../lib/storage';
 import { areaLabel, CITY_LABEL, type Content, HOOD_LABEL, type Hood, TAG_LABEL, TYPE_LABEL, citiesWithPlaces } from '../lib/types';
@@ -366,7 +366,7 @@ function MapCard({
             className="map-card-pair"
             onClick={() => (pairVisible ? onPair(pair.place.id) : go(`/p/${pair.place.id}`))}
           >
-            근처 한 곳 · {pair.place.name.ko} · {pairDistance(place.geo, pair.place.geo)}
+            근처 한 곳 · {pair.place.name.ko} · {distanceLabel(place.geo, pair.place.geo)}
           </button>
         )}
       </div>
@@ -384,12 +384,6 @@ function MapCard({
       </div>
     </article>
   );
-}
-
-// 짝 장소까지 거리. 같은 건물(30m 미만)이면 그렇게 쓴다. 도보 시간은 출처가 없어 쓰지 않는다.
-function pairDistance(a: { lat: number; lng: number }, b: { lat: number; lng: number }): string {
-  const m = distanceM(a, b);
-  return m < 30 ? '같은 건물' : `직선 ${formatDistance(m)}`;
 }
 
 // 목록 보기 — 지도 이전의 동네별 목록 그대로. 여러 도시가 섞이면 제목에 도시를 붙인다.

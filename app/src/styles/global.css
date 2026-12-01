@@ -692,6 +692,9 @@ article > .ad-slot.is-shown {
   line-height: var(--lh-t4);
   color: var(--color-fg-neutral-subtle);
 }
+.block-action {
+  margin-top: var(--x3);
+}
 .when-list {
   list-style: none;
   margin: 0;
@@ -726,6 +729,18 @@ article > .ad-slot.is-shown {
   margin-top: var(--x1);
   border-radius: var(--r2_5);
   background: var(--color-bg-neutral-weak);
+}
+.pair-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--x2);
+}
+.pair-list .pair-link {
+  margin-top: 0;
+}
+.pair-list .btn {
+  align-self: flex-start;
 }
 .pair-link .thumb {
   width: var(--x12);

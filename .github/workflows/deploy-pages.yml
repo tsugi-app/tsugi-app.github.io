@@ -26,6 +26,9 @@ jobs:
         working-directory: app
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 피드(scripts/build-feed.mjs)가 소식 파일이 처음 들어온 날을 git 기록에서 읽는다
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
