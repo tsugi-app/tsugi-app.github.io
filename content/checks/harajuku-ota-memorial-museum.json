@@ -4,12 +4,13 @@
   "checkedBy": "claude",
   "recheckBy": "2026-12-11",
   "uncertain": [
-    "2027년 1월 휴관일(공식 달력에 12월까지만 게시, 11/12 기준)",
-    "오타 기념 미술관 공식 사이트는 12/1 재확인 때 작업 환경 네트워크에서 막혀 열지 못함 — 12/6 회기 종료·12/12 다음 전시 개막은 11/12 확인값, 다음 전시 개막 전에 다시 볼 곳"
+    "2027년 1월 휴관일은 12/1 공식 일정 페이지에도 「あなたの知らない浮世絵師たち」의 12/24~1/5 휴관만 있음",
+    "공식 일정 페이지 주소가 /schedule/로 바뀜(옛 주소는 넘겨 줌). 12/6 회기 종료·12/12 개막·가격은 12/1 공식 페이지와 같음"
   ],
   "sources": [
     "https://www.ukiyoe-ota-muse.jp/exhibition/schedule",
     "https://www.ukiyoe-ota-muse.jp/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.ukiyoe-ota-muse.jp/schedule/"
   ]
 }
