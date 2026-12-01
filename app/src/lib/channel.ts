@@ -86,6 +86,12 @@ export function applyColorMode(pref: ThemePref): void {
 // 빌드 시점에 번들된 content.json보다 새 파일이 Pages에 있으면 그걸 쓴다.
 export const CONTENT_URL = `${WEB_BASE_URL}/content.json`;
 
+// 장소 이미지. 토스 번들엔 빌드 시점 이미지만 들어 있어서, .ait를 올린 뒤 생긴 카드는
+// 번들에 파일이 없다. content.json처럼 Pages에서 받는다.
+export function imageUrl(file: string): string {
+  return CHANNEL === 'toss' ? `${WEB_BASE_URL}/images/${file}` : `/images/${file}`;
+}
+
 // 공유·보관 링크는 언제나 웹 주소로 만든다 (토스 안에서 만든 링크도 브라우저에서 열려야 한다).
 export function shareUrl(hashPath: string): string {
   const base = CHANNEL === 'toss' ? WEB_BASE_URL : `${window.location.origin}${window.location.pathname.replace(/\/$/, '')}`;
