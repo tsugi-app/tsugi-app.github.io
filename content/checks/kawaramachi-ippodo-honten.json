@@ -1,18 +1,21 @@
 {
   "placeId": "kawaramachi-ippodo-honten",
-  "checkedAt": "2026-11-17",
+  "checkedAt": "2026-12-01",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-01",
+  "recheckBy": "2026-12-24",
   "uncertain": [
-    "2026~27 연말연시 영업시간",
-    "다실 메뉴 가격",
-    "10·11월 가격 개정 예고가 있어 테이크아웃 가격이 바뀔 수 있음",
-    "大福茶 메뉴 종료일·수량 표기 없음"
+    "다실 메뉴 가격(新春 말차 말고는 미확인)",
+    "大福茶 다실 메뉴 종료일·수량 표기 없음 — 11/30 新春 말차 공지에는 大福茶 언급 없음",
+    "新春 말차는 「１月上旬頃まで。なくなり次第終了」뿐이라 limited 대신 new로 둠",
+    "연말연시: 12/23·12/31·1/1~3 휴업, 12/24~28·1/4~ 10:00~17:00(다실 L.O. 16:30), 12/9·1/13 정기 휴무(공식 공지 11/25)"
   ],
   "sources": [
     "https://www.ippodo-tea.co.jp/pages/store-kyoto?view=store-detail",
     "https://www.ippodo-tea.co.jp/blogs/news/ajiminohi_202611",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
-    "https://www.ippodo-tea.co.jp/blogs/news/kabokumenu_20261115"
+    "https://www.ippodo-tea.co.jp/blogs/news/kabokumenu_20261115",
+    "https://www.ippodo-tea.co.jp/blogs/news/winter-holiday-2026-2027",
+    "https://www.ippodo-tea.co.jp/blogs/news/ajiminohi_202612",
+    "https://www.ippodo-tea.co.jp/blogs/news/kabokumenu_20261201"
   ]
 }

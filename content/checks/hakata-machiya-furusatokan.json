@@ -1,14 +1,13 @@
 {
   "placeId": "hakata-machiya-furusatokan",
-  "checkedAt": "2026-11-17",
+  "checkedAt": "2026-12-01",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-01",
+  "recheckBy": "2026-12-20",
   "uncertain": [
     "hakatakara 카페·판매 코너 영업시간",
     "무료 동네 투어 시간·집합 장소",
-    "収蔵品展 전시 내용",
-    "11/23 収蔵品展 뒤 다음 전시는 공식 일정에 아직 없음(11/17 기준)",
-    "연말연시 휴관 공식 페이지에 없음"
+    "「博多の正月」 전시 내용·관람료는 예고 공지에 없음 — 입관료(일반 200엔)는 요금 안내 페이지 기준",
+    "연말연시 휴관은 공식 페이지에 없음(휴관일은 매월 넷째 월요일, 공휴일이면 다음 평일)"
   ],
   "sources": [
     "https://hakatamachiya.com/",
@@ -16,6 +15,7 @@
     "https://hakatamachiya.com/access/",
     "https://hakatamachiya.com/facility/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
-    "https://hakatamachiya.com/schedule/"
+    "https://hakatamachiya.com/schedule/",
+    "https://hakatamachiya.com/news/20271201/"
   ]
 }

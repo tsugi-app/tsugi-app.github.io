@@ -1,11 +1,10 @@
 {
   "placeId": "namba-hmv-books-namba",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-01",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-01",
+  "recheckBy": "2026-12-05",
   "uncertain": [
-    "HMV&BOOKS NAMBA 매장 페이지(11/25)에 ART OF MIKU 팝업 게시가 아직 없음 — 주최사(W.creation) 보도자료 기준",
-    "ART OF MIKU 행사 페이지(artofmiku.com/exhibition/pus_hmv2026)는 스크립트로만 그려져 본문을 대조 못 함",
+    "HMV 매장 페이지는 12/1 재확인 때 작업 환경 네트워크에서 막혀 열지 못함 — ART OF MIKU 팝업(11/27~12/6)은 주최사(W.creation) 보도자료 기준(12/1 접속 확인)",
     "caseplay 케이스 말고는 굿즈 품목·가격이 보도자료에 없음, 구매 수량 제한·정리권 여부도 적혀 있지 않음",
     "휴무일은 매장 페이지에 없음(영업시간 11:00~20:00만 게시)",
     "좌표는 難波三丁目8番9号 대표점"
