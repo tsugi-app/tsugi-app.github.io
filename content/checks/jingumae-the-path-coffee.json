@@ -1,10 +1,11 @@
 {
   "placeId": "jingumae-the-path-coffee",
-  "checkedAt": "2026-11-09",
+  "checkedAt": "2026-12-01",
   "checkedBy": "claude",
-  "recheckBy": "2026-11-29",
+  "recheckBy": "2026-12-29",
   "uncertain": [
-    "이벤트 등으로 인한 부정기 휴무일"
+    "이벤트 등으로 인한 부정기 휴무일",
+    "공식 인스타그램은 로그인 없이 게시를 읽지 못함 — 12/1 재확인은 운영사 보도자료(접속 확인) 기준, 연말연시 휴무 미확인"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000116.000023861.html",
