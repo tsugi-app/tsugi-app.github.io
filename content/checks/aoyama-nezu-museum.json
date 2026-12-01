@@ -1,10 +1,11 @@
 {
   "placeId": "aoyama-nezu-museum",
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-01",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-01",
+  "recheckBy": "2026-12-20",
   "uncertain": [
-    "좌표는 번지(6-5) 단위 위치"
+    "좌표는 번지(6-5) 단위 위치",
+    "네즈 미술관 공식 사이트는 12/1 재확인 때 작업 환경 네트워크에서 막혀 열지 못함 — 「彫る漆」(12/5~1/17) 일정·가격은 11/12 확인값, 편집자가 직접 열어 볼 곳"
   ],
   "sources": [
     "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
