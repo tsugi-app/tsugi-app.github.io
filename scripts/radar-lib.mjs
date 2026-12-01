@@ -88,13 +88,24 @@ export const EXCLUDE = [
   'ピラティス', 'Pilates', 'PILATES', 'パーソナルジム', 'フィットネスジム', 'ヨガスタジオ', 'エステサロン', '脱毛サロン',
   // 매장이 아닌 광고 캠페인 (같은 날 오탐: 渋谷区 편의점 충전기 광고 jack)
   'リテールメディア',
+  // 2026-12-01 W46~W49 피드 274건 검토: 학원·미용 시술·노래방·직장인 라운지·강좌·광고 매체·숙박 플랜·사이트 개설
+  '外語学院', '英会話スクール', 'アイブロウ', '眉毛サロン', 'カラオケ', 'ワーカー', '開講', 'FCサミット',
+  'ブランドムービー', '屋内メディア', 'デジタルサイネージ', 'リノベーション', '宿泊プラン', 'ステイプラン', 'STAY PACKAGE', 'Stay Package',
+  'サイトオープン',
 ];
+
+// 소식어처럼 보이지만 새 소식이 아닌 말. 소식어를 찾기 전에 지운다 (「オープン1周年記念」).
+const SIGNAL_MASK = /(?:オープン|開業)\s*[0-9０-９]+\s*周年/g;
 
 // 지역어가 키워드에만 있고 키워드에 그 도시 밖 지명이 있으면 다른 지역 소식이다.
 // (2026-11-09 오탐: 淡路島의 テーマパーク 행사인데 발표사 키워드에 南青山)
-const PLACE_NAMES = ['北海道', '青森', '岩手', '宮城', '秋田', '山形', '福島', '茨城', '栃木', '群馬', '埼玉', '千葉', '東京', '神奈川', '新潟', '富山', '石川', '福井', '山梨', '長野', '岐阜', '静岡', '愛知', '三重', '滋賀', '京都', '大阪', '兵庫', '奈良', '和歌山', '鳥取', '島根', '岡山', '広島', '山口', '徳島', '香川', '愛媛', '高知', '福岡', '佐賀', '長崎', '熊本', '大分', '宮崎', '鹿児島', '沖縄', '淡路島', '横浜', '名古屋', '札幌', '仙台', '神戸'];
+const PLACE_NAMES = ['北海道', '青森', '岩手', '宮城', '秋田', '山形', '福島', '茨城', '栃木', '群馬', '埼玉', '千葉', '東京', '神奈川', '新潟', '富山', '石川', '福井', '山梨', '長野', '岐阜', '静岡', '愛知', '三重', '滋賀', '京都', '大阪', '兵庫', '奈良', '和歌山', '鳥取', '島根', '岡山', '広島', '山口', '徳島', '香川', '愛媛', '高知', '福岡', '佐賀', '長崎', '熊本', '大分', '宮崎', '鹿児島', '沖縄', '淡路島', '横浜', '名古屋', '札幌', '仙台', '神戸', '枚方'];
 const HOME = { tokyo: ['東京'], osaka: ['大阪'], kyoto: ['京都'], fukuoka: ['福岡'], sapporo: ['北海道', '札幌'] };
-const elsewhere = (city) => new RegExp(`(${PLACE_NAMES.filter((n) => !(HOME[city] ?? []).includes(n)).join('|')})`);
+const others = (city) => PLACE_NAMES.filter((n) => !(HOME[city] ?? []).includes(n)).join('|');
+const elsewhere = (city) => new RegExp(`(${others(city)})`);
+// 우리 동네에서 유명한 가게가 다른 지역에 내는 가게 (2026-12-01 검토: 「表参道で人気の…が横浜に」「渋谷で大行列の…が群馬県に初上陸」「【長野県初出店】」)
+const expandsElsewhere = (city) =>
+  new RegExp(`が(?:${others(city)})(?:県|府|市)?(?:エリア)?(?:に|へ|初)|(?:${others(city)})(?:県|府|市)?初(?:出店|上陸)`);
 
 function normalize(text) {
   return text
@@ -186,10 +197,12 @@ export function classify(item) {
   const text = normalize(`${item.title} ${stripCompanyInfo(item.description ?? '')} ${item.keywords ?? ''}`);
   if (EXCLUDE.some((w) => text.includes(w))) return null;
   const area = firstHit(AREA_MASK.reduce((t, w) => t.replaceAll(w, ''), text), AREAS);
-  const signal = firstHit(text, SIGNALS);
+  const signal = firstHit(text.replace(SIGNAL_MASK, ''), SIGNALS);
   if (!area || !signal) return null;
+  const city = LABELS.hood[area[1]].city;
   const body = normalize(`${item.title} ${stripCompanyInfo(item.description ?? '')}`);
-  if (!body.includes(area[0]) && elsewhere(LABELS.hood[area[1]].city).test(item.keywords ?? '')) return null;
+  if (!body.includes(area[0]) && elsewhere(city).test(item.keywords ?? '')) return null;
+  if (expandsElsewhere(city).test(item.title)) return null;
   return { hood: area[1], type: signal[1], area: area[0], signal: signal[0] };
 }
 

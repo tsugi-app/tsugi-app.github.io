@@ -136,3 +136,22 @@ test('댓글에 도시와 동네를 함께 적는다', () => {
   );
   assert.match(body, /오사카 우메다 · 새로 오픈/);
 });
+
+test('4주 피드 검토 오탐: 학원·숙박 플랜·사이트 개설·주년·다른 지역 출점은 거른다 (2026-12-01)', () => {
+  const base = { description: '', link: 'https://prtimes.jp/x', corp: '', date: '' };
+  const at = (title) => classify({ ...base, title })?.hood ?? null;
+  assert.equal(at('ECC外語学院 福岡天神ソラリアステージ校12/1(火)、ソラリアパークサイドビルへ移転オープン'), null);
+  assert.equal(at('メンズ眉毛サロン「M\'sアイブロウ」、九州初の福岡天神店をオープン'), null);
+  assert.equal(at('カラオケBanBan博多駅前店に最新フラッグシップモデルがグランドオープン'), null);
+  assert.equal(at('Cafe & Plants「Nakaniwa」4階に渋谷ワーカーに向けたコミュニティラウンジをオープン！'), null);
+  assert.equal(at('【ホリデイ・イン エクスプレス大阪シティセンター御堂筋】開業5周年記念プラン「5th Anniversary Winter Stay Package」12月7日より期間限定でスタート'), null);
+  assert.equal(at('ニットキャップシアター チケット発売開始＆公式サイトオープン！ロームシアター京都 ノースホールにて上演'), null);
+  assert.equal(at('和真 表参道 オープン1周年記念'), null);
+  assert.equal(at('永田町・表参道で人気のドーナツ専門店「HOCUS POCUS」が横浜に。カヌレと焼き菓子を3日間限定で'), null);
+  assert.equal(at('渋谷で大行列の本格麻辣湯「星星倶楽部」が群馬県に初上陸！11月22日グランドオープン'), null);
+  assert.equal(at('【長野県初出店】表参道の麻辣湯専門店「七宝麻辣湯」が12月11日、善光寺近くに3日間限定で出店'), null);
+  // 다른 지역에서 우리 동네로 오는 가게, 우리 도시 이름은 그대로 후보다
+  assert.equal(at('大阪・羽曳野発「焼肉こじま離れ」が京都へ。京都河原町店、11月21日オープン'), 'kawaramachi');
+  assert.equal(at('成城石井が九州・福岡に“初”出店！博多駅ビルに新店舗'), 'hakata');
+  assert.equal(at('【本日OPEN】新業態『沖縄そば 海と島』が渋谷・宮益坂に誕生！オープン記念に無料券'), 'shibuya');
+});
