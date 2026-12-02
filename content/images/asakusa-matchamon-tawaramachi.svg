@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>asakusa-matchamon-tawaramachi</title>
+<desc>
+모티프: 옆에서 본 두 층으로 나뉜 말차 라테 잔 하나와 옆에 기댄 찻잎 한 장
+근거: take.why "말차 라테 스탠드로 산지와 품종을 따져 고른 싱글 오리진 말차를 써요", take.differsFrom "유기 말차 생산자와 직접 손잡고 재배·수확부터", place.category cafe
+피한 것: 브랜드 로고·컵 디자인, 겨울 한정 메뉴(抹茶ホワイト·ジンジャーほうじ茶ラテ, 기간 한정), 가게 외관
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#ecdfd8"/>
+<ellipse cx="600" cy="714" rx="340" ry="28" fill="#c3d1ec"/>
+<polygon points="400,240 800,240 760,700 440,700" fill="#5873b5" stroke="#5873b5" stroke-width="20" stroke-linejoin="round"/>
+<path d="M417 440 Q508 405 600 440 Q692 475 783 440 L760 700 L440 700 Z" fill="#233c74" stroke="#233c74" stroke-width="20" stroke-linejoin="round"/>
+<rect x="380" y="214" width="440" height="44" rx="14" fill="#233c74"/>
+<line x1="478" y1="300" x2="500" y2="640" stroke="#c3d1ec" stroke-width="26" stroke-linecap="round"/>
+<path d="M820 480 C 790 390 850 290 960 262 C 975 360 925 455 820 480 Z" fill="#c99a2e"/>
+<line x1="834" y1="462" x2="940" y2="290" stroke="#233c74" stroke-width="18" stroke-linecap="round"/>
+</svg>

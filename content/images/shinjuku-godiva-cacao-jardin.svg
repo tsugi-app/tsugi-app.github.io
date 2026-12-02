@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>shinjuku-godiva-cacao-jardin</title>
+<desc>
+모티프: 옆에서 본 주름 종이컵에 담긴 울퉁불퉁한 둥근 견과 초콜릿 하나와 옆의 아몬드 한 알
+근거: take.differsFrom "매장 라이브 키친에서 아몬드와 마카다미아를 넣은 로셰 오 쇼콜라를 내요", place.category cafe
+피한 것: 미나 페르호넨 협업 상자·그림과 그 화풍(실존 작가 화풍·브랜드 고유 패키지), 「猫のヒゲ」(수량 한정), 고디바 로고, 백화점 외관
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e7e3ea"/>
+<ellipse cx="620" cy="718" rx="380" ry="28" fill="#c3d1ec"/>
+<circle cx="450" cy="440" r="80" fill="#233c74"/>
+<circle cx="535" cy="335" r="86" fill="#233c74"/>
+<circle cx="650" cy="305" r="90" fill="#233c74"/>
+<circle cx="752" cy="372" r="80" fill="#233c74"/>
+<circle cx="790" cy="470" r="66" fill="#233c74"/>
+<ellipse cx="610" cy="470" rx="220" ry="160" fill="#233c74"/>
+<circle cx="520" cy="360" r="26" fill="#c3d1ec"/>
+<circle cx="680" cy="330" r="22" fill="#c3d1ec"/>
+<circle cx="610" cy="440" r="26" fill="#c3d1ec"/>
+<circle cx="740" cy="430" r="22" fill="#c3d1ec"/>
+<circle cx="470" cy="480" r="22" fill="#c3d1ec"/>
+<polygon points="390,540 830,540 790,704 430,704" fill="#5873b5" stroke="#5873b5" stroke-width="18" stroke-linejoin="round"/>
+<line x1="480" y1="560" x2="494" y2="690" stroke="#c3d1ec" stroke-width="18" stroke-linecap="round"/>
+<line x1="570" y1="560" x2="576" y2="690" stroke="#c3d1ec" stroke-width="18" stroke-linecap="round"/>
+<line x1="660" y1="560" x2="654" y2="690" stroke="#c3d1ec" stroke-width="18" stroke-linecap="round"/>
+<line x1="750" y1="560" x2="736" y2="690" stroke="#c3d1ec" stroke-width="18" stroke-linecap="round"/>
+<path d="M900 700 C 850 650 880 560 950 530 C 1000 590 980 680 900 700 Z" fill="#c99a2e"/>
+</svg>

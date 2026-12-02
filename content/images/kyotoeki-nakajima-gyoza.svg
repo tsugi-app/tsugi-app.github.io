@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>kyotoeki-nakajima-gyoza</title>
+<desc>
+모티프: 옆에서 본 둥근 접시 위에 나란히 놓인 교자 세 개와 김 한 줄기
+근거: take.why "2019년 교토에서 시작한 교자집", take.differsFrom "교자 전문점에서 넓혀", place.category food
+피한 것: 새 메뉴(구조 파 교자 등, 개점 소식)·중화 요리 개별 메뉴, 가게 로고·간판, 건물 외관
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e8e4d8"/>
+<ellipse cx="600" cy="716" rx="440" ry="30" fill="#c3d1ec"/>
+<ellipse cx="600" cy="646" rx="440" ry="104" fill="#233c74"/>
+<ellipse cx="600" cy="630" rx="372" ry="68" fill="#5873b5"/>
+<rect x="262" y="618" width="676" height="26" rx="12" fill="#c99a2e"/>
+<path d="M262 630 C 262 400 538 400 538 630 Z" fill="#c3d1ec" stroke="#233c74" stroke-width="20" stroke-linejoin="round"/>
+<path d="M662 630 C 662 400 938 400 938 630 Z" fill="#c3d1ec" stroke="#233c74" stroke-width="20" stroke-linejoin="round"/>
+<path d="M462 630 C 462 380 738 380 738 630 Z" fill="#c3d1ec" stroke="#233c74" stroke-width="20" stroke-linejoin="round"/>
+<line x1="350" y1="480" x2="366" y2="528" stroke="#233c74" stroke-width="20" stroke-linecap="round"/>
+<line x1="450" y1="480" x2="434" y2="528" stroke="#233c74" stroke-width="20" stroke-linecap="round"/>
+<line x1="550" y1="462" x2="566" y2="512" stroke="#233c74" stroke-width="20" stroke-linecap="round"/>
+<line x1="650" y1="462" x2="634" y2="512" stroke="#233c74" stroke-width="20" stroke-linecap="round"/>
+<line x1="750" y1="480" x2="766" y2="528" stroke="#233c74" stroke-width="20" stroke-linecap="round"/>
+<line x1="850" y1="480" x2="834" y2="528" stroke="#233c74" stroke-width="20" stroke-linecap="round"/>
+<path d="M600 380 C 560 330 640 280 600 200" fill="none" stroke="#5873b5" stroke-width="24" stroke-linecap="round"/>
+</svg>

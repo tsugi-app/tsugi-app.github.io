@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>asakusa-ekimise-rooftop</title>
+<desc>
+모티프: 정면에서 본 옥상 난간 너머로 멀리 선 가는 탑 하나
+근거: take.why "도부 아사쿠사역과 이어진 에키미세 옥상에서 스카이트리를 보며", place.category mall(건물 요소: 옥상 난간)
+피한 것: 굴 구이·생맥주·사격 노점(기간 한정 겨울 행사), 맥주 상표, 건물 외관과 탑의 사실적 재현
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#ecdfd8"/>
+<circle cx="380" cy="320" r="72" fill="#c99a2e"/>
+<rect x="150" y="450" width="900" height="110" fill="#c3d1ec"/>
+<polygon points="704,560 816,560 776,200 744,200" fill="#5873b5" stroke="#5873b5" stroke-width="16" stroke-linejoin="round"/>
+<rect x="700" y="310" width="120" height="54" rx="12" fill="#5873b5"/>
+<rect x="720" y="232" width="80" height="36" rx="10" fill="#5873b5"/>
+<rect x="749" y="146" width="22" height="70" fill="#5873b5"/>
+<rect x="150" y="520" width="900" height="44" rx="12" fill="#233c74"/>
+<rect x="158" y="550" width="30" height="200" fill="#233c74"/>
+<rect x="265" y="550" width="30" height="200" fill="#233c74"/>
+<rect x="372" y="550" width="30" height="200" fill="#233c74"/>
+<rect x="479" y="550" width="30" height="200" fill="#233c74"/>
+<rect x="586" y="550" width="30" height="200" fill="#233c74"/>
+<rect x="693" y="550" width="30" height="200" fill="#233c74"/>
+<rect x="800" y="550" width="30" height="200" fill="#233c74"/>
+<rect x="907" y="550" width="30" height="200" fill="#233c74"/>
+<rect x="1014" y="550" width="30" height="200" fill="#233c74"/>
+<rect x="150" y="640" width="900" height="30" fill="#233c74"/>
+<rect x="120" y="740" width="960" height="30" fill="#5873b5"/>
+</svg>
