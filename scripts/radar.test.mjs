@@ -133,7 +133,7 @@ test('넓힌 동네(신주쿠·긴자·아사쿠사·아라시야마·교토역)
   const base = { description: '', link: 'https://prtimes.jp/n', corp: '', date: '' };
   const at = (title) => classify({ ...base, title })?.hood ?? null;
   assert.equal(at('ルミネ新宿に期間限定ショップが登場'), 'shinjuku');
-  assert.equal(at('伊勢丹新宿店でポップアップを開催'), 'shinjuku');
+  assert.equal(at('ルミネエストでポップアップを開催'), 'shinjuku');
   assert.equal(at('GINZA SIXに新店舗がオープン'), 'ginza');
   assert.equal(at('洋菓子ブランドが銀座店をリニューアル'), 'ginza');
   assert.equal(at('浅草に和カフェがオープン'), 'asakusa');
@@ -154,6 +154,22 @@ test('넓힌 동네(신주쿠·긴자·아사쿠사·아라시야마·교토역)
   assert.equal(at('博多阪急でポップアップを開催'), 'hakata');
   assert.equal(at('狸小路に立ち飲み店がオープン'), 'odori');
   assert.equal(at('COCONO SUSUKINOに新店舗がオープン'), 'susukino');
+});
+
+test('일주일 검토: 신주쿠 매장 이름·긴자 조사 표기를 잡고, 이세탄 팝업·다른 도시 출점은 거른다 (2026-12-02)', () => {
+  const base = { description: '', link: 'https://prtimes.jp/r', corp: '', date: '' };
+  const at = (title) => classify({ ...base, title })?.hood ?? null;
+  assert.equal(at('冬季限定「SNOWS」新宿エリア初出店、12月11日(金)～ 京王百貨店 新宿店でPOP UP STOREを開催'), 'shinjuku');
+  assert.equal(at('『虚無かわいいアデリーペンギン』POPUP SHOP が12月15日(火)より紀伊國屋書店新宿本店にて開催決定！'), 'shinjuku');
+  assert.equal(at('【FURFUR】新宿ルミネ2店にて20周年を記念した期間限定POP UP STOREを開催！'), 'shinjuku');
+  assert.equal(at('宝石専門店KARATZのポップアップストア、銀座で開催'), 'ginza');
+  assert.equal(at('銀座に志かわが期間限定の食パンを発売'), null);
+  // 이세탄 신주쿠점: 팝업은 거르고 새 매장은 남긴다
+  assert.equal(at('伊勢丹新宿店でHoliday POP UP SHOPオープン'), null);
+  assert.equal(at('フランス・リールの老舗パティスリー「MÉERT（メール）」が伊勢丹新宿店に12/2オープン'), 'shinjuku');
+  // 긴자 본점 이름을 단 가게가 오사카에 여는 행사
+  assert.equal(at('【大阪・あべのハルカス期間限定出店】会津の老舗が手掛ける新しい祈りのかたち「厨子屋 銀座本店」'), null);
+  assert.equal(at('京都の老舗が銀座店をオープン'), 'ginza');
 });
 
 test('댓글에 도시와 동네를 함께 적는다', () => {

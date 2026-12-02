@@ -34,6 +34,11 @@ export const AREAS = [
   ['新宿ミロード', 'shinjuku'],
   ['新宿サザンテラス', 'shinjuku'],
   ['東急歌舞伎町タワー', 'shinjuku'],
+  ['新宿ルミネ', 'shinjuku'],
+  ['新宿地下ラーメン', 'shinjuku'],
+  // 매장 이름 꼴(「京王百貨店 新宿店」「紀伊國屋書店新宿本店」)은 시설 이름 뒤에 둔다 (2026-12-02 일주일 검토 누락)
+  ['新宿本店', 'shinjuku'],
+  ['新宿店', 'shinjuku'],
   // 銀座는 전국 가게·상점가 이름(戸越銀座, 銀座コージーコーナー)에 흔해서 매장·시설 이름으로만
   ['GINZA SIX', 'ginza'],
   ['銀座三越', 'ginza'],
@@ -46,6 +51,9 @@ export const AREAS = [
   ['銀座駅', 'ginza'],
   ['銀座本店', 'ginza'],
   ['銀座店', 'ginza'],
+  // 「銀座で開催」「銀座にオープン」 (銀座に志かわ는 전국 식빵 가게 — AREA_MASK)
+  ['銀座で', 'ginza'],
+  ['銀座に', 'ginza'],
   // 蔵前은 아사쿠사에서 걸어서 이어지는 동네라 함께 둔다 (浅草橋는 다른 역 — AREA_MASK)
   ['浅草', 'asakusa'],
   ['蔵前', 'asakusa'],
@@ -138,8 +146,8 @@ export const AREAS = [
 
 // 지역어처럼 보이지만 다른 곳인 말. 지역어를 찾기 전에 지운다.
 // 天神橋·天神祭는 오사카, 祇園山笠·博多祇園은 후쿠오카 축제다.
-// 戸越銀座는 시나가와의 상점가, 浅草橋는 아사쿠사와 다른 역, 嵐山町·嵐山渓谷은 사이타마현이다.
-export const AREA_MASK = ['天神橋', '天神祭', '祇園山笠', '博多祇園', '戸越銀座', '浅草橋', '嵐山町', '嵐山渓谷'];
+// 戸越銀座는 시나가와의 상점가, 銀座に志かわ는 전국에 있는 식빵 가게, 浅草橋는 아사쿠사와 다른 역, 嵐山町·嵐山渓谷은 사이타마현이다.
+export const AREA_MASK = ['天神橋', '天神祭', '祇園山笠', '博多祇園', '戸越銀座', '銀座に志かわ', '浅草橋', '嵐山町', '嵐山渓谷'];
 
 // 소식어: 하나라도 있어야 후보. 값은 updates의 type 추정치.
 export const SIGNALS = [
@@ -186,6 +194,14 @@ const elsewhere = (city) => new RegExp(`(${others(city)})`);
 // 우리 동네에서 유명한 가게가 다른 지역에 내는 가게 (2026-12-01 검토: 「表参道で人気の…が横浜に」「渋谷で大行列の…が群馬県に初上陸」「【長野県初出店】」)
 const expandsElsewhere = (city) =>
   new RegExp(`が(?:${others(city)})(?:県|府|市)?(?:エリア)?(?:に|へ|初)|(?:${others(city)})(?:県|府|市)?初(?:出店|上陸)`);
+
+// 브랜드 팝업이 매주 쏟아지는 백화점. 기간 한정 소식은 빼고 새 매장·리뉴얼만 후보로 둔다.
+// (2026-12-02 일주일 검토: 신주쿠 후보 21건 중 14건이 이세탄 신주쿠점 팝업)
+const POPUP_HEAVY = ['伊勢丹新宿', '新宿伊勢丹'];
+
+// 지역어가 매장 이름 꼴(…店)일 때, 그 가게가 다른 도시에 여는 행사 (「【大阪・あべのハルカス期間限定出店】…厨子屋 銀座本店」)
+const awayEvent = (city, area) =>
+  new RegExp(`(?:${others(city)})(?:(?!${area}).){0,16}(?:出店|オープン|OPEN|開催)`);
 
 function normalize(text) {
   return text
@@ -283,6 +299,8 @@ export function classify(item) {
   const body = normalize(`${item.title} ${stripCompanyInfo(item.description ?? '')}`);
   if (!body.includes(area[0]) && elsewhere(city).test(item.keywords ?? '')) return null;
   if (expandsElsewhere(city).test(item.title)) return null;
+  if (POPUP_HEAVY.includes(area[0]) && signal[1] === 'limited') return null;
+  if (area[0].endsWith('店') && awayEvent(city, area[0]).test(normalize(item.title))) return null;
   return { hood: area[1], type: signal[1], area: area[0], signal: signal[0] };
 }
 
