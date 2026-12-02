@@ -86,8 +86,27 @@ export function applyColorMode(pref: ThemePref): void {
   }
 }
 
-// 빌드 시점에 번들된 content.json보다 새 파일이 Pages에 있으면 그걸 쓴다.
-export const CONTENT_URL = `${WEB_BASE_URL}/content.json`;
+// 콘텐츠(content.json)를 읽는 곳 (lib/content.ts가 쓴다).
+//   웹: 같은 배포의 /content.json 하나만 읽는다. JS 번들에는 싣지 않는다 — 실으면 같은 내용을 두 번 받고,
+//       카드만 바뀐 날에도 JS 파일 이름이 바뀌어 다시 온 사람이 앱 전체를 새로 받는다.
+//       index.html이 미리 받기 시작한다(vite.config.ts의 preload, 장소 페이지는 scripts/build-share.mjs).
+//   토스: .ait에 든 내장본(BUNDLED_CONTENT)으로 바로 그리고, Pages의 파일이 더 새로우면 바꾼다.
+export const CONTENT_URL = CHANNEL === 'toss' ? `${WEB_BASE_URL}/content.json` : '/content.json';
+export const BUNDLED_CONTENT = CHANNEL === 'toss' ? () => import('../../public/content.json').then((m) => m.default) : null;
+
+// 오프라인 캐시(서비스 워커, scripts/sw.js)는 웹만. 한 번 연 화면·콘텐츠·그림을 기기에 두어 연결이 끊겨도 뜬다.
+// 토스는 .ait가 기기에 있어 필요 없다. 개발 서버에서는 켜지 않는다(캐시가 고친 코드를 가린다).
+export function registerOffline(): void {
+  if (CHANNEL !== 'web' || !import.meta.env.PROD || !('serviceWorker' in navigator)) return;
+  const register = () => {
+    void navigator.serviceWorker.register('/sw.js').catch(() => {});
+    // 카드 그림도 미리 받아 둔다. 데이터 절약 모드면 본 그림만 캐시에 남긴다.
+    if ((navigator as { connection?: { saveData?: boolean } }).connection?.saveData) return;
+    void navigator.serviceWorker.ready.then((reg) => reg.active?.postMessage('warm-images')).catch(() => {});
+  };
+  if (document.readyState === 'complete') register();
+  else window.addEventListener('load', register, { once: true });
+}
 
 // 장소 이미지. 토스 번들엔 빌드 시점 이미지만 들어 있어서, .ait를 올린 뒤 생긴 카드는
 // 번들에 파일이 없다. content.json처럼 Pages에서 받는다.

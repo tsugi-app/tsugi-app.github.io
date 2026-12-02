@@ -36,7 +36,7 @@
 
 ## 4. 구현 메모
 
-- 지도 코드(`components/MapView.tsx`, maplibre-gl JS gzip 약 219KB + CSS 9KB)는 지도 탭에 들어갈 때만 `lazy` import한다. 발견 첫 화면 번들은 늘지 않는다.
+- 지도 코드(`components/MapView.tsx`, maplibre-gl JS gzip 약 219KB + CSS 9KB)는 지도 탭에 들어갈 때만 `lazy` import한다. 발견 첫 화면 번들은 늘지 않는다. maplibre-gl은 따로 묶어(`vite.config.ts`의 `manualChunks`) 앱 코드만 고친 배포에서는 다시 받지 않는다.
 - 지명: 스타일을 불러올 때마다 모든 글자 레이어의 `text-field`를 `coalesce(name:ko, name:ja, name)`로 바꾼다.
 - 다크 모드: `<html data-theme>`이 바뀌면 `setStyle(…, { diff: false })` — 그래야 `style.load`가 다시 불려 한국어 지명·점선·정확도 원을 다시 얹는다.
 - 회전·기울이기는 끈다(`dragRotate`·`touchPitch` false, 두 손가락 회전 끔). 확대·축소 버튼만.

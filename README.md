@@ -13,7 +13,7 @@ npm ci
 npm run dev        # content.json 생성 후 Vite dev 서버
 npm run validate   # content/ 규칙 검사
 npm test           # 날짜·만료·저장 로직 단위 테스트
-npm run build      # content.json → 타입 체크 → dist/ → 공유 페이지
+npm run build      # content.json → 타입 체크 → dist/ → 공유·장소 페이지 → 피드 → 서비스 워커
 node --test ../scripts/*.test.mjs   # 레이더·감시 판정 테스트
 ```
 
@@ -54,7 +54,7 @@ node --test scripts/radar.test.mjs     # 판정 규칙 테스트
 
 카톡·X에 붙이면 미리보기가 뜨는 주소. 열면 앱 화면으로 바로 넘어가고, `?c=` 캠페인 값도 넘어간다.
 
-- 장소: `https://tsugi-app.github.io/p/<placeId>/` (상세 화면 「공유」 버튼이 이 주소를 쓴다)
+- 장소: `https://tsugi-app.github.io/p/<placeId>/` (상세 화면 「공유」 버튼이 이 주소를 쓴다) — 상세와 같은 내용을 담은 페이지라 검색에도 잡히고, 앱이 그 자리에서 뜬다
 - 주제: `https://tsugi-app.github.io/c/<도시|동네|취향>/` — 예: `/c/omotesando/?c=insta`
 
 미리보기 이미지는 장소 `image`가 있으면 그 사진, 없으면 앱 아이콘 `app/public/icon-1024.png`(정사각, 원본 `app/public/icon.svg` — 다시 만드는 명령은 `scripts/icon/icon.html` 주석)를 쓴다. 둘 다 없으면 글자만 있는 카드가 된다.

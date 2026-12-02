@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { classify, decodeEntities, formatComment, isoWeekTokyo, mergeItems, parseNewsSitemap, parseRdf, pickCandidates, stripCompanyInfo } from './radar-lib.mjs';
+import { classify, coverageGap, decodeEntities, formatComment, formatGap, GAP_MIN_MINUTES, isoWeekTokyo, mergeItems, parseNewsSitemap, parseRdf, pickCandidates, stripCompanyInfo } from './radar-lib.mjs';
 
 const xml = readFileSync(new URL('./fixtures/prtimes-sample.rdf', import.meta.url), 'utf8');
 const items = parseRdf(xml);
@@ -197,4 +197,18 @@ test('4주 피드 검토 오탐: 학원·숙박 플랜·사이트 개설·주년
   assert.equal(at('大阪・羽曳野発「焼肉こじま離れ」が京都へ。京都河原町店、11月21日オープン'), 'kawaramachi');
   assert.equal(at('成城石井が九州・福岡に“初”出店！博多駅ビルに新店舗'), 'hakata');
   assert.equal(at('【本日OPEN】新業態『沖縄そば 海と島』が渋谷・宮益坂に誕生！オープン記念に無料券'), 'shibuya');
+});
+
+test('수집 공백: 지난 실행이 사이트맵의 가장 오래된 글보다 앞서면 그 사이를 놓친 것이다', () => {
+  // 실측(2026-12-02): 지난 실행 05:32 JST, 사이트맵은 08:00 JST부터.
+  const news = [{ date: '2026-12-02T23:59:44+09:00' }, { date: '2026-12-02T08:00:02+09:00' }, { date: '' }];
+  const gap = coverageGap('2026-12-01T20:32:24Z', news);
+  assert.deepEqual(gap, { from: '2026-12-01T20:32:24.000Z', to: '2026-12-01T23:00:02.000Z' });
+  assert.match(formatGap(gap), /수집 공백\*\* 12\. 2\. 05:32 ~ 12\. 2\. 08:00 \(JST\)/);
+  // 사이트맵이 지난 실행 전부터 담고 있으면 공백이 아니다. 몇 분 틈도 알리지 않는다.
+  assert.equal(coverageGap('2026-12-02T01:00:00Z', news), null);
+  assert.equal(coverageGap(new Date(Date.parse('2026-12-01T23:00:02Z') - GAP_MIN_MINUTES * 60_000).toISOString(), news), null);
+  // 지난 실행 기록이 없거나 사이트맵을 못 받았으면 판정하지 않는다.
+  assert.equal(coverageGap(null, news), null);
+  assert.equal(coverageGap('2026-12-01T20:32:24Z', []), null);
 });

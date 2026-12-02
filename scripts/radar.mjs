@@ -4,7 +4,7 @@
 //                                         (댓글은 알림 메일이 가서 쓰지 않는다. 본문 수정은 알림이 없다)
 //   node scripts/radar.mjs --file x.rdf [--news y.xml] → 네트워크 대신 파일에서 읽기 (테스트용)
 import { readFileSync } from 'node:fs';
-import { ISSUE_BODY, formatComment, isoWeekTokyo, mergeItems, parseNewsSitemap, parseRdf, pickCandidates } from './radar-lib.mjs';
+import { ISSUE_BODY, coverageGap, formatComment, formatGap, isoWeekTokyo, mergeItems, parseNewsSitemap, parseRdf, pickCandidates } from './radar-lib.mjs';
 import { GITHUB_REPO as repo, GITHUB_TOKEN as token, gh, readDir } from './lib.mjs';
 
 const FEED = 'https://prtimes.jp/index.rdf';
@@ -77,7 +77,19 @@ async function linksInIssue(number, body) {
   return links;
 }
 
-const items = mergeItems(parseRdf(await loadFeed()), parseNewsSitemap(await loadNews()));
+// 지난 성공 실행 시각 (워크플로에 actions: read 권한이 있어야 읽힌다). 못 읽으면 공백 판정만 건너뛴다.
+async function lastSuccessfulRun() {
+  try {
+    const runs = await gh('/actions/workflows/radar.yml/runs?status=success&per_page=1');
+    return runs.workflow_runs[0]?.run_started_at ?? null;
+  } catch (e) {
+    console.log(`지난 실행 시각을 읽지 못함 (${e.message.slice(0, 80)}) — 공백 판정 건너뜀`);
+    return null;
+  }
+}
+
+const news = parseNewsSitemap(await loadNews());
+const items = mergeItems(parseRdf(await loadFeed()), news);
 const known = knownFromContent();
 
 if (!issueMode || !token || !repo) {
@@ -91,11 +103,14 @@ if (!issueMode || !token || !repo) {
 const issue = await ensureWeeklyIssue(isoWeekTokyo());
 for (const l of await linksInIssue(issue.number, issue.body)) known.add(l);
 const cands = pickCandidates(items, known);
-console.log(`보도자료 ${items.length}건 → 새 후보 ${cands.length}건 (이슈 #${issue.number})`);
-if (cands.length > 0) {
+// 이번 실행이 성공하면 다음 실행의 '지난 실행'이 되므로, 같은 공백은 한 번만 적힌다.
+const gap = coverageGap(await lastSuccessfulRun(), news);
+console.log(`보도자료 ${items.length}건 → 새 후보 ${cands.length}건 (이슈 #${issue.number})${gap ? ` · 수집 공백 ${gap.from} ~ ${gap.to}` : ''}`);
+if (cands.length > 0 || gap) {
+  const added = [gap && formatGap(gap), cands.length > 0 && formatComment(cands)].filter(Boolean).join('\n\n');
   // 편집자가 그사이 체크한 상자를 덮어쓰지 않게 고치기 직전에 본문을 다시 읽는다.
   const current = (await gh(`/issues/${issue.number}`)).body ?? '';
-  const next = `${current}\n\n---\n\n${formatComment(cands)}`;
+  const next = `${current}\n\n---\n\n${added}`;
   if (next.length > BODY_MAX) console.log(`이슈 본문이 ${BODY_MAX}자를 넘어 이번 후보 ${cands.length}건은 건너뜀`);
   else await gh(`/issues/${issue.number}`, { method: 'PATCH', body: JSON.stringify({ body: next }) });
 }

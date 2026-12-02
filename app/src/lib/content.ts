@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
-import bundled from '../../public/content.json';
-import { CONTENT_URL } from './channel';
+import { BUNDLED_CONTENT, CONTENT_URL } from './channel';
 import {
   type City,
   type Content,
@@ -15,21 +14,38 @@ import {
   citiesWithPlaces,
 } from './types';
 
-const initial = bundled as Content;
+async function fetchContent(init?: RequestInit): Promise<Content> {
+  const r = await fetch(CONTENT_URL, init);
+  if (!r.ok) throw new Error(`content.json ${r.status}`);
+  return (await r.json()) as Content;
+}
 
-// 번들 내장본으로 즉시 그리고, Pages의 최신본이 더 새로우면 교체한다.
-export function useContent(): Content {
+// 처음 그릴 콘텐츠. main.tsx가 이걸 받은 뒤에 화면을 그린다 (로딩 표시를 두지 않는다, docs/DESIGN.md §3).
+//   웹: 같은 배포의 content.json. 연결이 잠깐 끊겼을 수 있어 한 번 더 해 본다.
+//   토스: 번들 내장본.
+export async function loadContent(): Promise<Content> {
+  if (BUNDLED_CONTENT) return (await BUNDLED_CONTENT()) as unknown as Content;
+  try {
+    return await fetchContent();
+  } catch {
+    await new Promise((ok) => setTimeout(ok, 1000));
+    return fetchContent();
+  }
+}
+
+// 토스는 내장본으로 그린 뒤 Pages의 최신본이 더 새로우면 교체한다. 웹은 처음 받은 것이 곧 최신본이다.
+export function useContent(initial: Content): Content {
   const [content, setContent] = useState<Content>(initial);
   useEffect(() => {
+    if (!BUNDLED_CONTENT) return;
     const ctrl = new AbortController();
-    fetch(CONTENT_URL, { signal: ctrl.signal, cache: 'no-cache' })
-      .then((r) => (r.ok ? r.json() : null))
-      .then((c: Content | null) => {
-        if (c && c.builtAt > initial.builtAt) setContent(c);
+    fetchContent({ signal: ctrl.signal, cache: 'no-cache' })
+      .then((c) => {
+        if (c.builtAt > initial.builtAt) setContent(c);
       })
       .catch(() => {});
     return () => ctrl.abort();
-  }, []);
+  }, [initial]);
   return content;
 }
 
