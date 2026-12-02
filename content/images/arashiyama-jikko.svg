@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>arashiyama-jikko</title>
+<desc>
+모티프: 옆에서 본 일본 부엌칼 한 자루(칼날·나무 자루)
+근거: take.why "사카이의 칼 회사 짓코 하모노가 연 매장", take.forWhom "일본 부엌칼을 직접 쥐어 보고 고르고 싶은 사람", place.category goods
+피한 것: 칼에 새긴 각인·브랜드 이름(글자·상표), 28종 진열장 재현(장면), 가격·면세(uncertain), 매장 외관
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e8e4d8"/>
+<ellipse cx="600" cy="640" rx="440" ry="28" fill="#c3d1ec"/>
+<path d="M170 420 C 300 400 520 380 780 360 L 780 560 L 470 560 C 330 560 230 510 170 420 Z" fill="#233c74" stroke="#233c74" stroke-width="16" stroke-linejoin="round"/>
+<path d="M240 470 C 330 520 420 524 780 524" fill="none" stroke="#c3d1ec" stroke-width="26" stroke-linecap="round"/>
+<rect x="780" y="390" width="56" height="150" rx="12" fill="#c99a2e"/>
+<rect x="826" y="398" width="210" height="134" rx="30" fill="#5873b5"/>
+</svg>

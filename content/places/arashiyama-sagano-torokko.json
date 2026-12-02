@@ -1,0 +1,23 @@
+{
+  "id": "arashiyama-sagano-torokko",
+  "name": {
+    "ko": "사가노 도롯코 열차 (도롯코 사가역)",
+    "ja": "嵯峨野トロッコ列車 トロッコ嵯峨駅"
+  },
+  "hood": "arashiyama",
+  "category": "walk",
+  "tags": [
+    "walk"
+  ],
+  "geo": {
+    "lat": 35.018643,
+    "lng": 135.680313
+  },
+  "address": "トロッコ嵯峨駅",
+  "official": null,
+  "image": {
+    "file": "arashiyama-sagano-torokko.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

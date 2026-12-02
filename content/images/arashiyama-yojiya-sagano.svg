@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>arashiyama-yojiya-sagano</title>
+<desc>
+모티프: 정면에서 본 얼굴 없는 기름종이 책자 하나와 뒤로 부채처럼 빠져나온 종이 두 장
+근거: take.why "기름종이로 알려진 교토 브랜드 요지야의 아라시야마 매장", place.category goods
+피한 것: 브랜드 얼굴 로고·거울 속 얼굴(상표), 얼굴 그림 파르페(얼굴), 단풍 시즌 한정 말차 크레프·아이스 모나카(기간 한정·uncertain), 매장 외관
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e8e4d8"/>
+<ellipse cx="600" cy="716" rx="340" ry="28" fill="#c3d1ec"/>
+<rect x="470" y="190" width="330" height="440" rx="20" fill="#c3d1ec" transform="rotate(14 635 410)"/>
+<rect x="450" y="180" width="330" height="440" rx="20" fill="#faf8f4" stroke="#5873b5" stroke-width="20" transform="rotate(6 615 400)"/>
+<rect x="400" y="220" width="350" height="470" rx="24" fill="#233c74" transform="rotate(-6 575 455)"/>
+<rect x="446" y="268" width="258" height="374" rx="14" fill="none" stroke="#5873b5" stroke-width="22" transform="rotate(-6 575 455)"/>
+<circle cx="575" cy="455" r="40" fill="#c99a2e"/>
+</svg>

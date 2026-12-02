@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>arashiyama-oimatsu</title>
+<desc>
+모티프: 옆에서 본 세워 둔 차선(말차 거품기) 하나와 발치의 작은 둥근 생과자
+근거: take.differsFrom "계절 생과자를 직접 만들고 다석에서 말차와 함께 맛보는 약 90분 체험", update.note "다석에서 말차 점다", take.why "화과자집의 아라시야마점으로 차방 「겐이안」이 함께 있어요"
+피한 것: 체험 테마 과자 모양(달 등, 기간 한정·11월 이후 테마는 uncertain), 여름 빙수(기간 한정·uncertain), 가게 상표·노렌 글자, 가기젠과 같은 과자+찻잔 구도
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e8e4d8"/>
+<ellipse cx="600" cy="716" rx="380" ry="28" fill="#c3d1ec"/>
+<rect x="510" y="540" width="140" height="170" rx="24" fill="#233c74"/>
+<path d="M516 560 C 360 500 360 280 470 200 C 500 180 520 210 520 240 L 640 240 C 640 210 660 180 690 200 C 800 280 800 500 644 560 Z" fill="#233c74"/>
+<path d="M580 520 C 555 450 555 330 580 250 C 605 330 605 450 580 520 Z" fill="#c3d1ec"/>
+<path d="M470 500 C 420 430 420 320 470 250" fill="none" stroke="#5873b5" stroke-width="22" stroke-linecap="round"/>
+<path d="M690 500 C 740 430 740 320 690 250" fill="none" stroke="#5873b5" stroke-width="22" stroke-linecap="round"/>
+<path d="M530 500 C 500 430 500 330 530 260" fill="none" stroke="#5873b5" stroke-width="20" stroke-linecap="round"/>
+<path d="M630 500 C 660 430 660 330 630 260" fill="none" stroke="#5873b5" stroke-width="20" stroke-linecap="round"/>
+<rect x="470" y="530" width="220" height="30" rx="12" fill="#c99a2e"/>
+<path d="M800 700 Q800 600 880 600 Q960 600 960 700 Z" fill="#5873b5"/>
+</svg>

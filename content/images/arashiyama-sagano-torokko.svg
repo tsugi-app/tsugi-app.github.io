@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>arashiyama-sagano-torokko</title>
+<desc>
+모티프: 옆에서 본 옆면이 트인 관광 객차 한 량(지붕·기둥·좌석 등받이·바퀴)과 선로
+근거: take.why "1991년부터 달린 사가노 도롯코 열차", update.note "현행 차량 라스트 런", place.category walk
+피한 것: 기념 헤드마크·현수막·크리스마스 열차(기간 한정 행사), 운영사 로고·차체 글자, 호즈 협곡 풍경(장면)
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e8e4d8"/>
+<rect x="160" y="700" width="880" height="26" rx="10" fill="#c3d1ec"/>
+<rect x="200" y="230" width="800" height="70" rx="26" fill="#233c74"/>
+<rect x="240" y="420" width="720" height="60" rx="10" fill="#c3d1ec"/>
+<rect x="236" y="290" width="40" height="200" fill="#5873b5"/>
+<rect x="416" y="290" width="40" height="200" fill="#5873b5"/>
+<rect x="580" y="290" width="40" height="200" fill="#5873b5"/>
+<rect x="744" y="290" width="40" height="200" fill="#5873b5"/>
+<rect x="924" y="290" width="40" height="200" fill="#5873b5"/>
+<rect x="210" y="480" width="780" height="160" rx="18" fill="#233c74"/>
+<rect x="210" y="530" width="780" height="28" fill="#c99a2e"/>
+<circle cx="320" cy="660" r="52" fill="#233c74"/>
+<circle cx="440" cy="660" r="52" fill="#233c74"/>
+<circle cx="760" cy="660" r="52" fill="#233c74"/>
+<circle cx="880" cy="660" r="52" fill="#233c74"/>
+<circle cx="320" cy="660" r="20" fill="#c3d1ec"/>
+<circle cx="440" cy="660" r="20" fill="#c3d1ec"/>
+<circle cx="760" cy="660" r="20" fill="#c3d1ec"/>
+<circle cx="880" cy="660" r="20" fill="#c3d1ec"/>
+</svg>
