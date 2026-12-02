@@ -1,0 +1,16 @@
+{
+  "placeId": "asakusa-ekimise-rooftop",
+  "checkedAt": "2026-12-02",
+  "checkedBy": "claude",
+  "recheckBy": "2027-01-15",
+  "uncertain": [
+    "행사 공식 사이트(kakidaiko.com)·에키미세 사이트(ekimise.jp)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 주최사(スタンドケイ) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
+    "에키미세 쪽 게시 여부를 확인하지 못함. 휴무일·우천 시 운영은 보도자료에 없음(「全日 12:00～22:00」만 있음)",
+    "사격·고리 던지기·모양 뜯기 가격은 세금 표기가 없음",
+    "좌표는 주소 검색(花川戸一丁目4番1号) 값"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000111.000054560.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}

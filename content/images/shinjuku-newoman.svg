@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>shinjuku-newoman</title>
+<desc>
+모티프: 옆에서 본 위층으로 오르는 계단과 손잡이 난간
+근거: place.category mall(기본 어휘 계단), update.note "2층 이벤트 스페이스", take.forWhom "신주쿠역 근처에서 식기나 오래 쓸 생활 도구를 구경하고 싶은 사람"
+피한 것: 팝업 브랜드 상품(컵·토트백·커트러리, 기간 한정 행사·상표), 선물 상자(다이마루 이미지와 겹침), 건물 외관·역 표지, 글자
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e7e3ea"/>
+<rect x="150" y="740" width="900" height="24" fill="#c3d1ec"/>
+<path d="M250 740 L250 632 L390 632 L390 524 L530 524 L530 416 L670 416 L670 308 L810 308 L810 200 L950 200 L950 740 Z" fill="#233c74" stroke="#233c74" stroke-width="12" stroke-linejoin="round"/>
+<g fill="#5873b5"><rect x="250" y="632" width="140" height="26"/><rect x="390" y="524" width="140" height="26"/><rect x="530" y="416" width="140" height="26"/><rect x="670" y="308" width="140" height="26"/><rect x="810" y="200" width="140" height="26"/></g>
+<g stroke="#c3d1ec" stroke-width="20" stroke-linecap="round"><line x1="320" y1="632" x2="320" y2="500"/><line x1="600" y1="416" x2="600" y2="284"/><line x1="880" y1="200" x2="880" y2="150"/></g>
+<line x1="270" y1="515" x2="900" y2="140" stroke="#c3d1ec" stroke-width="26" stroke-linecap="round"/>
+<circle cx="270" cy="515" r="24" fill="#c99a2e"/>
+</svg>

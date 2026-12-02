@@ -1,0 +1,23 @@
+{
+  "id": "ginza-mitsukoshi",
+  "name": {
+    "ko": "긴자 미쓰코시",
+    "ja": "銀座三越"
+  },
+  "hood": "ginza",
+  "category": "mall",
+  "tags": [
+    "food"
+  ],
+  "geo": {
+    "lat": 35.671577,
+    "lng": 139.765594
+  },
+  "address": "東京都中央区銀座4-6-16",
+  "official": null,
+  "image": {
+    "file": "ginza-mitsukoshi.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>ginza-mitsukoshi</title>
+<desc>
+모티프: 줄무늬 처마(차양) 아래 판매 카운터와 둥근 케이크 하나
+근거: place.category mall(기본 어휘 처마), update.note "본관 지하 2층 ギンザスイーツパークⅠ", place.tags food
+피한 것: 호텔 케이크·슈톨렌·티라미수 모양(기간 한정 행사·상표), 선물 상자(다이마루 이미지와 겹침), 백화점 사자상·로고·외관, 글자
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e6e6e1"/>
+<rect x="150" y="740" width="900" height="24" fill="#c3d1ec"/>
+<rect x="190" y="190" width="820" height="56" rx="12" fill="#233c74"/>
+<path d="M200 246 H300 V420 A50 50 0 0 1 200 420 Z" fill="#233c74"/>
+<path d="M300 246 H400 V420 A50 50 0 0 1 300 420 Z" fill="#faf8f4"/>
+<path d="M400 246 H500 V420 A50 50 0 0 1 400 420 Z" fill="#233c74"/>
+<path d="M500 246 H600 V420 A50 50 0 0 1 500 420 Z" fill="#faf8f4"/>
+<path d="M600 246 H700 V420 A50 50 0 0 1 600 420 Z" fill="#233c74"/>
+<path d="M700 246 H800 V420 A50 50 0 0 1 700 420 Z" fill="#faf8f4"/>
+<path d="M800 246 H900 V420 A50 50 0 0 1 800 420 Z" fill="#233c74"/>
+<path d="M900 246 H1000 V420 A50 50 0 0 1 900 420 Z" fill="#faf8f4"/>
+<rect x="250" y="560" width="700" height="180" rx="12" fill="#5873b5"/>
+<rect x="230" y="536" width="740" height="44" rx="12" fill="#233c74"/>
+<path d="M520 536 L520 476 A80 34 0 0 1 680 476 L680 536 Z" fill="#c99a2e"/>
+</svg>

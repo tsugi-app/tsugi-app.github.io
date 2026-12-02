@@ -1,0 +1,23 @@
+{
+  "id": "asakusa-ekimise-rooftop",
+  "name": {
+    "ko": "아사쿠사 에키미세 옥상",
+    "ja": "浅草エキミセ 屋上"
+  },
+  "hood": "asakusa",
+  "category": "mall",
+  "tags": [
+    "food"
+  ],
+  "geo": {
+    "lat": 35.71122,
+    "lng": 139.797836
+  },
+  "address": "東京都台東区花川戸1-4-1 浅草エキミセ 屋上",
+  "official": null,
+  "image": {
+    "file": "asakusa-ekimise-rooftop.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

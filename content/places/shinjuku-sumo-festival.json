@@ -1,0 +1,23 @@
+{
+  "id": "shinjuku-sumo-festival",
+  "name": {
+    "ko": "신주쿠 스모 마쓰리",
+    "ja": "新宿相撲祭"
+  },
+  "hood": "shinjuku",
+  "category": "show",
+  "tags": [
+    "food"
+  ],
+  "geo": {
+    "lat": 35.695492,
+    "lng": 139.700806
+  },
+  "address": "東京都新宿区歌舞伎町1-29-1 東急歌舞伎町タワー 5階",
+  "official": null,
+  "image": {
+    "file": "shinjuku-sumo-festival.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

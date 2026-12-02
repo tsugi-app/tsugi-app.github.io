@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>ginza-4c-honten</title>
+<desc>
+모티프: 진열 쿠션에 꽂힌 보석 반지 하나
+근거: take.differsFrom "1층은 패션 주얼리, 2층은 브라이덜 전용 층으로 나뉘어 있어요", place.category goods
+피한 것: 꽃 장식·꽃 한 송이 선물(기간 한정 행사), 브랜드 로고·실제 상품 디자인·포장, 매장 외관, 글자
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e6e6e1"/>
+<rect x="150" y="740" width="900" height="24" fill="#c3d1ec"/>
+<rect x="270" y="540" width="660" height="90" rx="40" fill="#c3d1ec"/>
+<rect x="380" y="568" width="440" height="22" rx="11" fill="#233c74"/>
+<circle cx="600" cy="440" r="190" fill="none" stroke="#233c74" stroke-width="64"/>
+<rect x="270" y="590" width="660" height="150" rx="30" fill="#5873b5"/>
+<polygon points="500,214 548,150 652,150 700,214 600,300" fill="#faf8f4" stroke="#233c74" stroke-width="18" stroke-linejoin="round"/>
+<line x1="500" y1="214" x2="700" y2="214" stroke="#233c74" stroke-width="18" stroke-linecap="round"/>
+</svg>

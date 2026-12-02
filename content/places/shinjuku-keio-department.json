@@ -1,0 +1,23 @@
+{
+  "id": "shinjuku-keio-department",
+  "name": {
+    "ko": "게이오백화점 신주쿠점",
+    "ja": "京王百貨店 新宿店"
+  },
+  "hood": "shinjuku",
+  "category": "mall",
+  "tags": [
+    "food"
+  ],
+  "geo": {
+    "lat": 35.68858,
+    "lng": 139.699432
+  },
+  "address": "東京都新宿区西新宿1-1-4",
+  "official": null,
+  "image": {
+    "file": "shinjuku-keio-department.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

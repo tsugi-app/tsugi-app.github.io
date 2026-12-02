@@ -1,0 +1,15 @@
+{
+  "placeId": "shinjuku-newoman",
+  "checkedAt": "2026-12-02",
+  "checkedBy": "claude",
+  "recheckBy": "2026-12-10",
+  "uncertain": [
+    "LOST AND FOUND 공지(lost-found-store.jp)·NEWoMan 신주쿠 사이트(newoman.jp)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(ニッコー) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
+    "NEWoMan 쪽 게시 여부를 확인하지 못함",
+    "좌표는 주소 검색(新宿四丁目1番6号) 값"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000126.000031345.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}

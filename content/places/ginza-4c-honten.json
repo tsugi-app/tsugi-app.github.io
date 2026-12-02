@@ -1,0 +1,23 @@
+{
+  "id": "ginza-4c-honten",
+  "name": {
+    "ko": "4℃ 긴자 본점",
+    "ja": "４℃ 銀座本店"
+  },
+  "hood": "ginza",
+  "category": "goods",
+  "tags": [
+    "goods"
+  ],
+  "geo": {
+    "lat": 35.67371,
+    "lng": 139.767456
+  },
+  "address": "東京都中央区銀座2-6-4 竹中銀座ビルディング 1F/2F",
+  "official": null,
+  "image": {
+    "file": "ginza-4c-honten.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

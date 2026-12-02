@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>shinjuku-godiva-cacao-jardin</title>
+<desc>
+모티프: 옆에서 본 평평한 바닥 위에 놓인 모난 바위 모양 견과 초콜릿 하나(잘린 면과 굵은 견과 조각)와 옆의 아몬드 한 알
+근거: take.differsFrom "매장 라이브 키친에서 아몬드와 마카다미아를 넣은 로셰 오 쇼콜라를 내요", place.category cafe
+피한 것: 미나 페르호넨 협업 상자·그림과 그 화풍(실존 작가 화풍·브랜드 고유 패키지), 「猫のヒゲ」(수량 한정), 고디바 로고, 백화점 외관
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e7e3ea"/>
+<rect x="190" y="690" width="820" height="36" rx="12" fill="#c3d1ec"/>
+<polygon points="320,694 350,560 420,470 470,370 570,296 660,268 750,322 810,400 862,470 890,590 880,694" fill="#233c74" stroke="#233c74" stroke-width="16" stroke-linejoin="round"/>
+<polygon points="660,268 750,322 810,400 862,470 760,486 690,410 620,330" fill="#5873b5" stroke="#5873b5" stroke-width="12" stroke-linejoin="round"/>
+<polygon points="350,560 420,470 470,520 410,600" fill="#5873b5" stroke="#5873b5" stroke-width="12" stroke-linejoin="round"/>
+<polygon points="520,400 580,376 600,430 540,452" fill="#c3d1ec"/>
+<polygon points="700,520 770,506 784,566 716,580" fill="#c3d1ec"/>
+<polygon points="470,600 532,586 540,640 478,648" fill="#c3d1ec"/>
+<polygon points="606,500 650,476 676,520 630,548" fill="#c3d1ec"/>
+<polygon points="760,400 806,420 790,460 748,446" fill="#c3d1ec"/>
+<path d="M930 690 C 890 650 914 580 970 556 C 1010 604 1000 670 930 690 Z" fill="#c99a2e"/>
+</svg>

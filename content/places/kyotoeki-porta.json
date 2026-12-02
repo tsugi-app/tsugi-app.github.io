@@ -1,0 +1,23 @@
+{
+  "id": "kyotoeki-porta",
+  "name": {
+    "ko": "교토 포르타",
+    "ja": "京都ポルタ"
+  },
+  "hood": "kyotoeki",
+  "category": "mall",
+  "tags": [
+    "goods"
+  ],
+  "geo": {
+    "lat": 34.986393,
+    "lng": 135.75824
+  },
+  "address": "京都府京都市下京区烏丸通塩小路下る東塩小路町902",
+  "official": null,
+  "image": {
+    "file": "kyotoeki-porta.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

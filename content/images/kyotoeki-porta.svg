@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>kyotoeki-porta</title>
+<desc>
+모티프: 옆에서 본 지하로 내려가는 계단과 손잡이, 천장의 둥근 등 하나
+근거: take.why "교토 포르타 지하 2층에서", update.note "지하 2층 남쪽 구역 이벤트 스페이스", place.category mall(건물 요소: 계단)
+피한 것: 산호세키 액세서리·문구·「ほっぺちゃん」(기간 한정 페어 상품·상표), 포르타 로고·안내 표지, 건물 외관
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e8e4d8"/>
+<rect x="150" y="150" width="900" height="44" fill="#c3d1ec"/>
+<circle cx="860" cy="250" r="44" fill="#c99a2e"/>
+<polygon points="180,300 300,300 300,370 420,370 420,440 540,440 540,510 660,510 660,580 780,580 780,650 900,650 900,720 1020,720 1020,764 180,764" fill="#233c74" stroke="#233c74" stroke-width="12" stroke-linejoin="round"/>
+<rect x="180" y="300" width="120" height="20" fill="#c3d1ec"/>
+<rect x="300" y="370" width="120" height="20" fill="#c3d1ec"/>
+<rect x="420" y="440" width="120" height="20" fill="#c3d1ec"/>
+<rect x="540" y="510" width="120" height="20" fill="#c3d1ec"/>
+<rect x="660" y="580" width="120" height="20" fill="#c3d1ec"/>
+<rect x="780" y="650" width="120" height="20" fill="#c3d1ec"/>
+<line x1="230" y1="210" x2="950" y2="570" stroke="#5873b5" stroke-width="26" stroke-linecap="round"/>
+<line x1="270" y1="230" x2="270" y2="300" stroke="#5873b5" stroke-width="20"/>
+<line x1="590" y1="390" x2="590" y2="510" stroke="#5873b5" stroke-width="20"/>
+<line x1="910" y1="550" x2="910" y2="650" stroke="#5873b5" stroke-width="20"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>shinjuku-sumo-festival</title>
+<desc>
+모티프: 바로 위에서 본 도효 — 네모난 토단 위 둥근 쌀가마니 고리와 가운데 시키리 선 두 줄
+근거: take.why "전직 리키시의 대결을 도효 바로 옆에서 보는 약 90분 체험형 스모 쇼예요", place.category show
+피한 것: 리키시 얼굴·인물, 도효 위 지붕·술 장식과 후지산 등 일본 상징, 다가시·스시·찬코 음식(요금 구성), 타워 건물 외관, 글자
+제작: Claude Opus 5.5 · 2026-12-02
+</desc>
+<rect width="1200" height="900" fill="#e7e3ea"/>
+<rect x="310" y="160" width="580" height="580" rx="14" fill="#5873b5" stroke="#233c74" stroke-width="24" stroke-linejoin="round"/>
+<circle cx="600" cy="450" r="232" fill="#c3d1ec" stroke="#233c74" stroke-width="44"/>
+<rect x="566" y="176" width="68" height="44" rx="10" fill="#233c74"/>
+<rect x="566" y="680" width="68" height="44" rx="10" fill="#233c74"/>
+<rect x="326" y="416" width="44" height="68" rx="10" fill="#233c74"/>
+<rect x="830" y="416" width="44" height="68" rx="10" fill="#233c74"/>
+<rect x="538" y="405" width="24" height="90" rx="6" fill="#faf8f4"/>
+<rect x="638" y="405" width="24" height="90" rx="6" fill="#faf8f4"/>
+</svg>

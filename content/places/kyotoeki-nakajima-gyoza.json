@@ -1,0 +1,23 @@
+{
+  "id": "kyotoeki-nakajima-gyoza",
+  "name": {
+    "ko": "교토 에비스가와 교자 나카지마 교토역앞점",
+    "ja": "京都夷川餃子 なかじま 京都駅前店"
+  },
+  "hood": "kyotoeki",
+  "category": "food",
+  "tags": [
+    "food"
+  ],
+  "geo": {
+    "lat": 34.98814,
+    "lng": 135.754028
+  },
+  "address": "京都府京都市下京区油小路通下魚棚下る油小路町281-1",
+  "official": null,
+  "image": {
+    "file": "kyotoeki-nakajima-gyoza.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}
