@@ -100,3 +100,37 @@ export function setAnalyticsOff(off: boolean): void {
     // 저장 불가 — 이번 방문에만 적용
   }
 }
+
+// 마지막에 고른 도시. 발견·지도 탭에 필터 없이 들어오면 이 도시로 시작한다. 「전체」를 고르면 지운다.
+// 칩을 직접 눌렀을 때만 적는다. 링크로 들어온 도시는 적지 않는다.
+const CITY_KEY = 'tsugi:city';
+const cityListeners = new Set<() => void>();
+
+function readLastCity(): string {
+  try {
+    return localStorage.getItem(CITY_KEY) ?? '';
+  } catch {
+    return '';
+  }
+}
+
+export function useLastCity(): string {
+  return useSyncExternalStore(
+    (l) => {
+      cityListeners.add(l);
+      return () => cityListeners.delete(l);
+    },
+    readLastCity,
+    () => '',
+  );
+}
+
+export function setLastCity(city: string): void {
+  try {
+    if (city) localStorage.setItem(CITY_KEY, city);
+    else localStorage.removeItem(CITY_KEY);
+  } catch {
+    // 저장 불가 — 다음 방문에는 기억하지 못한다
+  }
+  cityListeners.forEach((l) => l());
+}
