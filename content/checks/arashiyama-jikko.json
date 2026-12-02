@@ -1,0 +1,15 @@
+{
+  "placeId": "arashiyama-jikko",
+  "checkedAt": "2026-12-02",
+  "checkedBy": "claude",
+  "recheckBy": "2026-12-30",
+  "uncertain": [
+    "매장 공식 페이지(jikko.jp/c/shop/arashiyama)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(實光) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
+    "휴무일·가격·면세 여부는 보도자료에 없음. 2층 전시 관람료 유무도 보도자료에 없음",
+    "좌표는 주소 검색(嵯峨天龍寺芒ノ馬場町1番地) 대표점 — 가게는 1-6"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000016.000091046.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}

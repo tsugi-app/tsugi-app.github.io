@@ -1,0 +1,17 @@
+{
+  "placeId": "arashiyama-yojiya-sagano",
+  "checkedAt": "2026-12-02",
+  "checkedBy": "claude",
+  "recheckBy": "2026-12-30",
+  "uncertain": [
+    "요지야 공식 사이트는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(よーじや) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
+    "테이크아웃 抹茶クレープ 980엔·アイスもなか 500엔은 9/10부터 「紅葉シーズン限定」 판매로 종료일이 보도자료에 없어 note에 쓰지 않음(9/2 보도자료)",
+    "카페 메뉴 가격은 보도자료에 없음",
+    "좌표는 주소 검색(嵯峨天龍寺立石町2番地) 값"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000351.000068863.html",
+    "https://prtimes.jp/main/html/rd/p/000000353.000068863.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}

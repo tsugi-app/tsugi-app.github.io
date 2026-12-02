@@ -1,0 +1,24 @@
+{
+  "id": "arashiyama-jikko",
+  "name": {
+    "ko": "짓코 하모노 교토 아라시야마점",
+    "ja": "實光刃物 京都嵐山店"
+  },
+  "hood": "arashiyama",
+  "category": "goods",
+  "tags": [
+    "goods",
+    "design"
+  ],
+  "geo": {
+    "lat": 35.013901,
+    "lng": 135.677094
+  },
+  "address": "京都府京都市右京区嵯峨天龍寺芒ノ馬場町1-6",
+  "official": null,
+  "image": {
+    "file": "arashiyama-jikko.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

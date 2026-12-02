@@ -1,0 +1,16 @@
+{
+  "placeId": "arashiyama-sagano-torokko",
+  "checkedAt": "2026-12-02",
+  "checkedBy": "claude",
+  "recheckBy": "2026-12-15",
+  "uncertain": [
+    "사가노 관광철도 공식 사이트(sagano-kanko.co.jp)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(嵯峨野観光鉄道, JR西日本 계정 발표) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
+    "평소 운행 시각·운임·운휴일과 12/30~2027/2/28 운행 여부는 보도자료에 없음 — 공식 사이트에서 확인할 것",
+    "주소는 보도자료에 없어 역 이름만 적음. 좌표는 지명 검색(トロッコ嵯峨駅) 값"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000002487.000095753.html",
+    "https://prtimes.jp/main/html/rd/p/000002467.000095753.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}
