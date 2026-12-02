@@ -2,9 +2,9 @@ import { AppBar } from '../components/AppBar';
 import { openExternal } from '../lib/channel';
 import { hrefTo } from '../lib/router';
 
-// 개인정보 처리방침. 수집 항목은 lib/analytics.ts의 이벤트·속성과, 기기 저장 항목은 lib/storage.ts와 맞춘다.
+// 개인정보 처리방침. 수집 항목은 lib/analytics.ts의 이벤트·속성과, 기기 저장 항목은 lib/storage.ts·오프라인 캐시(scripts/sw.js)와 맞춘다.
 // 둘 중 하나를 바꾸면 이 글과 시행일을 같이 고친다.
-const EFFECTIVE = '2026.12.02';
+const EFFECTIVE = '2026.12.03';
 const CONTACT_URL = 'https://github.com/tsugi-app/tsugi-app.github.io/issues';
 
 export function Privacy() {
@@ -76,6 +76,10 @@ export function Privacy() {
           쓰지 않아요. 브라우저에서 사이트 데이터를 지우면 모두 사라져요. 토스 앱 안에서 쓸 때는 토스 앱의 츠기 저장 공간에
           있고, 토스 상단 바의 더보기에서 츠기 데이터를 지우면 사라져요. 내 위치는 지도에서 거리를 보여 줄 때만 쓰고
           저장하거나 보내지 않아요.
+        </p>
+        <p>
+          웹에서는 연결이 끊겨도 화면이 뜨도록 츠기 화면 파일과 장소 정보, 장소 그림도 브라우저 저장 공간에 넣어 둬요. 누구에게나
+          같은 파일이고 내 정보는 들어 있지 않아요. 사이트 데이터를 지우면 함께 사라져요.
         </p>
 
         <h2>6. 화면을 띄우는 데 쓰는 외부 서비스</h2>

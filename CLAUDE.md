@@ -8,24 +8,31 @@
 - `docs/DESIGN.md` — UI/UX 가이드라인(당근 SEED 기반). 화면·컴포넌트·문구를 바꿀 땐 먼저 이 문서를 따른다.
 - `docs/IMAGES.md` — 장소 대표 이미지(Claude가 그린 SVG) 화풍·팔레트·캔버스·검토 규칙.
 - `content/` — 장소·소식·편집 판단·확인 기록 JSON. 장소 1개 = 파일 1개.
-- `scripts/` — `validate.mjs`(규칙 검사), `build-content.mjs`(→ `app/public/content.json`), `build-share.mjs`(vite build 뒤 `dist/p/<id>/`·`dist/c/<도시|동네|취향>/`·`dist/k/`(저장 목록 링크)에 OG 미리보기 페이지, `dist/m/<YYYY-MM>/<도시|동네>/`에 검색용 월별 랜딩(이번 달부터 3개 달, 앱 CSS를 그대로 건다)과 `sitemap.xml` 생성, 웹 채널만), `build-feed.mjs`(→ `dist/feed.xml`·`dist/feed/<도시>.xml` Atom 피드, 항목 날짜는 소식 파일이 처음 커밋된 날이라 배포 워크플로는 `fetch-depth: 0`). 의존성 없는 Node 스크립트. 소식 기간 규칙(`FRESH_DAYS` 등)은 `app/src/lib/dates.ts`와 `scripts/lib.mjs` 두 곳에 있으니 같이 고친다.
-- `.github/workflows/` — `ci.yml`(PR 검사), `deploy-pages.yml`(main → Pages, 매일 03:00 KST 재빌드), `recheck.yml`(매주 월 재확인 이슈), `radar.yml`(10분마다 후보 레이더), `watchdog.yml`(매일: 레이더 24시간 무실행·리포 50일 무활동이면 이슈).
+- `scripts/` — `validate.mjs`(규칙 검사), `build-content.mjs`(→ `app/public/content.json`), `build-share.mjs`(vite build 뒤 `dist/c/<도시|동네|취향>/`·`dist/k/`(저장 목록 링크)에 앱으로 넘기는 OG 미리보기 페이지, `dist/p/<id>/`에 장소 페이지(상세와 같은 내용을 미리 그리고 앱 스크립트를 걸어, 앱이 뜨면 그 자리에서 상세 화면이 된다 — `lib/router.ts`의 `adoptPathEntry`. 소식이 끝나 피드에서 빠진 곳은 noindex), `dist/m/<YYYY-MM>/<도시|동네>/`에 검색용 월별 랜딩(이번 달부터 3개 달, 앱 CSS를 그대로 건다)과 `sitemap.xml`(첫 화면·장소 페이지·월별 랜딩) 생성, 웹 채널만), `build-sw.mjs`(→ `dist/sw.js` 오프라인 캐시용 서비스 워커. 원본은 `scripts/sw.js`, 웹 채널만), `build-feed.mjs`(→ `dist/feed.xml`·`dist/feed/<도시>.xml` Atom 피드, 항목 날짜는 소식 파일이 처음 커밋된 날이라 배포 워크플로는 `fetch-depth: 0`). 의존성 없는 Node 스크립트. 소식 기간 규칙(`FRESH_DAYS` 등)은 `app/src/lib/dates.ts`와 `scripts/lib.mjs` 두 곳에 있으니 같이 고친다.
+- `.github/workflows/` — `ci.yml`(PR 검사), `deploy-pages.yml`(main → Pages, 매일 03:00 KST 재빌드), `recheck.yml`(매주 월 재확인 이슈), `radar.yml`(10분마다 후보 레이더), `watchdog.yml`(매일: 레이더 12시간 무실행·리포 50일 무활동이면 이슈).
 
 ## 후보 레이더
 - `scripts/radar.mjs`가 PR TIMES 공식 RSS와 뉴스 사이트맵(발표사 키워드)을 10분마다 읽어, 본사 주소를 지운 뒤 지역어(渋谷·梅田·祇園·天神·すすきの… 동네·시설 이름. 도시 이름은 넣지 않는다)와 소식어(オープン·期間限定…)가 함께 있는 보도자료를 이번 주 `radar` 라벨 이슈 본문 끝에 쌓는다. 댓글로 달지 않는다(댓글은 사용자에게 알림 메일이 간다, 2026-11-26 사용자 결정). 판정 규칙은 `scripts/radar-lib.mjs` 한 곳.
+- GitHub 예약 실행은 10분마다로 걸어도 실제로는 하루 3번쯤 돈다(간격 중앙값 7시간, 2026-11~12 실측). RSS 200건은 1시간도 못 덮어서 실제로는 뉴스 사이트맵(최신 약 2,000건, 평일 16~24시간치)이 주 자료다. 지난 성공 실행이 사이트맵의 가장 오래된 글보다 앞서면 그 사이를 이슈 본문에 「수집 공백」으로 적는다(`radar-lib.mjs`의 `coverageGap`).
 - 레이더는 후보만 모은다. 카드(content/)를 자동으로 만들거나 바꾸지 않는다.
 - "레이더에서 체크한 후보로 카드 초안"을 요청받으면: 이번 주 레이더 이슈 본문(예전 주는 댓글)의 체크된 항목을 읽고, 각 보도자료와 공식 페이지에서 날짜·장소를 확인해 place·update·take·check를 쓰고 PR을 연다. 확인 못 한 값은 비우고 `uncertain`에 적는다. 아래 「Claude 카드 검토」를 마치면 CI 통과 후 Claude가 바로 병합(=발행)한다. 사용자 검토를 기다리지 않는다 (2026-11-09 사용자 결정).
 - X·야후 리얼타임 검색·LINE은 자동 수집하지 않는다(API 유료·비공개·약관 위험). 편집자가 직접 열어 참고만 한다.
 
 ## 하지 않는 것
-- 백엔드 서버, DB, 계정, 알림을 추가하지 않는다. 저장은 `lib/storage.ts`의 localStorage뿐이다. 사파리가 7일 미방문 시 지울 수 있어서, 저장 목록은 `#/saved?keep=…` 보관 링크(`lib/savedLink.ts`)로 옮길 수 있게 한다.
+- 백엔드 서버, DB, 계정, 알림을 추가하지 않는다. 저장은 `lib/storage.ts`의 localStorage뿐이다(오프라인 캐시는 아래 「콘텐츠 읽기·오프라인」). 사파리가 7일 미방문 시 지울 수 있어서, 저장 목록은 `#/saved?keep=…` 보관 링크(`lib/savedLink.ts`)로 옮길 수 있게 한다.
 - 라이브러리를 늘리지 않는다. 허용: react, react-dom, vite, typescript, vitest, `@apps-in-toss/web-framework`(앱인토스 SDK, 버전 고정 — 2026-11-14 사용자 결정. `lib/channel.ts`에서만 동적 import로 부르고 웹 번들에는 실리지 않는다). 지도는 maplibre-gl만(OpenFreeMap 타일, 2026-11-09 leaflet에서 교체 — 사용자 결정). 지도 서비스는 상업 이용 무료·한도 없음인 곳만 쓴다(docs/MAP_PLAN.md).
 - 콘텐츠의 날짜·가격·예약 조건을 출처 없이 채우지 않는다. 모르면 비우고 `checks/*.json`의 `uncertain`에 적는다.
 - 컴포넌트에 색 코드를 직접 쓰지 않는다. 색·글꼴·간격·모서리는 `app/src/styles/tokens.css`에서만, 컴포넌트는 `--color-*` 시맨틱 토큰만 쓴다. 아이콘은 `components/Icon.tsx`의 인라인 SVG.
-- 분석 호출은 `lib/analytics.ts`의 `track()`을 통해서만. 웹은 PostHog Cloud 수집 API에 직접 POST한다(SDK 없음, 쿠키 없음). 토스 채널은 앱인토스 콘솔 핵심 지표(활성: 7일 이후 재방문, 전환: 장소 저장·지도 열기)를 위해 `place_saved`·`map_opened`만 토스 SDK `Analytics.log`에도 보낸다(`lib/analytics.ts`의 `TOSS_EVENTS`, 2026-11-25 사용자 결정). 이벤트·속성이나 기기 저장 항목을 바꾸면 `screens/Privacy.tsx`(`#/privacy`)의 처리방침과 시행일도 같이 고친다. 채널 분기는 `lib/channel.ts`와 `lib/analytics.ts` 두 곳에서만.
+- 분석 호출은 `lib/analytics.ts`의 `track()`을 통해서만. 웹은 PostHog Cloud 수집 API에 직접 POST한다(SDK 없음, 쿠키 없음). 토스 채널은 앱인토스 콘솔 핵심 지표(활성: 7일 이후 재방문, 전환: 장소 저장·지도 열기)를 위해 `place_saved`·`map_opened`만 토스 SDK `Analytics.log`에도 보낸다(`lib/analytics.ts`의 `TOSS_EVENTS`, 2026-11-25 사용자 결정). 이벤트·속성이나 기기 저장 항목을 바꾸면 `screens/Privacy.tsx`(`#/privacy`)의 처리방침과 시행일도 같이 고친다. 채널 분기는 `lib/channel.ts`와 `lib/analytics.ts` 두 곳에서만(빌드 설정 `vite.config.ts`의 content.json preload만 예외).
 - 캘린더 파일(.ics) 내려받기와 저장 목록 공유 링크는 웹만(`lib/channel.ts`의 `SUPPORTS_CALENDAR`·`SUPPORTS_KEEP_LINK`). 토스 미니앱은 파일을 내려받아 다른 앱으로 넘길 수 없고, 웹 주소로 내보내지 않는다.
 - 거리는 직선 거리만 쓴다(`lib/geo.ts`). 도보·이동 시간은 출처가 없어 쓰지 않는다.
 - 다크 모드는 웹만. 기본은 기기 설정을 따르고, 설정 화면(`#/settings`)에서 시스템·라이트·다크를 고를 수 있다(`lib/storage.ts`의 `tsugi:theme`). 앱인토스는 다크 모드를 지원하지 않아 라이트로 고정하고 설정의 테마 항목을 숨긴다(`lib/channel.ts`의 `SUPPORTS_THEME`·`applyColorMode`). 다크 색 값은 `tokens.css`의 `[data-theme='dark']` 블록에만 쓴다.
+
+## 콘텐츠 읽기·오프라인 (2026-12-03 사용자 결정)
+- 웹은 콘텐츠를 JS 번들에 싣지 않는다. 같은 배포의 `/content.json` 하나만 읽고(`lib/content.ts`의 `loadContent`), 받은 뒤에 화면을 그린다. 번들에 실으면 같은 내용을 두 번 받고, 카드만 바뀐 날에도 JS 이름이 바뀐다. 토스는 `.ait` 내장본으로 그린 뒤 Pages의 최신본이 더 새로우면 바꾼다(`lib/channel.ts`의 `BUNDLED_CONTENT`).
+- `content.json`의 `builtAt`은 `content/`를 마지막으로 고친 커밋 시각이다(`build-content.mjs`). 빌드 시각을 넣으면 매일 재빌드 때마다 파일이 달라진다.
+- react·maplibre-gl은 따로 묶는다(`vite.config.ts`의 `manualChunks`). 앱 코드만 고친 배포에서 다시 받지 않게 하려는 것이다.
+- 오프라인 캐시는 웹만, 서비스 워커 `scripts/sw.js` 하나(라이브러리 없음). 첫 화면·앱 JS·CSS·`content.json`·장소 그림을 기기에 두고, 다른 사이트에서 오는 것(지도 타일·글꼴·통계)은 건드리지 않는다. 규칙은 파일 머리말에 있다. 끌 때는 파일을 지우지 말고 등록 해제하는 내용으로 바꿔 배포한다. 캐시에 넣는 것을 바꾸면 처리방침 5절도 고친다.
 
 ## 검사
 모든 PR은 `cd app && npm run validate && npm test && npm run build`와 `node --test scripts/*.test.mjs`가 통과해야 한다. 단위 테스트는 날짜 필터·만료·저장(보관 링크 포함) 로직(앱 `lib/dates.ts`, 스크립트 `scripts/lib.mjs`)과 레이더·감시 판정 규칙에만 쓴다.
