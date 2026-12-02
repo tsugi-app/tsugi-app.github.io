@@ -9,6 +9,7 @@
 - `docs/IMAGES.md` — 장소 대표 이미지(Claude가 그린 SVG) 화풍·팔레트·캔버스·검토 규칙.
 - `content/` — 장소·소식·편집 판단·확인 기록 JSON. 장소 1개 = 파일 1개.
 - `scripts/` — `validate.mjs`(규칙 검사), `build-content.mjs`(→ `app/public/content.json`), `build-share.mjs`(vite build 뒤 `dist/c/<도시|동네|취향>/`·`dist/k/`(저장 목록 링크)에 앱으로 넘기는 OG 미리보기 페이지, `dist/p/<id>/`에 장소 페이지(상세와 같은 내용을 미리 그리고 앱 스크립트를 걸어, 앱이 뜨면 그 자리에서 상세 화면이 된다 — `lib/router.ts`의 `adoptPathEntry`. 소식이 끝나 피드에서 빠진 곳은 noindex), `dist/m/<YYYY-MM>/<도시|동네>/`에 검색용 월별 랜딩(이번 달부터 3개 달, 앱 CSS를 그대로 건다)과 `sitemap.xml`(첫 화면·장소 페이지·월별 랜딩) 생성, 웹 채널만), `build-sw.mjs`(→ `dist/sw.js` 오프라인 캐시용 서비스 워커. 원본은 `scripts/sw.js`, 웹 채널만), `build-feed.mjs`(→ `dist/feed.xml`·`dist/feed/<도시>.xml` Atom 피드, 항목 날짜는 소식 파일이 처음 커밋된 날이라 배포 워크플로는 `fetch-depth: 0`). 의존성 없는 Node 스크립트. 소식 기간 규칙(`FRESH_DAYS` 등)은 `app/src/lib/dates.ts`와 `scripts/lib.mjs` 두 곳에 있으니 같이 고친다.
+- `.claude/skills/` — 반복 작업의 순서를 적은 프로젝트 스킬. `recheck`(매주 재확인 이슈 처리, 대상 목록은 `due.mjs`). 판단 기준은 이 문서에 두고 스킬에는 순서만 적는다.
 - `.github/workflows/` — `ci.yml`(PR 검사), `deploy-pages.yml`(main → Pages, 매일 03:00 KST 재빌드), `recheck.yml`(매주 월 재확인 이슈), `radar.yml`(10분마다 후보 레이더), `watchdog.yml`(매일: 레이더 12시간 무실행·리포 50일 무활동이면 이슈).
 
 ## 후보 레이더
