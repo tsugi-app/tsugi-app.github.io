@@ -4,7 +4,9 @@
 // 이 감시 자체도 예약 실행이라, 60일 규칙에 걸리면 같이 멈춘다. 그래서 50일에 미리 경고한다.
 import { GITHUB_REPO, GITHUB_TOKEN, gh } from './lib.mjs';
 
-const RADAR_MAX_HOURS = 24;
+// 레이더의 주 자료인 뉴스 사이트맵은 최신 약 2,000건(평일 16~24시간치)만 담는다. 그보다 오래 멈추면 그 사이 글은 다시 읽을 수 없어서,
+// 창의 절반쯤에서 알린다. (GitHub 예약 실행은 10분마다로 걸어도 실제로는 하루 3번쯤, 간격 중앙값 7시간 — 2026-11~12 실측)
+export const RADAR_MAX_HOURS = 12;
 const STALE_DAYS = 50;
 const LABEL = 'watchdog';
 
@@ -18,11 +20,11 @@ export function evaluate({ lastRadarSuccess, lastCommitAt }) {
     const h = lastRadarSuccess ? Math.round(hoursSince(lastRadarSuccess)) : null;
     problems.push({
       key: 'radar-stalled',
-      title: '레이더가 24시간 넘게 돌지 않았습니다',
+      title: `레이더가 ${RADAR_MAX_HOURS}시간 넘게 돌지 않았습니다`,
       body: [
         h === null ? '성공한 레이더 실행 기록이 없습니다.' : `마지막 성공 실행: ${lastRadarSuccess} (${h}시간 전)`,
         '',
-        'GitHub 예약 실행은 늦어지거나 빠질 수 있습니다. Actions → Candidate radar → Run workflow로 수동 실행해 보고, 계속 안 돌면 워크플로가 비활성화되었는지(Enable workflow 버튼) 확인하세요.',
+        'GitHub 예약 실행은 늦어지거나 빠질 수 있습니다. 뉴스 사이트맵이 담는 시간(평일 16~24시간)을 넘기면 그 사이 보도자료는 놓칩니다. Actions → Candidate radar → Run workflow로 수동 실행해 보고, 계속 안 돌면 워크플로가 비활성화되었는지(Enable workflow 버튼) 확인하세요.',
       ].join('\n'),
     });
   }

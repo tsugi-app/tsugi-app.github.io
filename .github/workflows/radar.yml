@@ -12,6 +12,8 @@ on:
 permissions:
   contents: read
   issues: write
+  # 지난 성공 실행 시각을 읽어 '수집 공백'을 판정한다 (scripts/radar.mjs)
+  actions: read
 
 concurrency:
   group: radar

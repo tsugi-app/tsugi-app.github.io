@@ -342,6 +342,26 @@ export function formatComment(cands, now = new Date()) {
   return lines.join('\n');
 }
 
+// 지난 실행 뒤로 읽지 못한 구간. 뉴스 사이트맵은 최신 약 2,000건만 담아서(평일 16~24시간치),
+// 지난 성공 실행이 사이트맵에서 가장 오래된 글보다 앞서면 그 사이에 나온 글은 이번에도 읽지 못한 것이다.
+// 예약 실행이 몇 분 늦는 것은 흔하므로 GAP_MIN_MINUTES보다 짧은 틈은 알리지 않는다.
+export const GAP_MIN_MINUTES = 30;
+
+export function coverageGap(lastRunAt, news) {
+  const last = Date.parse(lastRunAt ?? '');
+  const times = news.map((n) => Date.parse(n.date)).filter(Number.isFinite);
+  if (!Number.isFinite(last) || times.length === 0) return null;
+  const oldest = Math.min(...times);
+  if (oldest - last <= GAP_MIN_MINUTES * 60_000) return null;
+  return { from: new Date(last).toISOString(), to: new Date(oldest).toISOString() };
+}
+
+export function formatGap(gap) {
+  const fmt = (iso) =>
+    new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Tokyo', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date(iso));
+  return `> ⚠️ **수집 공백** ${fmt(gap.from)} ~ ${fmt(gap.to)} (JST) — 레이더 실행이 늦어 이 사이 보도자료는 읽지 못했습니다. 필요하면 PR TIMES에서 직접 확인하세요.`;
+}
+
 export const ISSUE_BODY = [
   '이번 주 PR TIMES 보도자료(RSS·뉴스 사이트맵) 중 츠기가 다루는 동네(`app/src/lib/labels.json`)의 새로 오픈·기간 한정·리뉴얼 소식을 10분마다 자동으로 모읍니다. 새 후보는 이 본문 아래에 추가됩니다(댓글은 알림 메일이 가서 쓰지 않습니다).',
   '',
@@ -349,6 +369,8 @@ export const ISSUE_BODY = [
   '1. 아래 후보 중 카드로 만들 만한 곳에 체크합니다. 여행자가 가 볼 이유가 없는 곳은 무시합니다.',
   '2. Claude에게 "이번 주 레이더에서 체크한 후보로 카드 초안 만들어줘"라고 요청합니다.',
   '3. 날짜·예약 조건은 공식 페이지에서 다시 확인한 뒤 PR을 병합합니다.',
+  '',
+  'GitHub 예약 실행이 늦어 읽지 못한 시간대가 생기면 「수집 공백」으로 표시합니다.',
   '',
   '키워드 판정이라 엉뚱한 항목도 섞입니다. 자주 섞이는 단어는 `scripts/radar-lib.mjs`의 `EXCLUDE`에 추가합니다.',
 ].join('\n');
