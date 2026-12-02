@@ -129,6 +129,33 @@ test('다섯 도시의 동네를 잡고, 이름이 겹치는 다른 곳은 거�
   assert.equal(at('冬のイベントを期間限定で開催', '大阪,梅田,期間限定'), 'umeda');
 });
 
+test('넓힌 동네(신주쿠·긴자·아사쿠사·아라시야마·교토역)와 보강한 시설 이름을 잡는다 (2026-12-02)', () => {
+  const base = { description: '', link: 'https://prtimes.jp/n', corp: '', date: '' };
+  const at = (title) => classify({ ...base, title })?.hood ?? null;
+  assert.equal(at('ルミネ新宿に期間限定ショップが登場'), 'shinjuku');
+  assert.equal(at('伊勢丹新宿店でポップアップを開催'), 'shinjuku');
+  assert.equal(at('GINZA SIXに新店舗がオープン'), 'ginza');
+  assert.equal(at('洋菓子ブランドが銀座店をリニューアル'), 'ginza');
+  assert.equal(at('浅草に和カフェがオープン'), 'asakusa');
+  assert.equal(at('蔵前に文具店がオープン'), 'asakusa');
+  assert.equal(at('嵐山に抹茶スイーツ店がオープン'), 'arashiyama');
+  assert.equal(at('ジェイアール京都伊勢丹で期間限定販売'), 'kyotoeki');
+  // 新宿·銀座는 그것만으론 잡지 않는다
+  assert.equal(at('西新宿に新店舗がオープン'), null);
+  assert.equal(at('銀座コージーコーナーが期間限定スイーツを発売'), null);
+  // 이름이 겹치는 다른 곳
+  assert.equal(at('戸越銀座店がリニューアルオープン'), null);
+  assert.equal(at('浅草橋に問屋直営店がオープン'), null);
+  assert.equal(at('埼玉県嵐山町にカフェがオープン'), null);
+  // 오시는 길의 京都駅보다 행사 동네가 먼저다
+  assert.equal(at('祇園に甘味処がオープン、京都駅からバスで15分'), 'gion');
+  // 후쿠오카·삿포로 시설 이름
+  assert.equal(at('福岡PARCOで期間限定ストア'), 'tenjin');
+  assert.equal(at('博多阪急でポップアップを開催'), 'hakata');
+  assert.equal(at('狸小路に立ち飲み店がオープン'), 'odori');
+  assert.equal(at('COCONO SUSUKINOに新店舗がオープン'), 'susukino');
+});
+
 test('댓글에 도시와 동네를 함께 적는다', () => {
   const body = formatComment(
     [{ title: 't', hood: 'umeda', type: 'new', signal: 'オープン', corp: '', date: '2026-11-10T00:00:00Z', link: 'https://prtimes.jp/x' }],

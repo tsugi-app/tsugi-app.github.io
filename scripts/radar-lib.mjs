@@ -17,6 +17,39 @@ export const AREAS = [
   ['渋谷', 'shibuya'],
   ['宮下公園', 'shibuya'],
   ['MIYASHITA PARK', 'shibuya'],
+  // 新宿는 본사·사무실 주소(西新宿)에 흔해서 역·시설·번화가 이름으로만
+  ['新宿駅', 'shinjuku'],
+  ['新宿三丁目', 'shinjuku'],
+  ['新宿東口', 'shinjuku'],
+  ['新宿南口', 'shinjuku'],
+  ['ルミネ新宿', 'shinjuku'],
+  ['ルミネエスト', 'shinjuku'],
+  ['ニュウマン新宿', 'shinjuku'],
+  ['NEWoMan新宿', 'shinjuku'],
+  ['伊勢丹新宿', 'shinjuku'],
+  ['新宿伊勢丹', 'shinjuku'],
+  ['新宿高島屋', 'shinjuku'],
+  ['新宿髙島屋', 'shinjuku'],
+  ['新宿マルイ', 'shinjuku'],
+  ['新宿ミロード', 'shinjuku'],
+  ['新宿サザンテラス', 'shinjuku'],
+  ['東急歌舞伎町タワー', 'shinjuku'],
+  // 銀座는 전국 가게·상점가 이름(戸越銀座, 銀座コージーコーナー)에 흔해서 매장·시설 이름으로만
+  ['GINZA SIX', 'ginza'],
+  ['銀座三越', 'ginza'],
+  ['松屋銀座', 'ginza'],
+  ['東急プラザ銀座', 'ginza'],
+  ['Ginza Sony Park', 'ginza'],
+  ['銀座ロフト', 'ginza'],
+  ['銀座並木通り', 'ginza'],
+  ['銀座中央通り', 'ginza'],
+  ['銀座駅', 'ginza'],
+  ['銀座本店', 'ginza'],
+  ['銀座店', 'ginza'],
+  // 蔵前은 아사쿠사에서 걸어서 이어지는 동네라 함께 둔다 (浅草橋는 다른 역 — AREA_MASK)
+  ['浅草', 'asakusa'],
+  ['蔵前', 'asakusa'],
+  ['東京ミズマチ', 'asakusa'],
   // 오사카
   ['梅田', 'umeda'],
   ['グランフロント大阪', 'umeda'],
@@ -41,8 +74,32 @@ export const AREAS = [
   ['京都高島屋', 'kawaramachi'],
   ['京都髙島屋', 'kawaramachi'],
   ['花見小路', 'gion'],
+  // 嵐山은 사이타마현 嵐山町(란잔)과 겹친다 — AREA_MASK
+  ['嵐山', 'arashiyama'],
+  ['嵯峨野', 'arashiyama'],
+  ['渡月橋', 'arashiyama'],
+  // 京都駅은 다른 동네 소식의 오시는 길(「京都駅からバスで」)에도 나와서 교토의 맨 뒤에 둔다
+  ['京都駅', 'kyotoeki'],
+  ['ジェイアール京都伊勢丹', 'kyotoeki'],
+  ['JR京都伊勢丹', 'kyotoeki'],
+  ['京都ポルタ', 'kyotoeki'],
+  ['京都タワー', 'kyotoeki'],
+  ['イオンモールKYOTO', 'kyotoeki'],
   // 후쿠오카 — 博多는 상품명(博多ラーメン 등)에 흔해서 역·시설 이름으로만
   ['天神', 'tenjin'],
+  // 이름에 天神이 없는 텐진 시설과 이어진 동네(大名·薬院). 大名는 흔한 말이라 福岡이 붙은 표기·시설 이름만
+  ['福岡PARCO', 'tenjin'],
+  ['福岡パルコ', 'tenjin'],
+  ['ソラリアプラザ', 'tenjin'],
+  ['ソラリアステージ', 'tenjin'],
+  ['岩田屋本店', 'tenjin'],
+  ['福岡三越', 'tenjin'],
+  ['ONE FUKUOKA BLDG', 'tenjin'],
+  ['ワンビル', 'tenjin'],
+  ['福岡大名', 'tenjin'],
+  ['大名ガーデンシティ', 'tenjin'],
+  ['警固公園', 'tenjin'],
+  ['薬院', 'tenjin'],
   ['博多駅', 'hakata'],
   ['JR博多シティ', 'hakata'],
   ['アミュプラザ博多', 'hakata'],
@@ -50,16 +107,39 @@ export const AREAS = [
   ['キャナルシティ博多', 'hakata'],
   ['博多リバレイン', 'hakata'],
   ['中洲川端', 'hakata'],
+  ['博多阪急', 'hakata'],
+  ['博多マルイ', 'hakata'],
+  ['博多デイトス', 'hakata'],
+  ['マイング', 'hakata'],
+  ['博多バスターミナル', 'hakata'],
+  ['博多座', 'hakata'],
+  ['櫛田神社', 'hakata'],
+  ['川端通商店街', 'hakata'],
   // 삿포로 — 大通り는 흔한 말이라 삿포로가 붙은 표기만
   ['大通公園', 'odori'],
   ['札幌大通', 'odori'],
+  ['さっぽろテレビ塔', 'odori'],
+  ['札幌テレビ塔', 'odori'],
+  ['札幌PARCO', 'odori'],
+  ['札幌パルコ', 'odori'],
+  ['札幌三越', 'odori'],
+  ['丸井今井札幌', 'odori'],
+  ['さっぽろ地下街', 'odori'],
+  ['オーロラタウン', 'odori'],
+  ['ポールタウン', 'odori'],
+  ['狸小路', 'odori'],
+  ['moyuk SAPPORO', 'odori'],
+  ['二条市場', 'odori'],
   ['すすきの', 'susukino'],
   ['ススキノ', 'susukino'],
+  ['SUSUKINO', 'susukino'],
+  ['中島公園', 'susukino'],
 ];
 
 // 지역어처럼 보이지만 다른 곳인 말. 지역어를 찾기 전에 지운다.
 // 天神橋·天神祭는 오사카, 祇園山笠·博多祇園은 후쿠오카 축제다.
-export const AREA_MASK = ['天神橋', '天神祭', '祇園山笠', '博多祇園'];
+// 戸越銀座는 시나가와의 상점가, 浅草橋는 아사쿠사와 다른 역, 嵐山町·嵐山渓谷은 사이타마현이다.
+export const AREA_MASK = ['天神橋', '天神祭', '祇園山笠', '博多祇園', '戸越銀座', '浅草橋', '嵐山町', '嵐山渓谷'];
 
 // 소식어: 하나라도 있어야 후보. 값은 updates의 type 추정치.
 export const SIGNALS = [
