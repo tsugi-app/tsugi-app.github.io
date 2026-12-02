@@ -185,42 +185,42 @@ export function MapScreen({ content, query: rawQuery }: { content: Content; quer
         }
       />
       {/* 저장한 곳(하트)은 줄 맨 앞에 둔다. 칩이 많아 가로 스크롤 끝에 있으면 보이지 않아서다. */}
-      {area.cities.length > 1 && (
-        <ChipRow className="map-chips" label="도시">
-          {savedChip}
-          <span className="chip-sep" aria-hidden />
-          <button className="chip" aria-pressed={!city} onClick={() => pickCity(ALL)}>
+      {/* 도시 → 동네는 한 줄에서 잇는다 (발견 탭과 같다). 도시를 고르면 「‹ 도시」 칩 + 그 도시의 동네로 바뀐다. */}
+      <ChipRow className="map-chips" label={city ? '동네' : '도시'}>
+        {savedChip}
+        {(area.cities.length > 1 || area.hoods.length > 0) && <span className="chip-sep" aria-hidden />}
+        {area.cities.length > 1 && !city && (
+          <>
+            <button className="chip" aria-pressed>
+              전체
+            </button>
+            {area.cities.map((c) => (
+              <button key={c} className="chip" aria-pressed={false} onClick={() => pickCity(c)}>
+                {CITY_LABEL[c]}
+              </button>
+            ))}
+          </>
+        )}
+        {area.cities.length > 1 && city && (
+          <>
+            <button className="chip" aria-pressed aria-label={`${CITY_LABEL[city]}, 도시 다시 고르기`} onClick={() => pickCity(ALL)}>
+              <Icon name="back" size={16} />
+              {CITY_LABEL[city]}
+            </button>
+            {area.hoods.length > 0 && <span className="chip-sep" aria-hidden />}
+          </>
+        )}
+        {area.cities.length <= 1 && area.hoods.length > 0 && (
+          <button className="chip" aria-pressed={!hood} onClick={() => setParams({ city, hood: '' })}>
             전체
           </button>
-          {area.cities.map((c) => (
-            <button key={c} className="chip" aria-pressed={city === c} onClick={() => pickCity(city === c ? ALL : c)}>
-              {CITY_LABEL[c]}
-            </button>
-          ))}
-        </ChipRow>
-      )}
-      {(area.hoods.length > 0 || area.cities.length <= 1) && (
-        <ChipRow className="map-chips" label="동네">
-          {area.cities.length <= 1 && (
-            <>
-              {savedChip}
-              {area.hoods.length > 0 && <span className="chip-sep" aria-hidden />}
-            </>
-          )}
-          {area.hoods.length > 0 && (
-            <>
-              <button className="chip" aria-pressed={!hood} onClick={() => setParams({ city, hood: '' })}>
-                {area.cities.length > 1 && city ? `${CITY_LABEL[city]} 전체` : '전체'}
-              </button>
-              {area.hoods.map((h) => (
-                <button key={h} className="chip" aria-pressed={hood === h} onClick={() => setParams({ city, hood: hood === h ? '' : h })}>
-                  {HOOD_LABEL[h]}
-                </button>
-              ))}
-            </>
-          )}
-        </ChipRow>
-      )}
+        )}
+        {area.hoods.map((h) => (
+          <button key={h} className="chip" aria-pressed={hood === h} onClick={() => setParams({ city, hood: hood === h ? '' : h })}>
+            {HOOD_LABEL[h]}
+          </button>
+        ))}
+      </ChipRow>
 
       {list ? (
         <MapList views={views} onlySaved={onlySaved} />

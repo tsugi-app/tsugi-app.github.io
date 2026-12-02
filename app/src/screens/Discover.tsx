@@ -145,28 +145,34 @@ export function Discover({ content, query: rawQuery }: Props) {
             </button>
           </div>
         )}
-        {!anchor && area.cities.length > 1 && (
+        {/* 도시 → 동네는 한 줄에서 잇는다. 도시를 고르면 그 줄이 「‹ 도시」 칩 + 그 도시의 동네로 바뀌고, 도시 칩을 누르면 도시 목록으로 돌아간다. */}
+        {!anchor && area.cities.length > 1 && !city && (
           <ChipRow label="도시">
-            <button className="chip" aria-pressed={!city} onClick={() => pickCity('')}>
+            <button className="chip" aria-pressed>
               전체
             </button>
             {area.cities.map((c) => (
-              <button
-                key={c}
-                className="chip"
-                aria-pressed={city === c}
-                onClick={() => pickCity(city === c ? '' : c)}
-              >
+              <button key={c} className="chip" aria-pressed={false} onClick={() => pickCity(c)}>
                 {CITY_LABEL[c]}
               </button>
             ))}
           </ChipRow>
         )}
-        {!anchor && area.hoods.length > 0 && (
+        {!anchor && city && (area.cities.length > 1 || area.hoods.length > 0) && (
           <ChipRow label="동네">
-            <button className="chip" aria-pressed={!hood} onClick={() => setParams({ city, hood: '' })}>
-              {area.cities.length > 1 && city ? `${CITY_LABEL[city]} 전체` : '전체'}
-            </button>
+            {area.cities.length > 1 ? (
+              <>
+                <button className="chip" aria-pressed aria-label={`${CITY_LABEL[city]}, 도시 다시 고르기`} onClick={() => pickCity('')}>
+                  <Icon name="back" size={16} />
+                  {CITY_LABEL[city]}
+                </button>
+                {area.hoods.length > 0 && <span className="chip-sep" aria-hidden />}
+              </>
+            ) : (
+              <button className="chip" aria-pressed={!hood} onClick={() => setParams({ city, hood: '' })}>
+                전체
+              </button>
+            )}
             {area.hoods.map((h) => (
               <button key={h} className="chip" aria-pressed={hood === h} onClick={() => setParams({ city, hood: hood === h ? '' : h })}>
                 {HOOD_LABEL[h]}
