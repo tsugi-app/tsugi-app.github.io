@@ -6,16 +6,17 @@ import { Icon } from '../components/Icon';
 import { showSnackbar } from '../components/Snackbar';
 import { track } from '../lib/analytics';
 import { getPosition, googleMapsUrl, openExternal } from '../lib/channel';
+import { ChipRow } from '../components/ChipRow';
 import { areaFilter, type PlaceView, viewOf } from '../lib/content';
 import { todayTokyo } from '../lib/dates';
 import { distanceLabel, distanceM, formatDistance } from '../lib/geo';
 import { go, hrefTo } from '../lib/router';
-import { useSaved } from '../lib/storage';
+import { setLastCity, useLastCity, useSaved } from '../lib/storage';
 import { areaLabel, CITY_LABEL, type Content, HOOD_LABEL, type Hood, TAG_LABEL, TYPE_LABEL, citiesWithPlaces } from '../lib/types';
 
 // 지도 탭 — docs/MAP_PLAN.md §3.
 //   #/map              지도 (MapLibre + OpenFreeMap Positron, 지도 탭에 들어갈 때만 내려받는다)
-//   #/map              처음 들어오면 첫 도시(labels.json 순서, 지금은 도쿄)의 첫 장소를 가운데에 보여 준다
+//   #/map              처음 들어오면 마지막에 고른 도시(없으면 첫 도시: labels.json 순서, 지금은 도쿄)의 첫 장소를 가운데에 보여 준다
 //   #/map?city=all     모든 도시 (「전체」 칩)
 //   #/map?city=…&hood=…  도시·동네만 (발견 탭과 같은 필터, lib/content.ts의 areaFilter)
 //   #/map?saved=1      저장한 곳만
@@ -31,15 +32,17 @@ const ALL = 'all';
 export function MapScreen({ content, query: rawQuery }: { content: Content; query: URLSearchParams }) {
   const saved = useSaved();
   const today = todayTokyo();
-  // 필터 없이 들어오면(탭 바의 「지도」) 첫 도시로 시작한다. 전국을 한 화면에 맞추면 마커가 점으로만 보여서다.
+  const lastCity = useLastCity();
+  // 필터 없이 들어오면(탭 바의 「지도」) 마지막에 고른 도시, 없으면 첫 도시로 시작한다. 전국을 한 화면에 맞추면 마커가 점으로만 보여서다.
   const entry = !rawQuery.get('city') && !rawQuery.get('hood') && rawQuery.get('saved') !== '1';
   const query = useMemo(() => {
     if (!entry) return rawQuery;
-    const first = citiesWithPlaces(content.places)[0];
+    const cities = citiesWithPlaces(content.places);
+    const first = cities.find((c) => c === lastCity) ?? cities[0];
     const q = new URLSearchParams(rawQuery);
     if (first) q.set('city', first);
     return q;
-  }, [rawQuery, entry, content]);
+  }, [rawQuery, entry, content, lastCity]);
   const area = useMemo(() => areaFilter(content.places, query), [content, query]);
   const { city, hood } = area;
   const onlySaved = query.get('saved') === '1';
@@ -122,6 +125,11 @@ export function MapScreen({ content, query: rawQuery }: { content: Content; quer
     go(`/map${s ? `?${s}` : ''}`);
   };
 
+  const pickCity = (c: string) => {
+    setLastCity(c === ALL ? '' : c);
+    setParams({ city: c, hood: '' });
+  };
+
   const select = (ids: string[] | null) => {
     setGroup(ids);
     setSelected(ids?.[0] ?? null);
@@ -178,21 +186,21 @@ export function MapScreen({ content, query: rawQuery }: { content: Content; quer
       />
       {/* 저장한 곳(하트)은 줄 맨 앞에 둔다. 칩이 많아 가로 스크롤 끝에 있으면 보이지 않아서다. */}
       {area.cities.length > 1 && (
-        <div className="chip-row map-chips" role="group" aria-label="도시">
+        <ChipRow className="map-chips" label="도시">
           {savedChip}
           <span className="chip-sep" aria-hidden />
-          <button className="chip" aria-pressed={!city} onClick={() => setParams({ city: ALL, hood: '' })}>
+          <button className="chip" aria-pressed={!city} onClick={() => pickCity(ALL)}>
             전체
           </button>
           {area.cities.map((c) => (
-            <button key={c} className="chip" aria-pressed={city === c} onClick={() => setParams({ city: city === c ? ALL : c, hood: '' })}>
+            <button key={c} className="chip" aria-pressed={city === c} onClick={() => pickCity(city === c ? ALL : c)}>
               {CITY_LABEL[c]}
             </button>
           ))}
-        </div>
+        </ChipRow>
       )}
       {(area.hoods.length > 0 || area.cities.length <= 1) && (
-        <div className="chip-row map-chips" role="group" aria-label="동네">
+        <ChipRow className="map-chips" label="동네">
           {area.cities.length <= 1 && (
             <>
               {savedChip}
@@ -211,7 +219,7 @@ export function MapScreen({ content, query: rawQuery }: { content: Content; quer
               ))}
             </>
           )}
-        </div>
+        </ChipRow>
       )}
 
       {list ? (

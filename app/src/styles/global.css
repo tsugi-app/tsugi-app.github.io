@@ -198,6 +198,16 @@ p {
 .chip-row::-webkit-scrollbar {
   display: none;
 }
+/* 더 넘길 칩이 있는 쪽 끝을 흐리게 한다 (components/ChipRow.tsx가 data-fade를 단다). */
+.chip-row[data-fade='end'] {
+  mask-image: linear-gradient(to left, transparent, black var(--x10));
+}
+.chip-row[data-fade='start'] {
+  mask-image: linear-gradient(to right, transparent, black var(--x10));
+}
+.chip-row[data-fade='both'] {
+  mask-image: linear-gradient(to right, transparent, black var(--x10), black calc(100% - var(--x10)), transparent);
+}
 .chip {
   flex-shrink: 0;
   height: var(--x9);
