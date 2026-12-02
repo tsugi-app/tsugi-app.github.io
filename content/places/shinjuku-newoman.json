@@ -1,0 +1,24 @@
+{
+  "id": "shinjuku-newoman",
+  "name": {
+    "ko": "뉴우먼 신주쿠",
+    "ja": "NEWoMan新宿"
+  },
+  "hood": "shinjuku",
+  "category": "mall",
+  "tags": [
+    "goods",
+    "design"
+  ],
+  "geo": {
+    "lat": 35.688541,
+    "lng": 139.702484
+  },
+  "address": "東京都新宿区新宿4-1-6 NEWoMan新宿",
+  "official": null,
+  "image": {
+    "file": "shinjuku-newoman.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

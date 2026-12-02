@@ -1,0 +1,23 @@
+{
+  "id": "asakusa-matchamon-tawaramachi",
+  "name": {
+    "ko": "맛차몬 아사쿠사 다와라마치점",
+    "ja": "MATCHAMON 浅草田原町店"
+  },
+  "hood": "asakusa",
+  "category": "cafe",
+  "tags": [
+    "cafe"
+  ],
+  "geo": {
+    "lat": 35.710575,
+    "lng": 139.791443
+  },
+  "address": "東京都台東区西浅草1-7-1",
+  "official": null,
+  "image": {
+    "file": "asakusa-matchamon-tawaramachi.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

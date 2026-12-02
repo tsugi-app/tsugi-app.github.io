@@ -1,0 +1,15 @@
+{
+  "placeId": "shinjuku-keio-department",
+  "checkedAt": "2026-12-02",
+  "checkedBy": "claude-draft",
+  "recheckBy": "2026-12-10",
+  "uncertain": [
+    "게이오백화점 신주쿠점 안내 페이지(keionet.com/info/shinjuku/news/snows.html)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 주최사(北海道コンフェクトグループ) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
+    "상품 가격은 보도자료에 세금 표기가 없어 note에 쓰지 않음. 정리권 배부 시간대·구매 제한 수량은 백화점 홈페이지에만 있음",
+    "좌표는 주소 검색(西新宿一丁目1番) 대표점"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000129.000110140.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}
