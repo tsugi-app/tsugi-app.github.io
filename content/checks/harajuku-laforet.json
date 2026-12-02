@@ -1,16 +1,21 @@
 {
   "placeId": "harajuku-laforet",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-03",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-03",
+  "recheckBy": "2026-12-06",
   "uncertain": [
-    "라포레 공식 POP UP 페이지(11/25)에 게시 확인(11/27~12/7, 1F ENTRANCE SPACE, 11:00~20:00). 12/4 17시 마감은 보도자료에만 있음",
-    "노벨티 내용은 보도자료에 없음"
+    "12/4 17시 마감은 라포레 공식 NOTICE(11/1 게시)에서도 확인 — 고객 초대 파티로 관 전체가 17시까지. 공식 POP UP 페이지(12/3)의 기간·층·시간(11/27~12/7, 1F ENTRANCE SPACE, 11:00~20:00)도 그대로",
+    "노벨티 내용은 보도자료에 없음",
+    "SORIN은 12/7 종료. 공식 POP UP SHOP 목록(12/3)의 다른 팝업은 EXPO2027 오피셜 스토어(B0.5F, ~1/31)·UOOYAA(2F, ~1/31)·TOKYO DESIGNERS SALON(2F CONTAINER, 12/3~9) — 다음 소식 후보로만 적어 둠, 어느 것을 카드로 쓸지는 다음 재확인 때 정함",
+    "연말연시는 쉬지 않고 12/31·1/1만 11:00~18:00(공식 NOTICE 12/1 게시) — SORIN 기간 밖이라 카드에는 쓰지 않음"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000004612.000018505.html",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://www.laforet.ne.jp/",
-    "https://www.laforet.ne.jp/pop_up_shop/sorin_2611/"
+    "https://www.laforet.ne.jp/pop_up_shop/sorin_2611/",
+    "https://www.laforet.ne.jp/notice/?id=73",
+    "https://www.laforet.ne.jp/pop_up_shop/",
+    "https://www.laforet.ne.jp/notice/?id=47"
   ]
 }
