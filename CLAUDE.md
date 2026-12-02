@@ -30,7 +30,7 @@
 
 ## 콘텐츠 읽기·오프라인 (2026-12-03 사용자 결정)
 - 웹은 콘텐츠를 JS 번들에 싣지 않는다. 같은 배포의 `/content.json` 하나만 읽고(`lib/content.ts`의 `loadContent`), 받은 뒤에 화면을 그린다. 번들에 실으면 같은 내용을 두 번 받고, 카드만 바뀐 날에도 JS 이름이 바뀐다. 토스는 `.ait` 내장본으로 그린 뒤 Pages의 최신본이 더 새로우면 바꾼다(`lib/channel.ts`의 `BUNDLED_CONTENT`).
-- `content.json`의 `builtAt`은 `content/`를 마지막으로 고친 커밋 시각이다(`build-content.mjs`). 빌드 시각을 넣으면 매일 재빌드 때마다 파일이 달라진다.
+- `content.json`의 `builtAt`은 `content/`가 그 브랜치에 마지막으로 들어온 시각이다(`build-content.mjs`, main에서는 병합 커밋 시각). 빌드 시각을 넣으면 매일 재빌드 때마다 파일이 달라진다.
 - react·maplibre-gl은 따로 묶는다(`vite.config.ts`의 `manualChunks`). 앱 코드만 고친 배포에서 다시 받지 않게 하려는 것이다.
 - 오프라인 캐시는 웹만, 서비스 워커 `scripts/sw.js` 하나(라이브러리 없음). 첫 화면·앱 JS·CSS·`content.json`·장소 그림을 기기에 두고, 다른 사이트에서 오는 것(지도 타일·글꼴·통계)은 건드리지 않는다. 규칙은 파일 머리말에 있다. 끌 때는 파일을 지우지 말고 등록 해제하는 내용으로 바꿔 배포한다. 캐시에 넣는 것을 바꾸면 처리방침 5절도 고친다.
 

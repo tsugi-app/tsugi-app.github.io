@@ -7,14 +7,16 @@ import { APP_PUBLIC, CONTENT, ROOT, readDir } from './lib.mjs';
 
 const strip = ({ _note, ...rest }) => rest; // _note는 편집자 메모, 번들에서 제외
 
-// builtAt은 content/를 마지막으로 고친 커밋 시각이다. 빌드할 때마다 바뀌면 매일 재빌드 때 content.json이 달라져
+// builtAt은 content/가 이 브랜치에 마지막으로 들어온 시각이다. 빌드할 때마다 바뀌면 매일 재빌드 때 content.json이 달라져
 // 다시 온 사람이 같은 내용을 또 내려받는다. 토스 번들은 이 값이 더 큰 쪽을 최신본으로 본다(app/src/lib/content.ts).
+// --first-parent로 병합 커밋의 시각을 쓴다. 브랜치에서 쓴 커밋 시각을 쓰면, 카드를 써 둔 뒤에 만든 .ait가
+// 그 카드가 나중에 병합돼도 Pages 쪽을 옛것으로 보고 받지 않는다.
 // git 기록이 없거나(압축 파일로 받은 경우) 커밋하지 않은 콘텐츠가 있으면 지금 시각을 쓴다.
 function contentBuiltAt() {
   try {
     const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
     if (git('status', '--porcelain', '--', 'content', 'scripts/build-content.mjs')) return new Date().toISOString();
-    const at = git('log', '-1', '--format=%cI', '--', 'content', 'scripts/build-content.mjs');
+    const at = git('log', '-1', '--first-parent', '--format=%cI', '--', 'content', 'scripts/build-content.mjs');
     if (at) return new Date(at).toISOString();
   } catch {
     // git 없음
