@@ -1,16 +1,17 @@
 {
   "placeId": "shibuya-akino-table",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-04",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-05",
+  "recheckBy": "2026-12-25",
   "uncertain": [
-    "가게 공식 사이트(akino-table.jp)·시부야 스트림 사이트는 11/26 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(スープストックトーキョー) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
-    "런치 세트 가격은 보도자료에 없음. ブイヤベース·グラタン 등 세금 표기가 없는 가격은 note에 쓰지 않음",
-    "휴무일은 「渋谷ストリームに準ずる」만 있음",
+    "시부야 스트림 공식 매장 페이지(12/4 접속)에서 영업시간 11:00-23:00(FOOD L.O. 22:00, DRINK L.O. 22:30)·전화번호가 보도자료와 일치 — official로 채움. 가게 자체 사이트(akino-table.jp)는 12/4 도메인이 조회되지 않음(없는 주소로 보임)",
+    "런치 가격: 예약 페이지(TableCheck, 12/4)에 같은 이름의 「ランチコース」가 1,390엔·1,720엔(세금 포함) 둘 실려 있고 차이가 적혀 있지 않음, 스트림 페이지는 예산 범위만 — note에는 쓰지 않음. ブイヤベース·グラタン 등 세금 표기가 없는 가격도 쓰지 않음",
+    "휴무일은 「渋谷ストリームに準ずる」만 있음. 연말연시 영업은 스트림·보도자료에서 찾지 못함 — 다음 재확인 때 볼 곳",
     "좌표는 渋谷三丁目21番 대표점"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000161.000062610.html",
+    "https://www.shibuyastream.jp/shop/detail/index_scd-000408.html",
     "https://www.tablecheck.com/ja/akinotable-shibuya",
     "https://msearch.gsi.go.jp/address-search/AddressSearch"
   ]

@@ -1,10 +1,10 @@
 {
   "placeId": "omotesando-francais",
-  "checkedAt": "2026-11-20",
+  "checkedAt": "2026-12-04",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-05",
+  "recheckBy": "2026-12-18",
   "uncertain": [
-    "브랜드 공식 사이트(sucreyshopping.jp/francais) 매장 페이지에서 본점 정보를 읽지 못함 — 운영사(シュクレイ) 보도자료 기준",
+    "브랜드 공식 사이트(sucreyshopping.jp/francais, 12/4 접속됨)는 온라인 숍 화면이라 본점 영업 정보·ノエルピスターシュ 게시를 읽지 못함 — 운영사(シュクレイ) 보도자료 기준, 12/4 재대조 값 변경 없음",
     "정기 휴무 표기 없음",
     "좌표는 南青山五丁目6番 블록 기준"
   ],
