@@ -1,17 +1,19 @@
 {
   "placeId": "shibuya-uplight-coffee",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-05",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-06",
+  "recheckBy": "2026-12-19",
   "uncertain": [
-    "UPLIGHT COFFEE 공식 페이지를 찾지 못함 — 번지 주소·평소 영업시간·휴무 미확인. 보도자료는 「渋谷駅 B7出口 直結 東口地下広場 地下2F」만 표기(주최 Audible 보도자료 기준)",
+    "Audible STORY HOUSE(11/27~12/6)는 12/5 주최 보도자료와 다시 대조, 기간·시간·음료 가격(700·750·900엔) 그대로. 12/6 종료 뒤 소식 없음 — 화면에서 빠짐. 다음 소식은 찾지 못함",
+    "UPLIGHT COFFEE 공식 페이지를 12/5에도 확인하지 못함 — 검색에 나온 운영사 추정 페이지(transit-web.com/content/shops/uplight_coffee/)는 404, 번지 주소·평소 영업시간·휴무 미확인. 검색 요약에 나온 번지(渋谷2-23-16)는 맛집 사이트 기준이라 쓰지 않음. 주소는 보도자료의 「渋谷駅 B7出口 直結 東口地下広場 地下2F」 그대로. 편집자가 직접 열어 볼 곳",
     "좌표는 渋谷二丁目23番 대표점(동쪽 출구 지하광장 위 근사값)",
     "시청 작품의 언어 표기 없음 — 일본 오디블(audible.co.jp) 행사, 「ハリー・ポッター」 시리즈·韓国コンテンツ 언급만 있음",
     "오리지널 굿즈 수량 표기 없음(없어지면 종료)",
-    "오디블 공식 사이트(audible.co.jp)는 12/3 재확인 때도 작업 환경 네트워크에서 막혀 열지 못함(허용 목록에 없음). 이번 행사 공식 페이지 주소를 몰라 허용 추가는 하지 않음 — 12/3은 주최 보도자료(접속 확인)와 다시 대조, 값 변경 없음"
+    "오디블 공식 사이트(audible.co.jp)는 12/5 첫 화면이 열림(200). 다만 첫 화면에 이번 행사 안내가 없고 보도자료에도 행사 페이지 주소가 없어 공식 사이트 쪽 게시는 대조하지 못함"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000358.000036126.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.audible.co.jp/"
   ]
 }

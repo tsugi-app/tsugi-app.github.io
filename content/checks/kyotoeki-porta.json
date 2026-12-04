@@ -1,15 +1,20 @@
 {
   "placeId": "kyotoeki-porta",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-05",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-08",
+  "recheckBy": "2026-12-12",
   "uncertain": [
-    "교토 포르타 사이트(porta.co.jp)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 주최사(メモリーテックつくば サン宝石) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
-    "포르타 쪽 게시 여부를 확인하지 못함. 가격은 보도자료에 없음",
+    "포르타 행사 페이지(event/detail/443)에는 기간·장소와 「最終日は18:00に営業終了」만 있고 11:00~20:00은 주최사 보도자료에만 있음(포르타 B2F 남쪽 구역 물판 영업시간은 10:00~20:00으로 게시)",
+    "가격은 보도자료·포르타 페이지에 없음",
+    "페어가 12/13에 끝나면 소식이 없어 화면에서 빠짐. 포르타에 「京都ポルタの福袋」(2027-01-01~01-03, event/detail/510) 게시가 있지만 가게별 내용·가격이 없고, 12/31~1/2 일부 점포 휴업·시간 변경 공지(news/detail/56)의 상세가 그림 표라 읽지 못해 소식으로 넣지 않음 — 편집자가 직접 열어 볼 곳",
+    "같은 B2F 남쪽 이벤트 스페이스의 다른 팝업(UNICORK 12/1~12/16 등)은 개별 브랜드 판매라 넣지 않음",
     "좌표는 주소 검색(東塩小路町902番地) 값"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000136.000148433.html",
+    "https://www.porta.co.jp/event/detail/443",
+    "https://www.porta.co.jp/access",
+    "https://www.porta.co.jp/company",
     "https://msearch.gsi.go.jp/address-search/AddressSearch"
   ]
 }

@@ -1,16 +1,19 @@
 {
   "placeId": "omotesando-super-a-market-space2",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-05",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-06",
+  "recheckBy": "2027-01-02",
   "uncertain": [
-    "SUPER A MARKET 사이트는 접속되지 않음 — 운영사(トゥモローランド) 공식 뉴스와 보도자료가 기간·주소·영업시간·화요일 휴무 모두 일치(12/3 재대조, 변경 없음)",
+    "CABaN HOME(11/21~12/6)은 12/5 운영사(トゥモローランド) 공식 뉴스·보도자료와 다시 대조, 기간·주소·영업시간·화요일 휴무 그대로. 12/6 종료 뒤 소식 없음 — 화면에서 빠짐",
+    "다음 소식은 トゥモローランド 공식 뉴스 목록(store.tomorrowland.co.jp/news/, 12/5)까지 찾아봄: SPACE 2에서 여는 다음 행사 게시 없음(「THE INOUE BROTHERS... KNIT MARKET」 12/1~13은 신주쿠점이라 넣지 않음)",
+    "SUPER A MARKET 자체 사이트(superamarket.jp)는 12/5에도 호스트를 찾지 못해 열리지 않음(DNS 실패) — official은 비워 둠",
     "상품 가격 표기 없음"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000001000.000050309.html",
     "https://store.tomorrowland.co.jp/news/detail/?article_id=1152170",
     "https://www.tomorrowland.co.jp/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://store.tomorrowland.co.jp/news/"
   ]
 }

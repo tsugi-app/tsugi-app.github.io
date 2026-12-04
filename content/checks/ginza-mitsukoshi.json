@@ -1,15 +1,16 @@
 {
   "placeId": "ginza-mitsukoshi",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-05",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-08",
+  "recheckBy": "2026-12-12",
   "uncertain": [
-    "호텔 진잔소 도쿄 안내 페이지(hotel-chinzanso-tokyo.jp/page/popup_ginzamitsukoshi)·긴자 미쓰코시 사이트는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 주최사(藤田観光) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
-    "긴자 미쓰코시 쪽 게시 여부를 확인하지 못함. 완판 여부·판매 수량은 보도자료에 없음(5월 행사 때 「至高のティラミス」 연일 완판이라고만 있음)",
+    "호텔 진잔소 도쿄 안내 페이지(hotel-chinzanso-tokyo.jp/page/popup_ginzamitsukoshi)는 12/5 열림(200): 기간 12/9~12/15·本館地下2階 ギンザスイーツパークⅠ·10:00~20:00, 티라미스 1,350엔·푸딩 830엔·슈톨렌 4,200엔, 금권·주주 우대권 불가가 보도자료와 같음. 1,134엔짜리 새 케이크 2종(ショコラ キャラメル·アッサムとアプリコットのムース)은 호텔 페이지에 없고 보도자료에만 있음",
+    "긴자 미쓰코시 사이트(mistore.jp)는 12/5에도 연결 시간 초과로 열리지 않음 — 미쓰코시 쪽 게시 여부 미확인, official은 비워 둠. 편집자가 직접 열어 볼 곳. 완판 여부·판매 수량은 출처에 없음(5월 행사 때 「至高のティラミス」 연일 완판이라고만 있음)",
     "좌표는 주소 검색(銀座四丁目6番16号) 값"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000001263.000001368.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://hotel-chinzanso-tokyo.jp/page/popup_ginzamitsukoshi/"
   ]
 }

@@ -1,10 +1,11 @@
 {
   "placeId": "shibuya-river-street",
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-05",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-08",
+  "recheckBy": "2027-01-02",
   "uncertain": [
-    "조명 점등 시간",
+    "조명 점등 시간은 12/5 東急 공지 본문에 없음. 別紙 PDF(https://www.tokyu.co.jp/company/information/pdf/20260326_riverstreet_t.pdf)는 열어 보지 않음 — 편집자가 직접 열어 볼 곳",
+    "FLOWSCAPE 소식(2026-04-01~)은 시작 60일이 지나 새 소식에서 빠지고 편집 추천으로만 남음. 12/5 東急 공지에서 다음 소식은 찾지 못함",
     "좌표는 산책로 시작점(시부야 스트림) 주소 위치"
   ],
   "sources": [

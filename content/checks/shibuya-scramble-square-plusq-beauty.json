@@ -1,16 +1,23 @@
 {
   "placeId": "shibuya-scramble-square-plusq-beauty",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-05",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-08",
+  "recheckBy": "2026-12-14",
   "uncertain": [
+    "『ベルサイユのばら』 콜라보(11/26~12/9)는 12/9에 끝남. 다음 소식 「渋谷ホリデー コスメウィーク」(12/3~12/23)를 12/5에 추가하고 take를 그쪽 기준으로 바꿈 — 콜라보 내용은 update note에만 남음",
+    "place의 official은 THE WEEKS 특설 페이지(12/9 종료 행사)를 가리킴. +Q 상시 매장 페이지 주소는 확인하지 못해 그대로 둠 — 다음 재확인 때 바꿀 곳",
     "얼굴 타입 진단 요금은 보도자료·특설 페이지에 없음",
     "카페 영업시간은 보도자료·특설 페이지에 없음",
-    "보도자료는 카페 이름을 「ANNA’S by Landtman」으로, 특설 페이지는 「Landtmann」으로 표기 — 특설 페이지를 따름"
+    "보도자료는 카페 이름을 「ANNA’S by Landtman」으로, 특설 페이지는 「Landtmann」으로 표기 — 특설 페이지를 따름",
+    "5,000엔 이상 구매 증정은 특설 페이지에 +Q 한정 「オリジナルコスチュームチャーム」와 6개 점포 공통 핸드크림(선착) 두 가지가 있음. note에는 핸드크림만 적음",
+    "홀리데이 코스메 위크의 조언 행사 예약 방법·증정 조건은 브랜드마다 달라 note에 개별 값을 옮기지 않음. 「スマホ@くじ」는 12/13까지(경품 소진 시 종료)",
+    "6F Event Stage 6A 브랜드 팝업(Libroaria 12/3~12/9 등)은 매주 바뀌는 개별 브랜드 판매라 카드 소식으로 넣지 않음"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000176.000020722.html",
     "https://www.tokyu-dept.co.jp/shibuyabeautyjam/specialcontents/2026winter/index.html",
+    "https://www.tokyu-dept.co.jp/shibuyabeautyjam/feature/article.html?id=959",
+    "https://www.tokyu-dept.co.jp/shibuyabeautyjam/news/article.html?id=958",
     "https://msearch.gsi.go.jp/address-search/AddressSearch"
   ]
 }
