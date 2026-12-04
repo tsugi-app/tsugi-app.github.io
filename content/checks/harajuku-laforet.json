@@ -1,13 +1,13 @@
 {
   "placeId": "harajuku-laforet",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-05",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-06",
+  "recheckBy": "2026-12-15",
   "uncertain": [
-    "12/4 17시 마감은 라포레 공식 NOTICE(11/1 게시)에서도 확인 — 고객 초대 파티로 관 전체가 17시까지. 공식 POP UP 페이지(12/3)의 기간·층·시간(11/27~12/7, 1F ENTRANCE SPACE, 11:00~20:00)도 그대로",
-    "노벨티 내용은 보도자료에 없음",
-    "SORIN은 12/7 종료. 공식 POP UP SHOP 목록(12/4)의 다른 팝업은 The Powerpuff Girls 「ガールズの休日」(5F MAKE THE STAGE, 12/4~12/25, laforet.ne.jp/pop_up_shop/ppg_2611/ — 12/4 새로 게시)·EXPO2027 오피셜 스토어(B0.5F, ~1/31)·UOOYAA(2F, ~1/31)·TOKYO DESIGNERS SALON(2F CONTAINER, 12/3~9). 레이더 W49에는 W CONCEPT 「MONOROW」 팝업(12/8~) 후보도 있음(체크 안 됨) — 다음 소식 후보로만 적어 둠, SORIN 종료 재확인(12/6) 때 take와 함께 바꿈",
-    "연말연시는 쉬지 않고 12/31·1/1만 11:00~18:00(공식 NOTICE 12/1 게시) — SORIN 기간 밖이라 카드에는 쓰지 않음"
+    "SORIN(11/27~12/7, 1F ENTRANCE SPACE, 11:00~20:00)은 12/5 공식 POP UP 페이지·보도자료와 다시 대조, 값 그대로. 12/7 종료 뒤 화면에서 빠짐. 노벨티 내용은 보도자료에 없음",
+    "다음 소식으로 The Powerpuff Girls 「ガールズの休日」(12/4~12/25, 5F MAKE THE STAGE, 11:00~20:00)를 12/5 공식 POP UP 페이지 기준으로 추가하고 take도 이 팝업 기준으로 바꿈. 주최 측 보도자료는 찾아보지 않음 — 굿즈 전체 목록·구매 특전·입장 정리권 여부는 공식 페이지에 없어 쓰지 않음",
+    "공식 POP UP SHOP 목록(12/5)의 다른 팝업은 카드에 넣지 않음: TOKYO DESIGNERS SALON(2F CONTAINER, 12/3~9)·EXPO2027 오피셜 스토어(B0.5F, ~1/31)·UOOYAA(2F, ~1/31), 「もうすぐ開始」의 Doll mim(1F ENTRANCE SPACE, 12/9~15, laforet.ne.jp/pop_up_shop/dollmim_2611/)·DimMoire(2F CONTAINER, 12/11~15)·Fujii Kaze Prema World Tour Merch Stand(2F CONTAINER, 12/16~21). 레이더 W49의 W CONCEPT 「MONOROW」(12/8~)는 12/5 공식 목록에 없음 — 다음 재확인 때 소식 후보",
+    "연말연시는 쉬지 않고 12/31·1/1만 11:00~18:00, 1/2부터 평소대로(공식 NOTICE 12/1 게시) — 파워퍼프 걸 팝업 기간(~12/25) 밖이라 카드에는 쓰지 않음"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000004612.000018505.html",
@@ -16,6 +16,8 @@
     "https://www.laforet.ne.jp/pop_up_shop/sorin_2611/",
     "https://www.laforet.ne.jp/notice/?id=73",
     "https://www.laforet.ne.jp/pop_up_shop/",
-    "https://www.laforet.ne.jp/notice/?id=47"
+    "https://www.laforet.ne.jp/notice/?id=47",
+    "https://www.laforet.ne.jp/pop_up_shop/ppg_2611/",
+    "https://www.laforet.ne.jp/pop_up_shop/?mark=soon"
   ]
 }

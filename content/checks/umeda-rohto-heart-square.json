@@ -1,18 +1,20 @@
 {
   "placeId": "umeda-rohto-heart-square",
-  "checkedAt": "2026-11-19",
+  "checkedAt": "2026-12-05",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-09",
+  "recheckBy": "2026-12-10",
   "uncertain": [
-    "うめきた公園(umekita.com) 쪽 행사 게시는 확인 못 함 — 주최(ぴあ·日販セグモ) 보도자료와 주최 공식 사이트(pannofes.jp)는 기간·시간·입장료 일치",
+    "うめきた公園(umekita.com) 첫 화면 행사 목록(12/5, 접속됨)에 パンのフェス 게시 없음 — 주최(ぴあ·日販セグモ) 보도자료와 주최 공식 사이트(pannofes.jp, 12/5 재대조)는 기간·시간·입장료 일치",
     "좌표는 大深町 대표점(サウスパーク 안 정확한 위치 아님)",
-    "시간은 「予定」 표기, 우천 시 운영 표기 없음",
-    "가게별 출점일·판매 상품은 공식 사이트에서 순차 발표"
+    "시간은 12/5에도 「11:00～18:00（予定）」 표기, 우천 시 운영 표기 없음",
+    "가게별 한정 빵·판매일은 pannofes.jp에 게시됨(12/5 확인): 한정 빵 33개 중 おりひめandひこぼし는 12/12·13, hinami는 12/11, Boulangerie L’oiseau bleu·CAVATORA299는 12/13만 표시. 한정 빵이 없는 가게의 출점일은 11/18 보도자료 목록 기준이며 그 뒤 변경 여부는 확인 못 함"
   ],
   "sources": [
     "https://pannofes.jp/event/umekitakouen2026/",
     "https://prtimes.jp/main/html/rd/p/000004483.000011710.html",
     "https://umekita.com/ad/event/rohto_heartsquare/",
+    "https://pannofes.jp/news/",
+    "https://umekita.com/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch"
   ]
 }

@@ -1,15 +1,17 @@
 {
   "placeId": "namba-junkudo-namba",
-  "checkedAt": "2026-11-20",
+  "checkedAt": "2026-12-05",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-08",
+  "recheckBy": "2026-12-19",
   "uncertain": [
-    "서점 공식 페이지(honto.jp)가 403으로 열리지 않아 대조 못 함 — 운영사(丸善ジュンク堂書店) 보도자료 기준",
-    "종료일은 「2027年3月終了予定」뿐이라 limited 대신 new로 둠",
-    "한정 티셔츠 가격 표기 없음"
+    "서점 공식 페이지(honto.jp)가 12/5에도 403, 운영사 사이트(maruzenjunkudo.co.jp)도 403으로 열리지 않아 서점 쪽 게시는 대조 못 함 — 운영사(丸善ジュンク堂書店) 보도자료와 브랜드 공식 소식(captainstag.net, 12/5 접속됨) 기준. 둘은 시작일·주소·10:00~21:00·티셔츠 12월 상순 입고 예정이 일치. 편집자가 honto 매장 페이지를 직접 열어 볼 곳",
+    "종료일은 보도자료 「2027年3月終了予定」뿐이고 captainstag.net은 「2026年11月20日（金）～」로 종료 표기 없음 — limited 대신 new로 둠",
+    "한정 자수 티셔츠는 가격 표기 없음. 12/5 현재 실제 입고 여부를 알리는 공식 게시를 찾지 못함(「12月上旬入荷予定」 그대로)",
+    "연말연시 영업시간·휴무 공지는 확인 못 함(서점 공식 페이지 403)"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000148.000027516.html",
+    "https://www.captainstag.net/news/012724.html",
     "https://honto.jp/store/detail_1570052_14HB320.html",
     "https://msearch.gsi.go.jp/address-search/AddressSearch"
   ]
