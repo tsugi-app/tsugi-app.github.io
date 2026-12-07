@@ -1,16 +1,22 @@
 {
   "placeId": "umeda-gokan-parloir",
-  "checkedAt": "2026-11-26",
+  "checkedAt": "2026-12-07",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-10",
+  "recheckBy": "2026-12-18",
   "uncertain": [
-    "가게·그랑그린 오사카 공식 사이트는 11/26 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(五感ホールディングス, 본사 기타하마) 보도자료 기준, 편집자가 직접 열어 볼 곳",
-    "페어 전체 종료일은 보도자료에 없음 — end는 파르페 판매 마지막 날(12/25). 타르트·쇼트케이크 판매 기간도 없음",
+    "가게 공식 사이트(gokan-parloir.jp) 12/7 접속됨 — 영업시간이 보도자료(11:00~21:00, L.O. 19:00)와 달라 공식 페이지 값(살롱 11:00~20:00 L.O. 19:00, 숍 11:00~21:00)으로 고침",
+    "타르트·쇼트케이크(각 1,100엔, 음료 1잔 주문 필요)는 12/7 공식 사이트 페어 소식엔 없고 운영사 보도자료에만 있음 — 판매 기간 표기도 없음",
+    "페어 전체 종료일은 공식 사이트·보도자료 모두 없음 — end는 파르페 판매 마지막 날(12/25). 프렌치토스트는 공식 사이트에 2027/1/12~1/14 재판매 표기(note에 적음), 스플레 롤 판매 기간 표기 없음",
+    "공식 사이트에 「Christmas cake2026」(GOKAN PARLOIR 한정, 4,860엔, 12/20~12/25 판매, 예약 접수 중) 게시 — 홀케이크 예약 상품이라 여행 중 들르는 카드 소식으로는 넣지 않음",
+    "연말연시 영업 공지는 12/7 공식 사이트에 없음",
     "휴무는 「不定休（グラングリーン大阪南館に準ずる）」",
     "좌표는 大深町 대표점(같은 단지 다른 카드와 같은 값) — 남관 위치와 조금 다를 수 있음"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000035.000062104.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://gokan-parloir.jp/",
+    "https://gokan-parloir.jp/news/2026-12-strawberry-fair/",
+    "https://gokan-parloir.jp/news/2026-11-christmas-cake/"
   ]
 }

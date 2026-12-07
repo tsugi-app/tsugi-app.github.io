@@ -14,7 +14,7 @@
     "lng": 139.699432
   },
   "address": "東京都新宿区西新宿1-1-4",
-  "official": null,
+  "official": "https://www.keionet.com/info/shinjuku/",
   "image": {
     "file": "shinjuku-keio-department.svg",
     "credit": "츠기 일러스트 (Claude Opus 제작)",

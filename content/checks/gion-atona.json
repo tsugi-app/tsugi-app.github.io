@@ -1,10 +1,11 @@
 {
   "placeId": "gion-atona",
-  "checkedAt": "2026-11-17",
+  "checkedAt": "2026-12-07",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-10",
+  "recheckBy": "2026-12-21",
   "uncertain": [
-    "공식 사이트엔 주소·예약 링크·콘셉트만 있고 개업일·영업시간·가격은 운영사(Atona) 보도자료 기준",
+    "칵테일 가격(1,800엔~)은 운영사(Atona) 보도자료에만 있고 공식 바 페이지엔 가격 표기 없음(12/7 확인)",
+    "연말연시 영업 공지 없음(12/7 공식 FAQ·TableCheck 확인, '공휴일·연휴엔 변경 가능'만 있음)",
     "좌석 수·셰프 이름 표기 없음"
   ],
   "sources": [
@@ -12,6 +13,10 @@
     "https://www.atona.co/ja/gion-kyoto",
     "https://www.tablecheck.com/shops/kappo-atona/reserve",
     "https://www.tablecheck.com/shops/bar-aza/reserve",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.atona.co/ja/gion-kyoto/restaurant/",
+    "https://www.atona.co/ja/gion-kyoto/restaurant/menu/",
+    "https://www.atona.co/ja/gion-kyoto/bar/",
+    "https://www.atona.co/ja/gion-kyoto/faq/"
   ]
 }

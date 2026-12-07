@@ -1,17 +1,19 @@
 {
   "placeId": "harajuku-harakado",
-  "checkedAt": "2026-11-19",
+  "checkedAt": "2026-12-07",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-10",
+  "recheckBy": "2026-12-18",
   "uncertain": [
-    "ジョー マローン ロンドン 공식 행사 페이지(jomalone.jp/christmas2026-popupevent)가 403으로 열리지 않아 대조 못 함 — 운영사(ELCジャパン) 보도자료 기준. 예약 페이지 내용(예약 단위·마감)도 미확인",
-    "ハラカド 공식 이벤트 페이지(11/19)에서 행사 게시를 찾지 못함",
+    "ジョー マローン ロンドン 공식 행사 페이지(jomalone.jp/christmas2026-popupevent)는 12/7에도 403으로 열리지 않음 — 예약 페이지 내용(예약 단위·마감) 미확인, 편집자가 직접 열어 볼 곳",
+    "ハラカド 공식 이벤트 상세(12/7)와 대조: 기간·4F MAZE·11:00~21:00(12/25는 20:00)·입장은 종료 30분 전까지·무료 일치. 예약은 보도자료가 「事前予約制」, 하라카도 페이지가 「無料（事前予約優先）」라 하라카도 쪽을 따라 12/7에 note·take를 「예약 우선」으로 고침",
+    "당일 입장 가능·혼잡 시 대기, 구매 특전, 퍼스널라이즈는 보도자료에만 있고 하라카도 페이지엔 없음",
     "구매 특전은 수량 한정, 향 선택 불가"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000115.000090124.html",
     "https://tokyu-plaza.com/harakado/access/",
     "https://tokyu-plaza.com/harakado/event/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.tokyu-plaza.com/harakado/event/detail/106?publish_begin=26-11-27&publish_end=26-12-25&hold_calendar=26-12-12~26-12-25"
   ]
 }
