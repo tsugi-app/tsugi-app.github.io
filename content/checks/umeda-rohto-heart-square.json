@@ -1,13 +1,16 @@
 {
   "placeId": "umeda-rohto-heart-square",
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-07",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-10",
+  "recheckBy": "2026-12-12",
   "uncertain": [
-    "うめきた公園(umekita.com) 첫 화면 행사 목록(12/5, 접속됨)에 パンのフェス 게시 없음 — 주최(ぴあ·日販セグモ) 보도자료와 주최 공식 사이트(pannofes.jp, 12/5 재대조)는 기간·시간·입장료 일치",
+    "うめきた公園(umekita.com) 첫 화면 행사 목록(12/7, 접속됨)에 パンのフェス 개별 게시 없음 — 단 umekita.com에 걸린 「GRAND GREEN HOLIDAY 2026」(grandgreenholiday2026.com) 주차별 행사에 「Week2 12/11-12/13 パンのフェス2026 in うめきた公園」 있음. 주최(ぴあ·日販セグモ) 보도자료와 주최 공식 사이트(pannofes.jp, 12/7 재대조)는 기간·시간·입장료 일치",
+    "출점 가게 수: 11/18 보도자료는 「全51店舗」, 12/7 pannofes.jp 출점 목록은 48곳 — 주최 공식 사이트 값(48곳)으로 note를 고치고 take why에서 숫자를 뺌. 보도자료에 「出店パン屋さんや出店日は変更となる場合があります」",
+    "가게별 출점일은 12/7 pannofes.jp 출점 목록에 가게마다 게시(대부분 사흘, KT’sBakery&Cafe·hinami 12/11만, ぴよまるベーグル·H3℉1994 12/12만, Boulangerie L’oiseau bleu·CAVATORA299 12/13만)",
+    "「最速入場券」 3,980엔은 보도자료 값 — 12/7 pannofes.jp 행사 페이지엔 가격 표기 없음(10시 입장만 표기)",
     "좌표는 大深町 대표점(サウスパーク 안 정확한 위치 아님)",
-    "시간은 12/5에도 「11:00～18:00（予定）」 표기, 우천 시 운영 표기 없음",
-    "가게별 한정 빵·판매일은 pannofes.jp에 게시됨(12/5 확인): 한정 빵 33개 중 おりひめandひこぼし는 12/12·13, hinami는 12/11, Boulangerie L’oiseau bleu·CAVATORA299는 12/13만 표시. 한정 빵이 없는 가게의 출점일은 11/18 보도자료 목록 기준이며 그 뒤 변경 여부는 확인 못 함"
+    "시간은 12/7에도 「11:00～18:00（予定）」 표기, 우천 시 운영 표기 없음",
+    "다음 소식: GRAND GREEN HOLIDAY 2026 Week3-4(12/16~12/27) 「COACH HOLIDAY 2026 POP-UP」이 있으나 12/7 공식 페이지에 장소(ロートハートスクエア 여부) 표기 없어 넣지 않음. ロートハートスクエア 공식 페이지(umekita.com/ad/event/rohto_heartsquare/)는 대관 안내뿐 행사 목록 없음"
   ],
   "sources": [
     "https://pannofes.jp/event/umekitakouen2026/",
@@ -15,6 +18,7 @@
     "https://umekita.com/ad/event/rohto_heartsquare/",
     "https://pannofes.jp/news/",
     "https://umekita.com/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://grandgreenholiday2026.com/"
   ]
 }

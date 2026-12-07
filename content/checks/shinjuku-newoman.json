@@ -1,15 +1,17 @@
 {
   "placeId": "shinjuku-newoman",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-07",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-10",
+  "recheckBy": "2026-12-15",
   "uncertain": [
-    "LOST AND FOUND 공지(lost-found-store.jp)·NEWoMan 신주쿠 사이트(newoman.jp)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(ニッコー) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
-    "NEWoMan 쪽 게시 여부를 확인하지 못함",
+    "LOST AND FOUND 공식 공지(12/1 게시, 12/7 열림)와 대조: 12/11~12/20·NEWoMan新宿 2F イベントスペース·월~토 11:00~20:30·일·공휴일 11:00~20:00·컵 4,290엔/5주년 한정색 4,620엔·STEELE CANVAS 토트 27,500엔(세금 포함)·Jean Dubost 카키 특별 판매 일치",
+    "NEWoMan 신주쿠 사이트(newoman.jp/shinjuku/)는 12/7 루미네 「サービス一時停止のお知らせ」(긴급 점검) 화면만 나와 행사 게시를 확인 못 함 — 그 화면의 NEWoMan新宿 영업시간(월~토 11:00~20:30, 일·공휴일 20:00)은 일치. 편집자가 직접 열어 볼 곳. official은 사이트가 복구되면 채움",
     "좌표는 주소 검색(新宿四丁目1番6号) 값"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000126.000031345.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://lost-found-store.jp/blogs/news/20261211_newoman-shinjuku-popup",
+    "https://www.newoman.jp/shinjuku/"
   ]
 }
