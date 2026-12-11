@@ -1,11 +1,12 @@
 {
   "placeId": "shibuya-parco-arcade",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2026-12-18",
   "uncertain": [
     "SANDY LIANG 팝업(11/20~29) 종료로 소식 없음 — 화면에서 빠짐",
-    "渋谷PARCO 공식 사이트는 12/1 「サーバメンテナンス中」 화면만 나와 대조 못 함 — 편집자가 직접 열어 볼 곳, ARCADE 다음 팝업 미확인",
+    "渋谷PARCO 공식 사이트(shibuya.parco.jp·parco.jp 모두)는 12/1에 이어 12/11에도 503 「サーバメンテナンス中」 화면만 나와 대조 못 함 — 편집자가 직접 열어 볼 곳",
+    "다음 ARCADE 팝업: PR TIMES 검색(12/11, 「渋谷PARCO ARCADE」 등)에선 11/3~15 HERALBONY×ASICS, 11/20~29 SANDY LIANG 뒤 12월 게시 없음, 웹 검색도 6F 팝업(パラッパ 12/2~8)만 나옴 — ARCADE 다음 팝업 미확인",
     "레이더 W49의 「Heaven by Marc Jacobs」(12/1~8)는 1F POP UP SPACE 「GATE」라 ARCADE(SANDY LIANG 보도자료의 「ポップアップスペース ARCADE」)와 다른 공간 — 이 카드에 넣지 않음",
     "좌표는 渋谷PARCO 건물 기준(다른 파르코 카드와 같음)"
   ],
@@ -13,6 +14,8 @@
     "https://prtimes.jp/main/html/rd/p/000000002.000188525.html",
     "https://www.fashionsnap.com/article/2026-11-13/sandy-liang-popup-shibuya/",
     "https://shibuya.parco.jp/event/",
-    "https://shibuya.parco.jp/pnews/"
+    "https://shibuya.parco.jp/pnews/",
+    "https://prtimes.jp/main/html/rd/p/000004147.000003639.html",
+    "https://prtimes.jp/main/html/rd/p/000000629.000039365.html"
   ]
 }

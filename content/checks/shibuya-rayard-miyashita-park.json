@@ -1,12 +1,13 @@
 {
   "placeId": "shibuya-rayard-miyashita-park",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2026-12-22",
   "uncertain": [
-    "MIYASHITA PARK 공식 스케줄 「COLORFUL CHRISTMAS」(12/7)에 팝업 게시 확인: 12/1~12/25, South 2F 吹き抜け広場, 11:00~21:00(12/25는 20:00까지), 그리팅 12/1·12/12 13시·15시, 당일 11시부터 팝업에서 정리권(1그룹 1장) 일치. 팝업 이름 「FLUFFY LAND」, 굿즈 가격, 쇼퍼·스티커 노벨티, 회당 선착 20팀은 보도자료에만 있음",
+    "MIYASHITA PARK 공식 스케줄 「COLORFUL CHRISTMAS」(12/7, 12/11 재대조 변경 없음)에 팝업 게시 확인: 12/1~12/25, South 2F 吹き抜け広場, 11:00~21:00(12/25는 20:00까지), 그리팅 12/1·12/12 13시·15시, 당일 11시부터 팝업에서 정리권(1그룹 1장) 일치. 팝업 이름 「FLUFFY LAND」, 굿즈 가격, 쇼퍼·스티커 노벨티, 회당 선착 20팀은 보도자료에만 있음",
     "공식 스케줄의 관내 대상 점포 5,000엔 이상 클리어 파우치 증정은 팝업이 아닌 관내 16개 점포 기획이라 note에 쓰지 않음",
     "미쓰이 쇼핑파크 이벤트 페이지(12/7)엔 게시 없음",
+    "같은 단지의 다른 소식(12/11 공식 스케줄): 「Merry KAWAII X’mas」(12/18~25)는 渋谷区立宮下公園 芝生ひろば라 상업시설 RAYARD가 아닌 공원 쪽 — 이 카드에 넣지 않음. Stray Kids 『SUIATSU』 POPUP STORE(North 2F, ~12/13)는 종료 임박이라 넣지 않음. 연말연시 영업 공지는 NEWS에 아직 없음",
     "좌표는 神宮前六丁目20番10号 대표점(South 동 정확한 위치 아님)",
     "노벨티·정리권 수량은 「数量限定」「予定」 표기"
   ],
@@ -15,6 +16,8 @@
     "https://www.miyashita-park.tokyo/",
     "https://mitsui-shopping-park.com/urban/miyashita/event/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
-    "https://www.miyashita-park.tokyo/schedule/?p=3028"
+    "https://www.miyashita-park.tokyo/schedule/?p=3028",
+    "https://www.miyashita-park.tokyo/schedule/",
+    "https://www.miyashita-park.tokyo/schedule/?p=3053"
   ]
 }

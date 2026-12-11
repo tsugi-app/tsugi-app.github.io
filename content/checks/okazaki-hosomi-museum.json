@@ -1,15 +1,18 @@
 {
   "placeId": "okazaki-hosomi-museum",
-  "checkedAt": "2026-11-17",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2027-01-08",
   "uncertain": [
-    "미술관 카페 영업(전시 페이지에 지난 해 안내가 섞여 있음)"
+    "미술관 카페(JAKUCHU CAFÉ) 영업은 카페 자체 안내를 따름 — 12/11 대조 안 함, 카드에 쓰지 않음",
+    "다음 전시 페이지(next_exhi.html)에 지난 전시의 전기·후기 날짜(9/7~11/24, 6/25~9/4)가 남아 있고 주최는 「予定」 — 전시 교체 여부는 미확인 (12/11)",
+    "2/1~3/5 사이 휴관 여부는 공식에 안내 없음 (12/11)"
   ],
   "sources": [
     "https://www.emuseum.or.jp/",
     "https://www.emuseum.or.jp/exhibition/index.html",
     "https://www.emuseum.or.jp/access/index.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.emuseum.or.jp/exhibition/next_exhi.html"
   ]
 }

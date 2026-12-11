@@ -1,11 +1,12 @@
 {
   "placeId": "hakata-oriental-hotel-cross-point",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2026-12-22",
   "uncertain": [
-    "호텔 공식 뉴스(11/26)와 기간·시간·장소(2F)·가격·취소 조건 대조 완료, 보도자료와 같음",
-    "서비스료 포함 여부·이용 시간 제한은 공식 공지에도 없음",
+    "호텔 공식 뉴스(12/11 재확인)와 기간·시간·장소(2F)·가격·취소 조건 대조 완료, 보도자료와 같음",
+    "서비스료 포함 여부·이용 시간 제한은 공식 공지에도 없음(12/11)",
+    "하이티(~12/26) 뒤 크로스 포인트의 다음 행사는 공식 뉴스에 없음(12/11). 호텔 뉴스의 게 뷔페는 레스토랑 링크스퀘어, 12/18 토크쇼는 연회 행사라 이 카드에 넣지 않음",
     "좌표는 博多駅中央街4番23号 대표점"
   ],
   "sources": [
@@ -13,6 +14,7 @@
     "https://fukuoka-orientalhotel.com/",
     "https://fukuoka-orientalhotel.com/cafe/crosspoint/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
-    "https://fukuoka-orientalhotel.com/news/%e8%8b%ba%e3%81%a8%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%81%ae%e5%bd%a9%e3%82%8a%e3%81%ab%e5%8c%85%e3%81%be%e3%82%8c%e3%82%8b%e3%80%81%e7%89%b9%e5%88%a5%e3%81%aa%e5%a4%9c%e3%81%ae%e3%83%8f/"
+    "https://fukuoka-orientalhotel.com/news/%e8%8b%ba%e3%81%a8%e3%82%af%e3%83%aa%e3%82%b9%e3%83%9e%e3%82%b9%e3%81%ae%e5%bd%a9%e3%82%8a%e3%81%ab%e5%8c%85%e3%81%be%e3%82%8c%e3%82%8b%e3%80%81%e7%89%b9%e5%88%a5%e3%81%aa%e5%a4%9c%e3%81%ae%e3%83%8f/",
+    "https://fukuoka-orientalhotel.com/news/"
   ]
 }

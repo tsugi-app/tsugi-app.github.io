@@ -1,16 +1,19 @@
 {
   "placeId": "shinjuku-meert-isetan",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-16",
+  "recheckBy": "2026-12-24",
   "uncertain": [
-    "이세탄 신주쿠점 사이트(mistore.jp)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(ユーハイム) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
-    "영업시간·휴무일은 보도자료에 없음(같은 층 GODIVA Cacao Jardin 보도자료는 10:00-20:00·휴무는 이세탄 신주쿠점에 준함)",
+    "운영사(ユーハイム) 보도자료를 12/11 다시 대조, 값 그대로. 이세탄 신주쿠점 사이트(mistore.jp)는 curl로는 응답이 없고 브라우저로는 열림 — 본관 지하1층 플로어 가이드·숍 뉴스에 MÉERT 매장 페이지·게시를 찾지 못함. 유하임 사이트(juchheim.co.jp) 뉴스에도 게시 없음, meert.jp는 프랑스 본점 온라인 숍이라 일본 매장 정보 없음. official은 매장 페이지가 확인되면 채움. 편집자가 직접 열어 볼 곳",
+    "영업시간·휴무일은 보도자료에 없음(같은 층 GODIVA Cacao Jardin 공식 페이지는 10:00-20:00·휴무는 이세탄 신주쿠점에 준함)",
+    "연말연시는 이세탄 신주쿠점 공지(12/3 게시): 12/31 단축(본관 지하1층 식료품 9:00~17:00), 1/1 휴업, 1/2 10:00~18:00 — 매장별 시간은 따로 없음",
     "앉아서 먹는 자리가 있는지는 보도자료에 없음",
     "좌표는 주소 검색(新宿三丁目14番1号) 값"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000226.000034027.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.mistore.jp/store/shinjuku/news_list/news_detail05.html",
+    "https://www.mistore.jp/store/shinjuku/shops/mainfloorB1.html"
   ]
 }

@@ -1,12 +1,12 @@
 {
   "placeId": "hakata-asian-art-museum",
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2027-01-05",
   "uncertain": [
-    "전시 사진 촬영 가능 여부",
+    "전시 사진 촬영 가능 여부(전시 페이지에 표기 없음, 12/11 재확인)",
     "좌표는 지리원 주소 검색이 블록(下川端町3番) 단위까지만 일치",
-    "MAPPA EXPO 관람료는 공식 페이지에 없음"
+    "MAPPA EXPO 관람료는 공식 페이지에 없음(12/11 재확인)"
   ],
   "sources": [
     "https://faam.city.fukuoka.lg.jp/",

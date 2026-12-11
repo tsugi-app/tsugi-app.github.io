@@ -1,14 +1,19 @@
 {
   "placeId": "shinjuku-godiva-cacao-jardin",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-16",
+  "recheckBy": "2027-01-08",
   "uncertain": [
-    "고디바 공식 페이지(godiva.co.jp/godiva_cacao_jardin)·이세탄 신주쿠점 사이트(mistore.jp)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(ゴディバ ジャパン) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
+    "고디바 공식 페이지(godiva.co.jp/godiva_cacao_jardin/)를 12/11 열어 대조: 주소·12/2 개점·10:00-20:00·휴무 이세탄 신주쿠점에 준함·미나 페르호넨 협업 세계 1곳·라이브 키친 로셰 일치, official을 채움",
+    "로셰 오 쇼콜라 낱개 값이 보도자료는 692엔, 공식 페이지는 691엔(세금 포함) — 공식 페이지를 따라 691엔으로 고침. 「猫のヒゲ M」 5,400엔은 공식 페이지에만 있어 더함",
+    "공식 페이지의 「販売方法に関するご案内（ご来店前にご確認ください）」는 펼치는 내용이 스크립트로만 나와 내용을 확인 못 함(정리권·구매 수량 제한일 수 있음). 편집자가 직접 열어 볼 곳",
+    "연말연시는 이세탄 신주쿠점 공지(12/3 게시, mistore.jp — curl은 응답이 없어 브라우저로 열람): 12/31 단축(본관 지하1층 식료품 9:00~17:00), 1/1 휴업, 1/2 10:00~18:00. 매장별 시간은 따로 없음",
     "좌표는 주소 검색(新宿三丁目14番1号) 값 — MÉERT 伊勢丹新宿店과 같은 층"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000968.000015355.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.godiva.co.jp/godiva_cacao_jardin/",
+    "https://www.mistore.jp/store/shinjuku/news_list/news_detail05.html"
   ]
 }
