@@ -1,12 +1,14 @@
 {
   "placeId": "tenjin-acros-takumi-gallery",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-14",
+  "recheckBy": "2026-12-26",
   "uncertain": [
     "정기 휴관일(공식 페이지에 없음)",
     "1층 카페·숍 영업시간",
-    "연말연시 휴관 여부 — 匠ギャラリー 페이지엔 문의 창구가 12/29~1/3 쉰다는 표기만 있고, 「お正月と伝統工芸」(12/15~1/11) 기간 중 휴관일은 없음"
+    "연말연시: 「お正月と伝統工芸」 특설 페이지(2026-12-11 확인)에 「2026.12/29(火)〜2027.1/3(日)は閉館」 표기 — note에 반영. 다른 해·다른 전시 기간의 연말연시 휴관은 따로 확인 필요",
+    "2026-12-11: 12/20 上野焼 워크숍 참가비는 특설 페이지에 「匠ギャラリーHPに掲載」으로만 적혀 있어 note에 금액을 쓰지 않음",
+    "2026-12-11: 「八女がJanJan来る展」 note의 전시 품목은 이벤트 페이지 문구(仏壇・インテリア提灯・手すき和紙 등) 기준, 1/16·17 체험 요금은 표기 없음"
   ],
   "sources": [
     "https://www.acros.or.jp/takumi/",
@@ -16,6 +18,8 @@
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://www.acros.or.jp/events/15788.html",
     "https://www.acros.or.jp/events/15829.html",
-    "https://www.acros.or.jp/events/15830.html"
+    "https://www.acros.or.jp/events/15830.html",
+    "https://www.acros.or.jp/special/traditional_craft_202612/",
+    "https://www.acros.or.jp/events/15922.html"
   ]
 }

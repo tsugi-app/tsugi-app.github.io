@@ -1,19 +1,22 @@
 {
   "placeId": "umeda-umekita-north-park-multi-space",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-13",
+  "recheckBy": "2026-12-22",
   "uncertain": [
-    "SUBU 10주년 특설 사이트는 회장 정보를 그림으로만 보여 줌 — 브라우저로 열어 「大阪/梅田 2026年12月4日(金)–12月27日(日) 11:00–19:00 グラングリーン大阪 うめきた公園ノースパーク MULTI SPACE」를 읽음 (12/3에도 브라우저로 열어 같은 표기 확인)",
-    "MULTI SPACE의 번지·정확한 위치는 출처에 없음 — 주소는 노스파크(大深町6番, umekita.com 이용 안내), 좌표는 大深町 대표점",
-    "오사카 회장 전시 내용은 도쿄 보도자료의 「どの会場にも、SUBUの10年分を持ち込みます」「会場ごとに異なる空間」 기준, 오사카만의 구성은 미발표",
-    "umekita.com 행사 목록(12/3, topics·ad/event)에서 SUBU 게시는 여전히 확인 못 함"
+    "SUBU 10주년 특설 사이트는 회장 정보를 그림으로만 보여 줌 — 12/3까지 브라우저로 「大阪/梅田 2026年12月4日(金)–12月27日(日) 11:00–19:00 グラングリーン大阪 うめきた公園ノースパーク MULTI SPACE」를 읽었고, 12/11엔 오사카 회장 보도자료(prtimes 000000088.000150214, 주최 イデアポート 발표)로 같은 기간·시간·회장을 대조",
+    "MULTI SPACE의 번지·정확한 위치는 출처에 없음 — 주소는 노스파크(大深町6番, umekita.com 이용 안내), 좌표는 大深町 대표점. 보도자료 길 안내는 사우스파크에서 「ひらめきの道」를 건너 노스파크로",
+    "2026-12-11: 같은 날 나온 SUBU×NEW YOAKE POST 협업 모델 보도자료는 판매처를 도쿄 회장·취급점으로만 적어 오사카 note에 넣지 않음",
+    "umekita.com 행사 목록(12/11, topics)에서 SUBU 게시는 여전히 확인 못 함. SUBU 뒤 MULTI SPACE 다음 행사도 게시 없음(11/27·28 U-FINOミライのミドリ実験室는 종료, u-fino.com은 작업 환경에서 연결 안 됨)"
   ],
   "sources": [
     "https://subu2016-10th.com/",
     "https://prtimes.jp/main/html/rd/p/000000239.000132579.html",
     "https://prtimes.jp/main/html/rd/p/000000078.000150214.html",
     "https://umekita.com/ad/event/rohto_heartsquare/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://prtimes.jp/main/html/rd/p/000000088.000150214.html",
+    "https://prtimes.jp/main/html/rd/p/000000089.000150214.html",
+    "https://umekita.com/topics/index.html"
   ]
 }
