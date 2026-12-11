@@ -1,13 +1,14 @@
 {
   "placeId": "hakata-dentou-kougeikan",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-13",
+  "recheckBy": "2026-12-19",
   "uncertain": [
     "관 안에서 공예품을 파는지(공식 '사기' 메뉴는 바깥 판매점 목록)",
     "12/13 하리코 체험 정원은 공식 페이지에 숫자가 없음",
     "12/20 가마구치 체험 정원은 공식 페이지에 숫자가 없음",
-    "공식 사이트가 www 없는 주소(hakata-dentou-kougeikan.jp)로 넘어가게 바뀜 — 12/3 작업 환경 허용 목록에 추가해 대조했고 official도 그 주소로 바꿈. 예전 sources의 www 주소는 새 주소로 넘어감"
+    "공식 사이트가 www 없는 주소(hakata-dentou-kougeikan.jp)로 넘어가게 바뀜 — 12/3 작업 환경 허용 목록에 추가해 대조했고 official도 그 주소로 바꿈. 예전 sources의 www 주소는 새 주소로 넘어감",
+    "2026-12-11: 연말연시 휴관(12/29~1/3)은 사이트 하단 영업 안내 그대로. 1월 전시·체험 교실 일정은 아직 게시 없음(news·scool 목록 12/9까지 확인). 1/9~12 하카타역 マイング広場 판매회 글은 2026년 1월 행사이고 관 밖이라 넣지 않음"
   ],
   "sources": [
     "https://www.hakata-dentou-kougeikan.jp/",
@@ -22,6 +23,8 @@
     "https://hakata-dentou-kougeikan.jp/guide/",
     "https://hakata-dentou-kougeikan.jp/news/%e3%80%90%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%80%9112-3-12-8%e3%80%8c%e4%ba%ba%e5%bd%a2%e5%b8%ab%e3%83%bb%e8%a5%bf%e5%b1%b1%e9%99%bd%e4%b8%80%e5%80%8b%e5%b1%95%e3%80%8e%e8%8b%ba%e4%b8%80%e4%bc%9a/",
     "https://hakata-dentou-kougeikan.jp/news/%e3%80%90%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%80%9112-10-12-22%e3%80%8c%e8%82%a5%e5%be%8c%e3%81%ae%e6%89%8b%e3%81%97%e3%81%94%e3%81%a8%e5%b1%952026%e3%80%8d%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a/",
-    "https://hakata-dentou-kougeikan.jp/scool/12%e6%9c%8820%e6%97%a5%e6%97%a5%e5%8d%9a%e5%a4%9a%e7%b9%94%e3%81%ae%e4%bd%93%e9%a8%93%e6%95%99%e5%ae%a4%e3%81%af-%e3%80%8c%e6%89%8b%e7%b9%94%e3%82%8a%e3%81%ae%e5%8d%9a%e5%a4%9a%e7%b9%94%e3%81%a7/"
+    "https://hakata-dentou-kougeikan.jp/scool/12%e6%9c%8820%e6%97%a5%e6%97%a5%e5%8d%9a%e5%a4%9a%e7%b9%94%e3%81%ae%e4%bd%93%e9%a8%93%e6%95%99%e5%ae%a4%e3%81%af-%e3%80%8c%e6%89%8b%e7%b9%94%e3%82%8a%e3%81%ae%e5%8d%9a%e5%a4%9a%e7%b9%94%e3%81%a7/",
+    "https://hakata-dentou-kougeikan.jp/scool/",
+    "https://hakata-dentou-kougeikan.jp/news/%e3%80%90%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%9112-9%e3%80%8c12%e6%9c%8812%e6%97%a5%e7%86%8a%e6%9c%ac%e3%81%ae%e3%8f%9a%e3%81%ab%e3%81%8f%e3%81%be%e3%83%a2%e3%83%b3%e3%81%8c%e6%9d%a5%e9%a4%a8/"
   ]
 }

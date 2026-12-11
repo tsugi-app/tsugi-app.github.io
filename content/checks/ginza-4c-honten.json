@@ -1,15 +1,17 @@
 {
   "placeId": "ginza-4c-honten",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-14",
+  "recheckBy": "2026-12-24",
   "uncertain": [
-    "매장 공식 페이지(fdcp.co.jp/4c-jewelry/special/ginzaflagship)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(エフ・ディ・シィ・プロダクツ) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
-    "휴무일은 보도자료에 없음",
+    "매장 공식 페이지(fdcp.co.jp/4c-jewelry/special/ginzaflagship)는 12/11 열림(200): 주소·영업시간 11:00~20:00·층 구성(1층 패션 주얼리, 2층 브라이덜)이 보도자료와 같아 official에 넣음. 다만 이 페이지에는 히비야카단 행사(12/1~12/27) 게시가 없음 — 행사는 운영사(エフ・ディ・シィ・プロダクツ) 보도자료 기준",
+    "매장 페이지에 「12/31 ~18:00」 단축 영업과 「1/1は定休日」이 있음(연도 표기 없음). 히비야카단 행사(12/27 종료) 뒤라 take와 맞지 않아 소식으로 넣지 않음 — 12/27 뒤 다음 소식이 없으면 화면에서 빠짐. 12/11 기준 다음 행사 게시는 매장 페이지·보도자료에서 찾지 못함",
+    "1/1 외 휴무일은 보도자료·매장 페이지에 없음",
     "좌표는 주소 검색(銀座二丁目6番4号) 값"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000494.000019046.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.fdcp.co.jp/4c-jewelry/special/ginzaflagship/"
   ]
 }

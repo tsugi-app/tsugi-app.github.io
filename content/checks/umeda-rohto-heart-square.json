@@ -1,16 +1,15 @@
 {
   "placeId": "umeda-rohto-heart-square",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-12",
+  "recheckBy": "2026-12-21",
   "uncertain": [
-    "うめきた公園(umekita.com) 첫 화면 행사 목록(12/7, 접속됨)에 パンのフェス 개별 게시 없음 — 단 umekita.com에 걸린 「GRAND GREEN HOLIDAY 2026」(grandgreenholiday2026.com) 주차별 행사에 「Week2 12/11-12/13 パンのフェス2026 in うめきた公園」 있음. 주최(ぴあ·日販セグモ) 보도자료와 주최 공식 사이트(pannofes.jp, 12/7 재대조)는 기간·시간·입장료 일치",
-    "출점 가게 수: 11/18 보도자료는 「全51店舗」, 12/7 pannofes.jp 출점 목록은 48곳 — 주최 공식 사이트 값(48곳)으로 note를 고치고 take why에서 숫자를 뺌. 보도자료에 「出店パン屋さんや出店日は変更となる場合があります」",
-    "가게별 출점일은 12/7 pannofes.jp 출점 목록에 가게마다 게시(대부분 사흘, KT’sBakery&Cafe·hinami 12/11만, ぴよまるベーグル·H3℉1994 12/12만, Boulangerie L’oiseau bleu·CAVATORA299 12/13만)",
-    "「最速入場券」 3,980엔은 보도자료 값 — 12/7 pannofes.jp 행사 페이지엔 가격 표기 없음(10시 입장만 표기)",
+    "パンのフェス: 주최 공식 사이트(pannofes.jp, 12/11 재대조)의 기간·시간(11:00～18:00（予定）)·입장료·출점 48곳·가게별 출점일 변경 없음. 「GRAND GREEN HOLIDAY 2026」 공식 사이트 행사 데이터에도 「Week2 12/11~13, 会場 ロートハートスクエアうめきた」. 11/18 보도자료의 「全51店舗」와 다름 — 주최 공식 사이트 값(48곳)을 따름",
+    "パンのフェス 「最速入場券」 3,980엔은 보도자료 값 — pannofes.jp 행사 페이지엔 가격 표기 없음(10시 입장만 표기). 우천 시 운영 표기 없음. pannofes.jp 뉴스(12/11)에 변경·중지 공지 없음",
+    "다음 소식으로 「COACH HOLIDAY 2026 POP-UP “A PLACE TO SPARKLE”」(12/16~27)을 넣음 — GRAND GREEN HOLIDAY 2026 공식 사이트 행사 데이터(src/content.js, 12/11)에 「会場：ロートハートスクエアうめきた、水盤」(시설 운영 측 うめきたMMO 보도자료 11/6도 같음), 운영사(タペストリー・ジャパン) 보도자료에 기간·「グラングリーン大阪 うめきた公園 サウスパーク」·11:00〜21:00·워크숍 조건. 코치 공식 캠페인 페이지(japan.coach.com/shop/holiday/campaign)는 403으로 막혀 대조 못 함 — 편집자가 직접 열어 볼 곳",
+    "take를 パンのフェス 한 건 내용에서 장소 성격(공원 이벤트 광장, 12월 행사 차례) 쪽으로 고쳐 씀 — 12/14 뒤 소식이 코치 팝업으로 바뀌어도 맞도록. 코치 팝업이 끝나는 12/27 뒤 다음 행사는 12/11 현재 공식 게시 없음",
     "좌표는 大深町 대표점(サウスパーク 안 정확한 위치 아님)",
-    "시간은 12/7에도 「11:00～18:00（予定）」 표기, 우천 시 운영 표기 없음",
-    "다음 소식: GRAND GREEN HOLIDAY 2026 Week3-4(12/16~12/27) 「COACH HOLIDAY 2026 POP-UP」이 있으나 12/7 공식 페이지에 장소(ロートハートスクエア 여부) 표기 없어 넣지 않음. ロートハートスクエア 공식 페이지(umekita.com/ad/event/rohto_heartsquare/)는 대관 안내뿐 행사 목록 없음"
+    "ロートハートスクエア 공식 페이지(umekita.com/ad/event/rohto_heartsquare/)는 대관 안내뿐 행사 목록 없음"
   ],
   "sources": [
     "https://pannofes.jp/event/umekitakouen2026/",
@@ -19,6 +18,9 @@
     "https://pannofes.jp/news/",
     "https://umekita.com/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
-    "https://grandgreenholiday2026.com/"
+    "https://grandgreenholiday2026.com/",
+    "https://grandgreenholiday2026.com/src/content.js",
+    "https://prtimes.jp/main/html/rd/p/000000337.000027522.html",
+    "https://prtimes.jp/main/html/rd/p/000000018.000153182.html"
   ]
 }

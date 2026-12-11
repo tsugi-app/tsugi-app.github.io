@@ -1,16 +1,18 @@
 {
   "placeId": "harajuku-ota-memorial-museum",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-11",
+  "recheckBy": "2026-12-28",
   "uncertain": [
-    "2027년 1월 휴관일은 12/1 공식 일정 페이지에도 「あなたの知らない浮世絵師たち」의 12/24~1/5 휴관만 있음",
-    "공식 일정 페이지 주소가 /schedule/로 바뀜(옛 주소는 넘겨 줌). 12/6 회기 종료·12/12 개막·가격은 12/1 공식 페이지와 같음"
+    "2027년 1월 휴관일 1/1~5·1/12·1/18~25는 12/11 공식 첫 화면 개관 캘린더 기준(일정 페이지에는 12/24~1/5 휴관만 있음)",
+    "「遊廓の美術史」(1/26~3/28) 2~3월 휴관일은 12/11 공식 캘린더에 아직 없음 — 정기 휴관은 월요일(공휴일이면 다음 날, /information 기준)",
+    "공식 /exhibition 페이지는 12/11 옛 전시(勝川春章) 내용만 보여 줘서 대조에 쓰지 않음 — 일정은 /schedule/ 기준"
   ],
   "sources": [
     "https://www.ukiyoe-ota-muse.jp/exhibition/schedule",
     "https://www.ukiyoe-ota-muse.jp/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
-    "https://www.ukiyoe-ota-muse.jp/schedule/"
+    "https://www.ukiyoe-ota-muse.jp/schedule/",
+    "https://www.ukiyoe-ota-muse.jp/information"
   ]
 }

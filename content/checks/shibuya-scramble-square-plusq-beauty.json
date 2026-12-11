@@ -1,23 +1,27 @@
 {
   "placeId": "shibuya-scramble-square-plusq-beauty",
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-14",
+  "recheckBy": "2026-12-21",
   "uncertain": [
-    "『ベルサイユのばら』 콜라보(11/26~12/9)는 12/9에 끝남. 다음 소식 「渋谷ホリデー コスメウィーク」(12/3~12/23)를 12/5에 추가하고 take를 그쪽 기준으로 바꿈 — 콜라보 내용은 update note에만 남음",
-    "place의 official은 THE WEEKS 특설 페이지(12/9 종료 행사)를 가리킴. +Q 상시 매장 페이지 주소는 확인하지 못해 그대로 둠 — 다음 재확인 때 바꿀 곳",
+    "『ベルサイユのばら』 콜라보(11/26~12/9)는 12/9에 끝남 — 화면에서 빠짐, 내용은 update note에만 남음. 지금 소식은 「渋谷ホリデー コスメウィーク」(12/3~12/23, 12/11 특집 기사에서 기간 그대로 확인)",
+    "place의 official을 THE WEEKS 특설 페이지에서 +Q 상시 매장 페이지(tokyu-dept.co.jp/scsq/plusq_beauty/, 12/11 열림)로 바꿈. 매장 페이지는 6F 뷰티 층만 다루고 5F는 「+Q グッズ」(연말연시 안내 페이지 표기)",
+    "+Q 매장 페이지 하단의 연말연시 영업시간 칸은 2024년 날짜가 남아 있음. 최신 안내(tokyu-dept.co.jp/season/nenmatsunenshi, 12/6 게시)는 12/30 정상, 12/31 10~18시, 2027/1/1 휴업, 1/2·1/3 11~20시, 1/4부터 정상. 코스메 위크(12/23 종료) 뒤라 take와 맞지 않아 소식으로 넣지 않음 — 12/23 뒤 다음 페어가 없으면 화면에서 빠짐. 12/11 기준 다음 페어 게시는 SHIBUYA BEAUTY JAM 뉴스·특집에서 찾지 못함",
     "얼굴 타입 진단 요금은 보도자료·특설 페이지에 없음",
     "카페 영업시간은 보도자료·특설 페이지에 없음",
     "보도자료는 카페 이름을 「ANNA’S by Landtman」으로, 특설 페이지는 「Landtmann」으로 표기 — 특설 페이지를 따름",
     "5,000엔 이상 구매 증정은 특설 페이지에 +Q 한정 「オリジナルコスチュームチャーム」와 6개 점포 공통 핸드크림(선착) 두 가지가 있음. note에는 핸드크림만 적음",
     "홀리데이 코스메 위크의 조언 행사 예약 방법·증정 조건은 브랜드마다 달라 note에 개별 값을 옮기지 않음. 「スマホ@くじ」는 12/13까지(경품 소진 시 종료)",
-    "6F Event Stage 6A 브랜드 팝업(Libroaria 12/3~12/9 등)은 매주 바뀌는 개별 브랜드 판매라 카드 소식으로 넣지 않음"
+    "6F Event Stage 6A 브랜드 팝업(uneven 12/8 게시, Libroaria 12/3~12/9 등)은 매주 바뀌는 개별 브랜드 판매라 카드 소식으로 넣지 않음"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000176.000020722.html",
     "https://www.tokyu-dept.co.jp/shibuyabeautyjam/specialcontents/2026winter/index.html",
     "https://www.tokyu-dept.co.jp/shibuyabeautyjam/feature/article.html?id=959",
     "https://www.tokyu-dept.co.jp/shibuyabeautyjam/news/article.html?id=958",
+    "https://www.tokyu-dept.co.jp/scsq/plusq_beauty/",
+    "https://www.tokyu-dept.co.jp/season/nenmatsunenshi/index.html",
+    "https://www.tokyu-dept.co.jp/shibuyabeautyjam/partnerstores.html",
     "https://msearch.gsi.go.jp/address-search/AddressSearch"
   ]
 }
