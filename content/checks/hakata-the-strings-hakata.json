@@ -1,15 +1,19 @@
 {
   "placeId": "hakata-the-strings-hakata",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2026-12-22",
   "uncertain": [
     "9개 도시 순회 행사 — 하카타 회장 개요 기준",
-    "공식 카페 페이지(12/1)에서 기간·시간·가격 대조 완료, 보도자료와 같음. 휴무는 공식 페이지 「土日祝・火曜日を除く平日に開催」로 정리"
+    "공식 카페 페이지(12/11 재확인)에서 기간·시간·가격 대조 완료, 보도자료와 같음. 휴무는 공식 페이지 「土日祝・火曜日を除く平日に開催」로 정리",
+    "다음 소식 「真っ赤ないちごとくまのアフタヌーンティー」(2027-01-08~03-14)는 공식 페이지 기준으로 update 추가. 이 페이지에는 「3月6日誕生」 같은 예전 문구가 섞여 있어 기간·개최일·시간·가격 표만 따름(12/11). 별도 보도자료는 아직 못 찾음",
+    "take(why·notFor·differsFrom)는 앨리스 크리스마스(~12/25) 기준. 1월 행사는 일요일·일부 공휴일에도 열어 notFor가 맞지 않게 되므로 12/25 뒤 재확인 때 고쳐 써야 함"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000371.000053980.html",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
-    "https://wedding-hakata.strings-group.jp/cafe/afternoon_tea/christmas"
+    "https://wedding-hakata.strings-group.jp/cafe/afternoon_tea/christmas",
+    "https://wedding-hakata.strings-group.jp/cafe",
+    "https://wedding-hakata.strings-group.jp/cafe/afternoon_tea"
   ]
 }

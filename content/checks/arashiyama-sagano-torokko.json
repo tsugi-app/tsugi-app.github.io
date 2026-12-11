@@ -1,16 +1,21 @@
 {
   "placeId": "arashiyama-sagano-torokko",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2026-12-22",
   "uncertain": [
-    "사가노 관광철도 공식 사이트(sagano-kanko.co.jp)는 12/2 작업 환경 네트워크에서 막혀 열지 못함 — 운영사(嵯峨野観光鉄道, JR西日本 계정 발표) 보도자료 기준, 편집자가 직접 열어 볼 곳. official은 확인되면 채움",
-    "평소 운행 시각·운임·운휴일과 12/30~2027/2/28 운행 여부는 보도자료에 없음 — 공식 사이트에서 확인할 것",
-    "주소는 보도자료에 없어 역 이름만 적음. 좌표는 지명 검색(トロッコ嵯峨駅) 값"
+    "평소 운행 시각·운임은 공식 사이트에서 스크립트로 불러와 12/11 대조하지 못함(time table PDF만 있음) — 카드에는 쓰지 않음",
+    "12/30 이후 운행: 2026년 운행 예정 캘린더(2026/3/11판)에 12/30·31 겨울 운휴, 현행 차량은 12/29 은퇴, 새 차량 2027/3/1 데뷔. 2027년 1~2월 운행 캘린더는 12/11 기준 미게시",
+    "주소는 공식 역 안내(station/saga)의 「京都府京都市右京区嵯峨天龍寺車道町」(번지 없음). 좌표는 지명 검색(トロッコ嵯峨駅) 값 — 주소 검색 값과 약 80m 차이"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000002487.000095753.html",
     "https://prtimes.jp/main/html/rd/p/000002467.000095753.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.sagano-kanko.co.jp/news/6056/",
+    "https://www.sagano-kanko.co.jp/news/6040/",
+    "https://www.sagano-kanko.co.jp/station/saga",
+    "https://www.sagano-kanko.co.jp/train-info",
+    "https://www.sagano-kanko.co.jp/cms/wp-content/uploads/2026/03/2026年運転計画カレンダー4月11日臨時列車追加日本語-1.pdf"
   ]
 }

@@ -1,18 +1,19 @@
 {
   "placeId": "shibuya-puppet-sunsun-store",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2026-12-21",
   "uncertain": [
-    "11/30 이후 입장 방법은 공식 공지(11/19)에 「Xアカウント（＠sunsun_shibuya）でご案内」뿐 — X는 로그인 없이 읽지 못하고 정리권 사이트는 스크립트로만 그려져 날짜별 예약 여부 미확인",
-    "개점 기념 팝콘·사진풍 카드 특전이 아직 진행 중인지 확인 못 해 소식 note에서 뺌",
+    "11/30 이후 입장 방법은 공식 공지(11/19)에 「Xアカウント（＠sunsun_shibuya）でご案内」뿐(12/11 재확인, 새 공지 없음) — X는 로그인 없이 읽지 못하고 정리권 사이트는 스크립트로만 그려져 날짜별 예약 여부 미확인",
+    "특전: 공식 공지(12/8)로 「インスタントフォト風カード」 배포 중지(12/8~17)·후일 수령(12/18~2027/3/31)을 note에 반영. 평소 배포 조건(금액)은 이 공지에 휴지 기간 구매분 3,000엔 이상만 적혀 있어 따로 쓰지 않음. 개점 기념 팝콘 특전은 여전히 확인 못 함",
     "스토어 한정 상품(티셔츠·에코백·스티커 등)은 「一部ストア限定」 표기 — 어느 매장 한정인지 상품별로 확인 못 함",
-    "渋谷ヒカリエ ShinQs 공식 페이지와는 대조하지 않음 — 운영사(CHOCOLATE Inc.) 보도자료와 매장 공식 페이지 기준"
+    "渋谷ヒカリエ ShinQs 공식 페이지와는 대조하지 않음 — 운영사(CHOCOLATE Inc.) 보도자료와 매장 공식 페이지 기준. 연말연시 영업 공지는 매장 공식 페이지(12/11)에 없음"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000581.000024007.html",
     "https://shop.chocolate-inc.com/pages/puppet-sunsun-store",
     "https://shop.chocolate-inc.com/blogs/puppet-sunsun-store-news/20261118-2",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://shop.chocolate-inc.com/blogs/puppet-sunsun-store-news/20261208"
   ]
 }

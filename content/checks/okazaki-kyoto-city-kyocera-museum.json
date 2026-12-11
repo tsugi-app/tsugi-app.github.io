@@ -1,8 +1,8 @@
 {
   "placeId": "okazaki-kyoto-city-kyocera-museum",
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2027-01-06",
   "uncertain": [
     "컬렉션룸 특집의 교토시 외 거주 학생 요금 외 세부 요금은 전시 페이지 기준",
     "별관 주소(岡崎最勝寺町13)도 있음 — 본관 주소로 적음"
@@ -12,6 +12,7 @@
     "https://kyotocity-kyocera.museum/exhibition/20270115-20270314",
     "https://kyotocity-kyocera.museum/exhibition/20270206-20270505",
     "https://kyotocity-kyocera.museum/access",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://kyotocity-kyocera.museum/exhibition"
   ]
 }

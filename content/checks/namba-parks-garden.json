@@ -1,15 +1,19 @@
 {
   "placeId": "namba-parks-garden",
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2027-01-05",
   "uncertain": [
-    "이달 휴관일(공식 페이지에 날짜가 비어 있음)",
-    "일루미네이션 장소별 점등 시간(발표문에 '일부 시설 제외')"
+    "이달 휴관일: 가든 공식 페이지(12/11)에 아직 「今月の休館日は0/0(月)」로 비어 있음. 연말연시는 난바 파크스 공지(news/493, 12/1)의 12/31·1/1 휴관을 note에 반영",
+    "1/2 영업 10:00~21:00은 난바 파크스 관 전체 기준 — 가든 개방 시간(평소 10:00~24:00)이 1/2에 어떻게 되는지는 게시 없음",
+    "휴관일(12/31·1/1)에 光旅 점등을 하는지 게시 없음",
+    "光旅 공식 사이트(12/11)는 난바 파크스·サウス·カーニバルモール 등 17:00~24:00, なんばCITY ガレリアコート 11:00~24:00, 髙島屋 17:00~23:00로 장소별 시간을 적음. 기간(11/13~2/14)은 사이트 본문 텍스트에 없어 남카이 발표문 기준"
   ],
   "sources": [
     "http://nambaparks.com/garden",
     "https://www.nankai.co.jp/lib/company/news/pdf/261030.pdf",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://nambaparks.com/new/493",
+    "https://nambamarutto.com/hikaritabi/"
   ]
 }

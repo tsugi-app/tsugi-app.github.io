@@ -1,14 +1,18 @@
 {
   "placeId": "okazaki-momak",
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2027-01-08",
   "uncertain": [
-    "2027년 휴관 뒤 재개관 날짜(공식엔 '1/18~3월 휴관'만)"
+    "2027년 휴관 뒤 재개관 날짜(공식엔 '1/18~3월 말 휴관, 4월 이후 예정은 정해지는 대로 안내'만, 12/11 기준)",
+    "2027/1/18~3월 휴관은 evergreen take에서 빼고 전시 소식 note로 옮김 — 전시가 끝나는 1/17 뒤엔 화면에 휴관 안내가 없음. 재확인 때 휴관 중 카드 노출을 편집자가 판단할 것 (12/11)",
+    "뮤지엄 숍·카페(小川珈琲, 가칭)는 2027년 4월 리뉴얼 오픈 예정 — 날짜 미정 (12/11)"
   ],
   "sources": [
     "https://www.momak.go.jp/",
     "https://www.momak.go.jp/Japanese/exhibitionarchive/2026/468.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.momak.go.jp/Japanese/news/?sy=2026&tp=news",
+    "https://www.momak.go.jp/Japanese/guide/"
   ]
 }

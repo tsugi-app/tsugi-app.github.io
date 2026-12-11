@@ -1,13 +1,14 @@
 {
   "placeId": "harajuku-laforet",
-  "checkedAt": "2026-12-05",
+  "checkedAt": "2026-12-11",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-15",
+  "recheckBy": "2026-12-22",
   "uncertain": [
-    "SORIN(11/27~12/7, 1F ENTRANCE SPACE, 11:00~20:00)은 12/5 공식 POP UP 페이지·보도자료와 다시 대조, 값 그대로. 12/7 종료 뒤 화면에서 빠짐. 노벨티 내용은 보도자료에 없음",
-    "다음 소식으로 The Powerpuff Girls 「ガールズの休日」(12/4~12/25, 5F MAKE THE STAGE, 11:00~20:00)를 12/5 공식 POP UP 페이지 기준으로 추가하고 take도 이 팝업 기준으로 바꿈. 주최 측 보도자료는 찾아보지 않음 — 굿즈 전체 목록·구매 특전·입장 정리권 여부는 공식 페이지에 없어 쓰지 않음",
-    "공식 POP UP SHOP 목록(12/5)의 다른 팝업은 카드에 넣지 않음: TOKYO DESIGNERS SALON(2F CONTAINER, 12/3~9)·EXPO2027 오피셜 스토어(B0.5F, ~1/31)·UOOYAA(2F, ~1/31), 「もうすぐ開始」의 Doll mim(1F ENTRANCE SPACE, 12/9~15, laforet.ne.jp/pop_up_shop/dollmim_2611/)·DimMoire(2F CONTAINER, 12/11~15)·Fujii Kaze Prema World Tour Merch Stand(2F CONTAINER, 12/16~21). 레이더 W49의 W CONCEPT 「MONOROW」(12/8~)는 12/5 공식 목록에 없음 — 다음 재확인 때 소식 후보",
-    "연말연시는 쉬지 않고 12/31·1/1만 11:00~18:00, 1/2부터 평소대로(공식 NOTICE 12/1 게시) — 파워퍼프 걸 팝업 기간(~12/25) 밖이라 카드에는 쓰지 않음"
+    "SORIN(11/27~12/7)은 종료되어 화면에서 빠짐",
+    "The Powerpuff Girls 「ガールズの休日」(12/4~12/25, 5F MAKE THE STAGE, 11:00~20:00)는 12/11 공식 POP UP 페이지와 다시 대조, 기간·층·시간·선행 상품 가격 그대로. 주최 측 보도자료는 찾아보지 않음 — 굿즈 전체 목록·구매 특전·입장 정리권 여부는 공식 페이지에 없어 쓰지 않음. take는 이 팝업 기준이라 12/25 뒤에는 다음 소식에 맞게 바꿔야 함",
+    "다음 소식으로 chloma Physical Store(12/24~2027/1/3, 2F CONTAINER, 11:00~20:00)를 12/11 공식 POP UP 페이지 기준으로 추가. 가격은 공식 페이지 ITEMS 값 중 세금 포함 표기가 있는 것만 씀. 팝업 자체의 12/31·1/1 영업시간은 따로 적혀 있지 않아 관 전체 단축 영업(공식 NOTICE 12/1 게시, 12/31·1/1 11:00~18:00)을 괄호로 적음",
+    "공식 POP UP SHOP 목록(12/11)의 다른 팝업은 카드에 넣지 않음: EXPO2027 오피셜 스토어(B0.5F, ~1/31)·UOOYAA(2F, ~1/31)·Doll mim(1F ENTRANCE SPACE, 12/9~15)·DimMoire(2F CONTAINER, 12/11~15)·Fujii Kaze Prema World Tour Merch Stand(2F CONTAINER, 12/16~21). 레이더 W49의 W CONCEPT 「MONOROW」(12/8~)는 12/11 공식 목록에도 없어 넣지 않음",
+    "연말연시는 쉬지 않고 12/31·1/1만 11:00~18:00, 1/2부터 평소대로(공식 NOTICE 12/1 게시, 12/11 다시 확인)"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000004612.000018505.html",
@@ -18,6 +19,7 @@
     "https://www.laforet.ne.jp/pop_up_shop/",
     "https://www.laforet.ne.jp/notice/?id=47",
     "https://www.laforet.ne.jp/pop_up_shop/ppg_2611/",
-    "https://www.laforet.ne.jp/pop_up_shop/?mark=soon"
+    "https://www.laforet.ne.jp/pop_up_shop/?mark=soon",
+    "https://www.laforet.ne.jp/pop_up_shop/chloma_2612/"
   ]
 }

@@ -13,8 +13,8 @@
     "lat": 35.018643,
     "lng": 135.680313
   },
-  "address": "トロッコ嵯峨駅",
-  "official": null,
+  "address": "京都府京都市右京区嵯峨天龍寺車道町",
+  "official": "https://www.sagano-kanko.co.jp/station/saga",
   "image": {
     "file": "arashiyama-sagano-torokko.svg",
     "credit": "츠기 일러스트 (Claude Opus 제작)",
