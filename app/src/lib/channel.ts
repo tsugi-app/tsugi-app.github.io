@@ -143,7 +143,7 @@ export async function shareOrCopy(
   }
 }
 
-// 배너 SDK 초기화는 한 번만. 실패하거나 지원하지 않는 토스 버전이면 false.
+// 배너 SDK 초기화는 한 번만. 실패하거나 지원하지 않는 토스 버전이면 false이고, 이번 실행에서는 다시 시도하지 않는다.
 let adsReady: Promise<boolean> | null = null;
 function initAds(): Promise<boolean> {
   adsReady ??= toss()
@@ -160,31 +160,69 @@ function initAds(): Promise<boolean> {
   return adsReady;
 }
 
-// 배너를 el에 붙인다. 광고가 그려지면 onShown, 채울 광고가 없거나 실패하면 onEmpty. 돌려받은 함수로 뗀다.
+// 광고 에러 처리 (앱인토스 광고 운영 정책, 2026-12-26 시행). 광고가 안 나와도 화면은 그대로 쓸 수 있어야 한다.
+//   1005(광고가 제한된 지면): 이번 실행에서는 그 자리에 다시 요청하지 않는다.
+//   그 밖의 실패(재고 없음·네트워크·응답 없음): 화면을 오가도 AD_RETRY_MS가 지나야 다시 요청한다.
+const AD_RESTRICTED = 1005;
+const AD_RETRY_MS = 60_000;
+const AD_TIMEOUT_MS = 10_000;
+const adRetryAt: Partial<Record<AdSlot, number>> = {};
+
+// 배너를 el에 붙인다. 광고가 그려지면 onShown, 어떤 이유로든 못 그리면 onEmpty를 한 번 부른다.
+// 그려진 뒤에도 SDK가 앱 복귀 때 새 광고로 바꾸다 실패하면 onEmpty가 온다. 돌려받은 함수로 뗀다.
 export function attachAdBanner(slot: AdSlot, el: HTMLElement, onShown: () => void, onEmpty: () => void): () => void {
   const id = AD_GROUP_ID[slot];
-  if (!SHOW_ADS || !id) {
+  if (!SHOW_ADS || !id || Date.now() < (adRetryAt[slot] ?? 0)) {
     onEmpty();
     return () => {};
   }
   let detach: (() => void) | null = null;
-  let cancelled = false;
-  void initAds().then(async (ok) => {
-    if (cancelled) return;
-    if (!ok) return onEmpty();
+  let done = false;
+  // 실패한 배너도 떼어 낸다. 붙여 두면 앱으로 돌아올 때마다 SDK가 다시 요청한다.
+  const stop = () => {
+    done = true;
+    clearTimeout(timer);
+    try {
+      detach?.();
+    } catch {
+      // 떼다가 난 오류는 화면에 영향을 주지 않는다.
+    }
+    detach = null;
+  };
+  const fail = (code?: number) => {
+    if (done) return;
+    adRetryAt[slot] = code === AD_RESTRICTED ? Infinity : Date.now() + AD_RETRY_MS;
+    stop();
+    onEmpty();
+  };
+  // SDK가 아무 콜백도 주지 않을 때.
+  const timer = setTimeout(() => fail(), AD_TIMEOUT_MS);
+  void (async () => {
+    const ready = await initAds();
+    if (done) return;
+    if (!ready) return fail();
     const { TossAds } = await toss();
-    if (cancelled || !TossAds.attachBanner.isSupported()) return onEmpty();
-    detach = TossAds.attachBanner(id, el, {
+    if (done) return;
+    if (!TossAds.attachBanner.isSupported()) return fail();
+    const banner = TossAds.attachBanner(id, el, {
       theme: 'light',
       variant: 'card',
       tone: 'grey',
-      callbacks: { onAdRendered: onShown, onNoFill: onEmpty, onAdFailedToRender: onEmpty },
-    }).destroy;
-  });
-  return () => {
-    cancelled = true;
-    detach?.();
-  };
+      callbacks: {
+        onAdRendered: () => {
+          if (done) return;
+          clearTimeout(timer);
+          onShown();
+        },
+        onNoFill: () => fail(),
+        onAdFailedToRender: (payload) => fail(payload?.error?.code),
+      },
+    });
+    // 부착하는 도중에 이미 실패했으면(콜백이 먼저 온 경우) 바로 뗀다.
+    if (done) banner.destroy();
+    else detach = () => banner.destroy();
+  })().catch(() => fail());
+  return stop;
 }
 
 // 토스 채널의 핵심 행동 기록. 앱인토스 콘솔의 전환 지표(핵심 지표)가 이 이벤트로 계산된다.
