@@ -19,3 +19,10 @@ test('마지막 커밋 50일 초과면 60일 규칙 경고', () => {
   assert.equal(p.length, 1);
   assert.match(p[0].title, /60일/);
 });
+
+test('통계 키가 무효일 때만 알리고, 확인 못 했으면 넘어간다', () => {
+  const base = { lastRadarSuccess: ago(1), lastCommitAt: ago(1) };
+  assert.equal(evaluate({ ...base, analyticsKeyValid: false })[0].key, 'analytics-key');
+  assert.deepEqual(evaluate({ ...base, analyticsKeyValid: true }), []);
+  assert.deepEqual(evaluate({ ...base, analyticsKeyValid: null }), []);
+});
