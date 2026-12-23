@@ -1,0 +1,24 @@
+{
+  "id": "ginza-sony-park",
+  "name": {
+    "ko": "긴자 소니 파크",
+    "ja": "Ginza Sony Park"
+  },
+  "hood": "ginza",
+  "category": "gallery",
+  "tags": [
+    "goods",
+    "design"
+  ],
+  "geo": {
+    "lat": 35.672276,
+    "lng": 139.763245
+  },
+  "address": "東京都中央区銀座5-3-1",
+  "official": "https://www.sonypark.com/",
+  "image": {
+    "file": "ginza-sony-park.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>harajuku-kirara</title>
+<desc>
+모티프: 부채꼴로 접은 크레이프 하나, 위로 나온 크림과 열매 한 알
+근거: take.why "크레이프 26가지를 120분 동안 골라 먹어요", place.category food
+피한 것: 특정 메뉴 재현, 컵 상품(판매 예정품), 로고·가게 외관
+제작: Claude Opus 5.6 · 2026-12-23
+</desc>
+<rect width="1200" height="900" fill="#e2e9de"/>
+<g fill="#faf8f4" stroke="#233c74" stroke-width="20"><circle cx="490" cy="300" r="84"/><circle cx="710" cy="300" r="84"/><circle cx="600" cy="250" r="96"/></g>
+<circle cx="600" cy="172" r="40" fill="#c99a2e"/>
+<path d="M340 330 Q600 250 860 330 L630 750 Q600 780 570 750 Z" fill="#c3d1ec" stroke="#233c74" stroke-width="22" stroke-linejoin="round"/>
+<path d="M340 330 Q500 300 640 420 L630 750 Q600 780 570 750 Z" fill="#233c74"/>
+<path d="M860 330 Q760 350 640 420 L612 700 Z" fill="#5873b5"/>
+</svg>

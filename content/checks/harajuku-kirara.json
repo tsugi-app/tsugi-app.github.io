@@ -1,0 +1,16 @@
+{
+  "placeId": "harajuku-kirara",
+  "checkedAt": "2026-12-23",
+  "checkedBy": "claude",
+  "recheckBy": "2026-12-29",
+  "uncertain": [
+    "그랜드 오픈 뒤 뷔페 가격·예약 필요 여부·휴무일은 보도자료에 없음. 운영사 판매 페이지(kirarabbits.official.ec)의 프리미엄 코스는 「全30種類」·通常価格 3,200円으로 보도자료(26종)와 구성이 달라 note에 쓰지 않음",
+    "브랜드 공식 사이트(kirarayokohama.com)는 12/23에 403, 인스타그램은 로그인 없이 대조하지 못함 — 편집자가 직접 열어 볼 곳",
+    "보도자료의 「渋谷KOKU店」 등 다른 지점은 이 카드와 무관"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000002.000195998.html",
+    "https://kirarabbits.official.ec/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}
