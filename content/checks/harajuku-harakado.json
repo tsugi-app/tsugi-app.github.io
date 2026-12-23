@@ -1,19 +1,24 @@
 {
   "placeId": "harajuku-harakado",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-18",
+  "recheckBy": "2027-01-20",
   "uncertain": [
-    "ジョー マローン ロンドン 공식 행사 페이지(jomalone.jp/christmas2026-popupevent)는 12/7에도 403으로 열리지 않음 — 예약 페이지 내용(예약 단위·마감) 미확인, 편집자가 직접 열어 볼 곳",
-    "ハラカド 공식 이벤트 상세(12/7)와 대조: 기간·4F MAZE·11:00~21:00(12/25는 20:00)·입장은 종료 30분 전까지·무료 일치. 예약은 보도자료가 「事前予約制」, 하라카도 페이지가 「無料（事前予約優先）」라 하라카도 쪽을 따라 12/7에 note·take를 「예약 우선」으로 고침",
-    "당일 입장 가능·혼잡 시 대기, 구매 특전, 퍼스널라이즈는 보도자료에만 있고 하라카도 페이지엔 없음",
-    "구매 특전은 수량 한정, 향 선택 불가"
+    "조 말론 팝업(12/12~12/25)은 12/23 하라카도 공식 상세와 다시 대조: 기간·4F MAZE·11:00~21:00(12/25는 20:00)·종료 30분 전 입장 마감·무료(사전 예약 우선) 그대로. 브랜드 행사 페이지(jomalone.jp/christmas2026-popupevent)는 12/7에 403이라 예약 단위·마감 미확인",
+    "당일 입장 가능·혼잡 시 대기, 구매 특전(수량 한정, 향 선택 불가), 퍼스널라이즈는 보도자료에만 있고 하라카도 페이지엔 없음",
+    "다음 소식으로 단간론파 컬래버(2027/2/5~2/21)를 12/23에 추가 — 주최사(Anique) 보도자료와 특설 사이트(danganronpa-harakado.anique.jp)의 기간·층·2/18 휴관 일치. 하라카도 이벤트 목록에는 12/23 현재 아직 없음. 메뉴·굿즈·가격·입장 방법은 「後日公開」라 미확인",
+    "연말연시(하라카도 공지 12/2 게시, 12/23 확인): 12/31 11:00~18:00, 1/1 휴관, 1/2부터 평소대로. 이 기간에 진행 중인 소식이 없어 note에는 쓰지 않음",
+    "하라카도 이벤트 목록(12/23)의 「!LLU-M!LK -2026-」 팝업(12/11~12/25, 옥상)은 정리권이 있어야 들어가는 팬 행사라 넣지 않음. 12/26~2/4 사이 새 행사는 목록에 없음",
+    "take는 조 말론 전용이던 것을 두 행사에 모두 맞게 12/23에 고침"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000115.000090124.html",
     "https://tokyu-plaza.com/harakado/access/",
     "https://tokyu-plaza.com/harakado/event/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
-    "https://www.tokyu-plaza.com/harakado/event/detail/106?publish_begin=26-11-27&publish_end=26-12-25&hold_calendar=26-12-12~26-12-25"
+    "https://www.tokyu-plaza.com/harakado/event/detail/106?publish_begin=26-11-27&publish_end=26-12-25&hold_calendar=26-12-12~26-12-25",
+    "https://www.tokyu-plaza.com/harakado/information/detail/84",
+    "https://prtimes.jp/main/html/rd/p/000000400.000048489.html",
+    "https://danganronpa-harakado.anique.jp/"
   ]
 }

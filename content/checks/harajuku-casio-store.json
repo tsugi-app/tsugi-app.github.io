@@ -1,10 +1,11 @@
 {
   "placeId": "harajuku-casio-store",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-18",
+  "recheckBy": "2027-01-20",
   "uncertain": [
-    "매장 공식 페이지를 찾지 못함 — casio.com/jp/stores/·gshock.casio.com/jp/stores/는 12/4 접속됐지만 404. 카시오 공식 뉴스 릴리스(casio.co.jp/release/2026/1125-casiostore/, 12/4 접속)가 개점일·주소·영업시간 모두 보도자료와 일치. official은 매장 페이지가 생기면 채움",
+    "매장 공식 페이지를 찾지 못함 — casio.com/jp/stores/는 12/23에도 404. 카시오 공식 뉴스 릴리스(casio.co.jp/release/2026/1125-casiostore/, 12/23 접속)가 개점일·주소·영업시간 모두 보도자료와 일치. official은 매장 페이지가 생기면 채움",
+    "영업일 표기는 보도자료·공식 릴리스 모두 「年中無休（年始、および臨時休業を除く）」 — 12/23에 note의 「연중무휴」에 연초·임시 휴업 제외를 더함. 연초에 며칠 쉬는지는 두 곳 모두 날짜가 없어 미확인",
     "층수는 보도자료·공식 릴리스에 없음",
     "매장 한정 상품·가격은 보도자료·공식 릴리스에 없음",
     "좌표는 神宮前四丁目26番 대표점"

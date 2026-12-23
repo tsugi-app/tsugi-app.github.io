@@ -1,14 +1,20 @@
 {
   "placeId": "omotesando-dji-hasselblad",
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-20",
+  "recheckBy": "2027-01-20",
   "uncertain": [
-    "드론 비행 체험 이용 방법(예약 필요 여부)"
+    "12/23에 매장 공식 사이트(dji-store.jp)를 찾아 official을 인스타그램에서 바꿈. 주소·영업시간·부정기 휴무 일치",
+    "연말연시 휴업 12/28~1/3은 공식 사이트 공지(12/18 게시) 기준. 개점 소식이 60일째인 12/30에 만료돼 그 뒤에는 이 휴업 안내도 화면에서 빠짐",
+    "드론 비행 체험은 운영사(セキド) 블로그에 「スタッフにお声がけいただくことで」 날릴 수 있다고 나옴. 요금·대기·나이 제한은 출처에 없음",
+    "공식 사이트 이벤트(12/23)는 12/19 핫셀블라드 체험회까지로 다음 행사 없음"
   ],
   "sources": [
     "https://kyodonewsprwire.jp/release/202610228519",
     "https://kyodonewsprwire.jp/release/202611069636",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://dji-store.jp/",
+    "https://dji-store.jp/pages/experience",
+    "https://sekido-rc.com/blog/?p=72070"
   ]
 }

@@ -1,16 +1,19 @@
 {
   "placeId": "gion-zenbi",
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-20",
+  "recheckBy": "2027-01-20",
   "uncertain": [
-    "연말연시 휴관 날짜",
-    "11/14 전 전시 교체 휴관 여부",
+    "다음 전시(わたせせいぞう, 2/11~5/23)는 12/9 공지에 제목·기간만 있음 — 입장료·행사는 미공개(이용 안내에 「企画内容により変更することがあります」). 공개 뒤 채울 것",
+    "2/1~2/10 전시 교체 휴관은 날짜가 공지되지 않음(「展示替期間」 휴관 원칙만 있음)",
     "뮤지엄숍 품목·영업시간"
   ],
   "sources": [
     "https://zenbi.kagizen.com/",
     "https://zenbi.kagizen.com/information/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://zenbi.kagizen.com/news/%e6%ac%a1%e5%9b%9e%e5%b1%95%e8%a6%a7%e4%bc%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b-10/",
+    "https://zenbi.kagizen.com/news/12%e6%9c%88%e3%81%ae%e4%bc%91%e9%a4%a8%e6%97%a5%e6%83%85%e5%a0%b1-5/",
+    "https://zenbi.kagizen.com/news/%e3%80%90%e4%ba%ba%e9%96%93%e5%9b%bd%e5%ae%9d-%e6%b8%85%e6%b0%b4%e5%8d%af%e4%b8%80%e7%94%9f%e8%aa%95100%e5%b9%b4%e8%a8%98%e5%bf%b5%e2%80%95%e5%9c%9f%e5%91%b3%e3%80%91%e9%99%90%e5%ae%9a%e3%83%a1/"
   ]
 }

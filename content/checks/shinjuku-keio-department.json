@@ -1,11 +1,13 @@
 {
   "placeId": "shinjuku-keio-department",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-22",
+  "recheckBy": "2027-01-05",
   "uncertain": [
-    "게이오백화점 신주쿠점 안내 페이지(12/7 열림)와 대조: 12/11~1/6·MB층 과자 매장 이벤트 스페이스·1/1 휴관·雪まくら 간토 한정 일치. 정리권 방식·구매 제한·세금 포함 가격은 백화점 페이지 값으로 12/7에 note·take를 채움",
-    "백화점 안내 페이지엔 팝업 영업시간이 없고, 영업시간 페이지(12/7)는 B1~2F 12/3~12/30만 적어 보도자료 시간(10:00~20:30, 일 20:00, 12/24·25 21:00)과 맞음. MB층·12/31·1/2 9:30~18:00은 보도자료 값",
+    "게이오백화점 SNOWS 안내 페이지(12/23 재대조): 기간·MB층·1/1 휴관·정리권 방식·구매 제한·가격 그대로. 「雪まくら」는 간토에서 이 매장 한정(take에서는 뺌)",
+    "영업시간 페이지(12/23)로 12/24·25(B1~2F 21시까지)·12/31(MB층 9:30~18:00) 확인. 1/2 9:30~18:00은 보도자료 값",
+    "에키벤 대회: 공식 특설 페이지(12/23)엔 장소·시간·17시 폐장일만 있고 기간 1/6~1/24는 신주쿠점 첫 화면과 백화점 보도자료에서 확인. 출점 업체·판매 도시락·정리권 여부는 12/25 저녁 특설 페이지 공개 뒤 확인할 것",
+    "「大プロレス展」(12/18~1/4)·신춘 복주머니(1/2~)도 첫 화면에 있으나 카드 성격(먹거리)과 달라 넣지 않음",
     "좌표는 주소 검색(西新宿一丁目1番) 대표점"
   ],
   "sources": [
@@ -13,6 +15,8 @@
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://www.keionet.com/info/shinjuku/news/snows.html",
     "https://www.keionet.com/info/shinjuku/",
-    "https://www.keionet.com/info/shinjuku/hours/"
+    "https://www.keionet.com/info/shinjuku/hours/",
+    "https://www.keionet.com/info/shinjuku/ekiben2027/",
+    "https://digitalpr.jp/r/149589"
   ]
 }

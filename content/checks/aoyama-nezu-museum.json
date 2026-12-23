@@ -1,17 +1,20 @@
 {
   "placeId": "aoyama-nezu-museum",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-20",
+  "recheckBy": "2027-01-15",
   "uncertain": [
     "좌표는 번지(6-5) 단위 위치",
-    "「彫る漆」 일정·휴관·시간·가격은 12/1 공식 「次の展覧会」 페이지와 같음"
+    "「彫る漆」 일정·휴관·시간·가격은 12/23 공식 「開催中の展覧会」 페이지와 같음(「次の展覧会」가 다음 전시로 바뀌어 source 주소를 옮김)",
+    "다음 전시 「みほとけ三昧」(2027/1/30~3/28)를 12/23에 추가. 두 전시 사이(1/18~1/29)는 이용 안내의 「展示替期間」 휴관에 해당하지만 날짜를 따로 적은 공지는 없어 note에 쓰지 않음"
   ],
   "sources": [
     "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
     "https://www.nezu-muse.or.jp/jp/access/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://www.nezu-muse.or.jp/jp/visit/",
-    "https://www.nezu-muse.or.jp/jp/visit/cafe/"
+    "https://www.nezu-muse.or.jp/jp/visit/cafe/",
+    "https://www.nezu-muse.or.jp/jp/exhibitions/current/",
+    "https://www.nezu-muse.or.jp/jp/exhibitions/schedule/"
   ]
 }

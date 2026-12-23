@@ -1,15 +1,21 @@
 {
   "placeId": "umeda-umeda-tsutaya-books",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-20",
+  "recheckBy": "2027-01-05",
   "uncertain": [
-    "페어에서 원화를 전시하는지(공식 페이지엔 그림책·굿즈 판매만)"
+    "MORIBITO 페어에서 원화를 전시하는지(공식 페이지엔 그림책·굿즈 판매만). 기간 11/24~1/5·10:30~18:00은 12/23 재대조, 변경 없음",
+    "다음 후보 「招き猫 harutoke」: 공식 행사 목록·페이지 머리는 12/29~1/31인데 같은 페이지 본문 会期는 「2026年12月1日(火)ー2027年1月7日(木)」로 서로 달라 넣지 않음 — 12/29 뒤 다시 열어 볼 곳",
+    "넣지 않은 것(12/23 공식 목록): RURU MARY'S POP-UP(12/1~3/15, 과자·문구), 故宮博物院フェア(12/18~1/3), nagaki perm(12/1~1/7), LE GARAGE 컬래버 카페(MAN WITH A MISSION 12/28~1/11, THE RAMPAGE 1/13~2/1 — 팬 대상·티켓제). LE GARAGE는 12/31·1/2·1/3에 컬래버 카페 전용"
   ],
   "sources": [
     "https://store.tsite.jp/umeda/",
     "https://store.tsite.jp/umeda/access/",
     "https://store.tsite.jp/umeda/event/shop/57865-1212351104.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://store.tsite.jp/umeda/event/shop/57716-0940241028.html",
+    "https://store.tsite.jp/umeda/event/",
+    "https://store.tsite.jp/umeda/news/shop/58378-1208541130.html",
+    "https://store.tsite.jp/umeda/event/shop/58642-1721511212.html"
   ]
 }

@@ -1,14 +1,15 @@
 {
   "placeId": "harajuku-mysha-gallery",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-23",
+  "recheckBy": "2027-01-06",
   "uncertain": [
     "「Warm Luv Christmas Gift Studio」(11/21~22) 종료로 소식 없음 — 화면에서 빠짐",
-    "갤러리는 인스타그램만 운영, 로그인 없이 게시를 읽지 못함. 11/25 검색에서 다음 행사 찾지 못함"
+    "갤러리는 인스타그램만 운영, 12/23에도 로그인 없이 게시를 읽지 못함 — 편집자가 직접 열어 볼 곳. 12/23 PR TIMES 검색(11/11 이후 새 보도자료 없음)·Tokyo Art Beat 갤러리 페이지·웹 검색에서 다음 행사 찾지 못함"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000021.000167249.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.tokyoartbeat.com/venues/-/mysha-gallery"
   ]
 }

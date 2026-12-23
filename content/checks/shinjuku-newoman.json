@@ -1,12 +1,13 @@
 {
   "placeId": "shinjuku-newoman",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-18",
+  "recheckBy": "2027-01-08",
   "uncertain": [
-    "LOST AND FOUND 공식 공지(12/1 게시)를 12/11 다시 열어 대조: 12/11~12/20·NEWoMan新宿 2F イベントスペース·월~토 11:00~20:30·일·공휴일 11:00~20:00·컵 4,290엔/5주년 한정색 4,620엔·STEELE CANVAS 토트 27,500엔(세금 포함) 일치",
-    "NEWoMan 신주쿠 사이트(newoman.jp/shinjuku/)는 12/11 첫 화면·영업시간 페이지가 열림(「メンテナンス中により一部ページや機能が正常に動作しない場合がございます」 안내가 붙어 있음) — 쇼핑 영업시간(월~토 11:00~20:30, 일·공휴일 20:00) 일치, official을 채움. 토픽스·숍 뉴스 페이지는 404라 행사 게시와 연말연시 영업시간은 확인 못 함. 편집자가 직접 열어 볼 곳",
-    "LOST AND FOUND(~12/20) 다음 소식은 12/11 기준 찾지 못함 — 끝나면 화면에서 빠짐",
+    "ルタオ 기간·장소는 주최 보도자료(12/22)와 르타오 공식 행사 매장 페이지(12/24~2027/1/11, 新宿駅新南口改札内)가 일치. 평일 마감은 보도자료 20:30, 르타오 페이지는 「8時-20時」로 다름 — NEWoMan 영업시간 페이지의 エキナカイベントスペース(월~토 8:00~20:30, 일·공휴일 8:00~20:00, 첫날 11시 개점)와 맞는 보도자료 값을 씀",
+    "1/11(공휴일) 마감 20:00은 NEWoMan의 일·공휴일 시간 기준(보도자료는 일요일만 표기). 12/31·1/1 시간은 보도자료에만 있음",
+    "NEWoMan 신주쿠 첫 화면·영업시간 페이지는 12/23에 열림(「メンテナンス中」 안내가 붙어 있음). 행사 게시와 건물 전체의 연말연시 영업시간은 찾지 못함 — 편집자가 직접 열어 볼 곳",
+    "LOST AND FOUND 팝업(12/11~12/20) 종료 — 화면에서 빠짐. 새 소식이 과자라 취향 태그를 design에서 food로 바꿈",
     "좌표는 주소 검색(新宿四丁目1番6号) 값"
   ],
   "sources": [
@@ -14,6 +15,8 @@
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://lost-found-store.jp/blogs/news/20261211_newoman-shinjuku-popup",
     "https://www.newoman.jp/shinjuku/",
-    "https://www.newoman.jp/shinjuku/information/hours/index.html"
+    "https://www.newoman.jp/shinjuku/information/hours/index.html",
+    "https://prtimes.jp/main/html/rd/p/000001528.000013125.html",
+    "https://www.letao-brand.jp/saiji/"
   ]
 }
