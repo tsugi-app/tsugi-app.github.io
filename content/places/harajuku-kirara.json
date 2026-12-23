@@ -1,0 +1,23 @@
+{
+  "id": "harajuku-kirara",
+  "name": {
+    "ko": "키라라 하라주쿠",
+    "ja": "季ららHarajuku"
+  },
+  "hood": "harajuku",
+  "category": "food",
+  "tags": [
+    "food"
+  ],
+  "geo": {
+    "lat": 35.67136,
+    "lng": 139.704224
+  },
+  "address": "東京都渋谷区神宮前1-16-3 ルセーヌ館1F",
+  "official": "https://www.instagram.com/kirara_harajuku/",
+  "image": {
+    "file": "harajuku-kirara.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

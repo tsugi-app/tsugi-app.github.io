@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>kyotoeki-this-is-matcha</title>
+<desc>
+모티프: 빨대를 꽂은 테이크아웃 컵 하나, 바닥에 깔린 둥근 떡 알갱이
+근거: take.why "떡 버블 라테를 내는 테이크아웃 가게", place.category cafe
+피한 것: 브랜드 컵 무늬(흰 점)·로고, 매장 벽 디자인, 말차 초록색(팔레트 밖)
+제작: Claude Opus 5.6 · 2026-12-23
+</desc>
+<rect width="1200" height="900" fill="#e8e4d8"/>
+<path d="M640 300 L700 146" stroke="#c99a2e" stroke-width="40" stroke-linecap="round"/>
+<path d="M400 300 H800 L748 750 H452 Z" fill="#5873b5" stroke="#233c74" stroke-width="24" stroke-linejoin="round"/>
+<path d="M411 390 H789 L772 540 Q690 490 600 540 Q510 590 428 540 Z" fill="#c3d1ec"/>
+<rect x="360" y="262" width="480" height="68" rx="26" fill="#233c74"/>
+<g fill="#233c74"><circle cx="505" cy="700" r="36"/><circle cx="600" cy="704" r="36"/><circle cx="695" cy="700" r="36"/><circle cx="552" cy="626" r="36"/><circle cx="650" cy="628" r="36"/></g>
+</svg>

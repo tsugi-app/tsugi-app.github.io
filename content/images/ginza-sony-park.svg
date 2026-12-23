@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>ginza-sony-park</title>
+<desc>
+모티프: 옆에서 자른 건물의 층판 세 장과 위층에 켜진 빛 사각형 하나
+근거: place.category gallery(벽에 떨어진 빛 사각형), update.note "3층"
+피한 것: 마이멜로디 등 캐릭터(기간 한정·저작물), 소니 로고, 실제 건물 외관
+제작: Claude Opus 5.6 · 2026-12-23
+</desc>
+<rect width="1200" height="900" fill="#e6e6e1"/>
+<rect x="290" y="196" width="620" height="500" fill="#c3d1ec"/>
+<rect x="560" y="222" width="220" height="120" fill="#c99a2e"/>
+<g fill="#233c74"><rect x="220" y="150" width="760" height="50" rx="6"/><rect x="220" y="342" width="760" height="50" rx="6"/><rect x="220" y="526" width="760" height="50" rx="6"/><rect x="220" y="710" width="760" height="50" rx="6"/><rect x="290" y="196" width="50" height="520"/></g>
+<path d="M430 710 L700 576" stroke="#5873b5" stroke-width="44"/><path d="M700 526 L430 392" stroke="#5873b5" stroke-width="44"/>
+</svg>

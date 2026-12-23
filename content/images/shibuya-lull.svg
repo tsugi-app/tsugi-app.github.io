@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>shibuya-lull</title>
+<desc>
+모티프: 받침 위 커피잔 하나와 그 앞에 세운 도넛 하나
+근거: take.why "낮엔 커피와 파스타", take.differsFrom "직접 만든 도넛", place.category cafe
+피한 것: 바닷새 로고, 와인병 상표, 실제 인테리어·포스터
+제작: Claude Opus 5.6 · 2026-12-23
+</desc>
+<rect width="1200" height="900" fill="#e3e6ec"/>
+<path d="M650 330 H760 C880 330 880 520 740 520" fill="none" stroke="#233c74" stroke-width="44" stroke-linecap="round"/>
+<path d="M300 270 H720 V450 C720 580 640 640 510 640 C380 640 300 580 300 450 Z" fill="#233c74"/>
+<ellipse cx="510" cy="272" rx="210" ry="42" fill="#5873b5"/>
+<ellipse cx="560" cy="690" rx="390" ry="42" fill="#5873b5"/>
+<circle cx="760" cy="570" r="150" fill="#c99a2e" stroke="#233c74" stroke-width="20"/>
+<circle cx="760" cy="570" r="52" fill="#e3e6ec" stroke="#233c74" stroke-width="20"/>
+</svg>

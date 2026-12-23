@@ -1,0 +1,23 @@
+{
+  "id": "ginza-frites-bruges",
+  "name": {
+    "ko": "프리츠 브뤼주 긴자점",
+    "ja": "Frites Bruges 銀座店"
+  },
+  "hood": "ginza",
+  "category": "food",
+  "tags": [
+    "food"
+  ],
+  "geo": {
+    "lat": 35.671589,
+    "lng": 139.761566
+  },
+  "address": "東京都中央区銀座6-4-18 マキシ・ド・ピアビル 1F",
+  "official": "https://fritesbruges.com/",
+  "image": {
+    "file": "ginza-frites-bruges.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

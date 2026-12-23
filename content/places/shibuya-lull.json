@@ -1,0 +1,24 @@
+{
+  "id": "shibuya-lull",
+  "name": {
+    "ko": "랄 시부야",
+    "ja": "LULL SHIBUYA"
+  },
+  "hood": "shibuya",
+  "category": "cafe",
+  "tags": [
+    "cafe",
+    "food"
+  ],
+  "geo": {
+    "lat": 35.655373,
+    "lng": 139.695892
+  },
+  "address": "東京都渋谷区南平台町13-1 サトウビル1F",
+  "official": "https://zell.jp/stores/lull-shibuya/",
+  "image": {
+    "file": "shibuya-lull.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

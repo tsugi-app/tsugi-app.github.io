@@ -1,0 +1,15 @@
+{
+  "placeId": "ginza-sony-park",
+  "checkedAt": "2026-12-23",
+  "checkedBy": "claude",
+  "recheckBy": "2027-01-12",
+  "uncertain": [
+    "기간·시간·무료·정리권·가격은 주최(サンリオ) 공식 페이지와 보도자료(12/23 대조) 일치",
+    "긴자 소니 파크 공식 사이트(sonypark.com)는 12/23에 연결되지 않아 시설 쪽 게시·휴관일 미확인 — 편집자가 직접 열어 볼 곳"
+  ],
+  "sources": [
+    "https://mymelody.sanrio.co.jp/",
+    "https://prtimes.jp/main/html/rd/p/000000778.000037629.html",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}

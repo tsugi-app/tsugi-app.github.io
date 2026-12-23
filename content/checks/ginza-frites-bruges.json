@@ -1,0 +1,16 @@
+{
+  "placeId": "ginza-frites-bruges",
+  "checkedAt": "2026-12-23",
+  "checkedBy": "claude",
+  "recheckBy": "2026-12-29",
+  "uncertain": [
+    "영업시간·휴무일·가격은 보도자료(12/19 갱신)와 공식 사이트(12/23)에 없음 — 공식 인스타그램에서 안내 예정. 편집자가 직접 열어 볼 곳. 공식 사이트의 11:30~18:00·셋째 수요일 휴무는 아사쿠사점 정보라 쓰지 않음",
+    "공식 사이트 하단에 긴자점 주소 게시 확인(12/23), 개점일은 보도자료 기준",
+    "디핑 소스 15~20종은 브랜드 전체 설명이라 긴자점 가짓수로 쓰지 않음"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000003.000195962.html",
+    "https://fritesbruges.com/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}
