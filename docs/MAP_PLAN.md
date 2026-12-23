@@ -32,7 +32,7 @@
 - **짝 장소**(`take.pairWith`): 브랜드색 점선 + 짝 마커 테두리. 카드에 "근처 한 곳 · 이름 · 직선 80m"(30m 미만은 "같은 건물"). 도보 시간은 출처 없는 값이라 쓰지 않는다.
 - **내 위치**: 확대·축소 아래 버튼. 누를 때만 묻고(정확도 낮음, 10초 제한, 1분 캐시) 저장하지 않는다. 장소들에서 약 3km 넘게 떨어져 있으면 지도를 옮기지 않고 스낵바로 알린다.
 - **종료된 소식만 남은 곳**은 지도에서도 뺀다(발견 피드와 같은 `cardTypeOf`).
-- **분석**: 새 이벤트 없이 `place_opened`·`map_opened`·`place_saved`에 `from: 'map'`.
+- **분석**: 새 이벤트 없이 `place_opened`·`map_opened`·`place_saved`에 `from: 'map'`. `place_opened`는 카드가 아니라 상세 화면이 한 번만 보낸다(`lib/analytics.ts`의 `trackPlaceOpened`).
 
 ## 4. 구현 메모
 

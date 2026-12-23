@@ -4,7 +4,7 @@ import type { Me, Pin } from '../components/MapView';
 import { cardTypeOf, conditionText, SaveButton, Thumb, TypeBadge } from '../components/PlaceParts';
 import { Icon } from '../components/Icon';
 import { showSnackbar } from '../components/Snackbar';
-import { track } from '../lib/analytics';
+import { markOpenedFrom, track } from '../lib/analytics';
 import { getPosition, googleMapsUrl, openExternal } from '../lib/channel';
 import { ChipRow } from '../components/ChipRow';
 import { areaFilter, type PlaceView, viewOf } from '../lib/content';
@@ -354,7 +354,7 @@ function MapCard({
       <a
         className="place-item-link"
         href={hrefTo(`/p/${place.id}`)}
-        onClick={() => track('place_opened', { placeId: place.id, type, from: 'map' })}
+        onClick={() => markOpenedFrom('map')}
         aria-label={`${place.name.ko} 자세히 보기`}
       />
       <Thumb place={place} type={type} variant="mini" />

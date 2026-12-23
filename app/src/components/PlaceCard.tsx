@@ -1,4 +1,4 @@
-import { track } from '../lib/analytics';
+import { markOpenedFrom } from '../lib/analytics';
 import type { PlaceView } from '../lib/content';
 import type { Trip } from '../lib/dates';
 import { hrefTo } from '../lib/router';
@@ -24,7 +24,7 @@ export function PlaceCard({ view, today, trip, pairName, distance }: Props) {
       <a
         className="place-item-link"
         href={hrefTo(`/p/${place.id}`)}
-        onClick={() => track('place_opened', { placeId: place.id, type })}
+        onClick={() => markOpenedFrom('list')}
         aria-label={`${place.name.ko} 자세히 보기`}
       />
       <Thumb place={place} type={type} variant="list" ended={ended} />

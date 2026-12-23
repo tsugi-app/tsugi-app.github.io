@@ -4,7 +4,7 @@ import { AppBar } from '../components/AppBar';
 import { Icon, type IconName } from '../components/Icon';
 import { cardTypeOf, dday, SaveButton, Thumb, typeVars } from '../components/PlaceParts';
 import { showSnackbar } from '../components/Snackbar';
-import { track } from '../lib/analytics';
+import { track, trackPlaceOpened } from '../lib/analytics';
 import { googleMapsUrl, openExternal, sharePageUrl, sharePlace, SUPPORTS_CALENDAR } from '../lib/channel';
 import { type PlaceView, viewOf } from '../lib/content';
 import { daysLeft, formatDate, isUpdateActive, todayTokyo } from '../lib/dates';
@@ -36,9 +36,11 @@ const NEARBY_SHOWN = 3;
 // 상세는 기획안의 5블록 순서를 그대로 따른다. 빈 블록은 숨기지 않고 "확인 중"으로 보인다.
 export function Place({ content, id }: Props) {
   const view = viewOf(content, id);
+  // viewOf는 그릴 때마다 새 객체를 주므로 의존성에는 있는지 여부만 둔다 (다시 그려도 한 번만 기록).
+  const found = !!view;
   useEffect(() => {
-    if (view) track('place_opened', { placeId: id, from: 'detail' });
-  }, [id, view]);
+    if (view) trackPlaceOpened(id, cardTypeOf(view, todayTokyo()).type);
+  }, [id, found]);
 
   if (!view) {
     return (
