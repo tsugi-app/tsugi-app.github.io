@@ -1,14 +1,14 @@
 {
   "placeId": "gion-kagizen-honten",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-24",
+  "recheckBy": "2027-01-13",
   "uncertain": [
     "찻집 메뉴 PDF(shops-honten.pdf)는 12/11 열림 — 작성일 표기가 없어 카드에는 가격을 쓰지 않음",
     "생과자 이트인이 본점 찻집에서 되는지(공지에 「喫茶イートイン価格」만 있고 장소 명시 없음)",
-    "12월 생과자 기간은 공식 공지에 「予定」, 본점 월요일 휴무(祝休日이면 다음 평일). 본점 공지에 12월·1월 「営業時間に変更はありません」(12/11)",
-    "迎春 과자(宝来 12/13~, 七寿づくし 12/20~, 花びら餅 12/27~, 店頭는 본점만)와 「東風のふく」(12/1~2027년 2월 하순 예정)는 끝나는 날이 정해지지 않아(수량 한정·소진 시 종료) 소식으로 넣지 않음 (12/11)",
-    "1월 생과자 공지는 12/11 기준 미게시"
+    "새해 생과자 기간은 공식 공지에 「1月15日(金)までを予定」. 연말연시 공지에 12/31까지·1/3부터 영업, 12/28(월)도 영업, 시간 변경 없음. 첫 월요일 1/4 영업 여부는 공지에 따로 없음(평소 월요일 휴무)",
+    "迎春 과자(宝来·七寿づくし·花びら餅)와 「東風のふく」는 끝나는 날이 정해지지 않아(수량 한정·소진 시 종료) 소식으로 넣지 않음 (12/11)",
+    "1/16 이후 생과자 공지는 12/23 기준 미게시"
   ],
   "sources": [
     "https://www.kagizen.co.jp/pages/shops-honten",
@@ -17,6 +17,8 @@
     "https://www.kagizen.co.jp/blogs/news/12%E6%9C%881%E6%97%A5%E7%81%AB-12%E6%9C%8826%E6%97%A5%E5%9C%9F-%E8%B2%A9%E5%A3%B2%E3%81%AE%E7%94%9F%E8%8F%93%E5%AD%90%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-1",
     "https://www.kagizen.co.jp/blogs/news/2027%E5%B9%B4-%E8%BF%8E%E6%98%A5%E3%81%AE%E3%81%8A%E8%8F%93%E5%AD%90%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
     "https://www.kagizen.co.jp/blogs/news/%E6%9D%B1%E9%A2%A8%E3%81%AE%E3%81%B5%E3%81%8F-%E8%B2%A9%E5%A3%B2%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
-    "https://www.kagizen.co.jp/cdn/shop/files/shops-honten.pdf"
+    "https://www.kagizen.co.jp/cdn/shop/files/shops-honten.pdf",
+    "https://www.kagizen.co.jp/blogs/news/12%E6%9C%8827%E6%97%A5%E6%97%A5-1%E6%9C%8815%E6%97%A5%E9%87%91-%E8%B2%A9%E5%A3%B2%E3%81%AE%E7%94%9F%E8%8F%93%E5%AD%90%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6",
+    "https://www.kagizen.co.jp/blogs/news/2026%E5%B9%B4%E6%9C%AB-2027%E5%B9%B4%E5%A7%8B%E3%81%AE%E5%96%B6%E6%A5%AD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
   ]
 }

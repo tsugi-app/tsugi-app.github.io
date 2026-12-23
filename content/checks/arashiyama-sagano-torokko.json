@@ -1,11 +1,12 @@
 {
   "placeId": "arashiyama-sagano-torokko",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-22",
+  "recheckBy": "2026-12-29",
   "uncertain": [
-    "평소 운행 시각·운임은 공식 사이트에서 스크립트로 불러와 12/11 대조하지 못함(time table PDF만 있음) — 카드에는 쓰지 않음",
-    "12/30 이후 운행: 2026년 운행 예정 캘린더(2026/3/11판)에 12/30·31 겨울 운휴, 현행 차량은 12/29 은퇴, 새 차량 2027/3/1 데뷔. 2027년 1~2월 운행 캘린더는 12/11 기준 미게시",
+    "새 열차 값(운행 시작일·요금·판매·2027년 운행 달력)은 공식 10/23 보도자료 PDF(news/5535 첨부) 기준. 시각은 「変更となる場合があります」라 첫 열차만 note에 씀. 3/1 출발식 자세한 내용은 추후 공지",
+    "12/30 이후: 2026년 달력에 12/30·31 겨울 운휴, 2027년 운행 달력은 3월부터만 있어 1~2월은 운행 표기 자체가 없음(「운휴」라고 적은 문장은 찾지 못함)",
+    "12/24~29 도롯코 사가역 승강장 입장 제한은 12/22 공지(news/6346). クリスマス ロマンティック トレイン(12/19·20)은 끝나 note에서 뺌. 12/25 촬영회는 12/18 판매 마감이라 넣지 않음",
     "주소는 공식 역 안내(station/saga)의 「京都府京都市右京区嵯峨天龍寺車道町」(번지 없음). 좌표는 지명 검색(トロッコ嵯峨駅) 값 — 주소 검색 값과 약 80m 차이"
   ],
   "sources": [
@@ -16,6 +17,9 @@
     "https://www.sagano-kanko.co.jp/news/6040/",
     "https://www.sagano-kanko.co.jp/station/saga",
     "https://www.sagano-kanko.co.jp/train-info",
-    "https://www.sagano-kanko.co.jp/cms/wp-content/uploads/2026/03/2026年運転計画カレンダー4月11日臨時列車追加日本語-1.pdf"
+    "https://www.sagano-kanko.co.jp/cms/wp-content/uploads/2026/03/2026年運転計画カレンダー4月11日臨時列車追加日本語-1.pdf",
+    "https://www.sagano-kanko.co.jp/news/5535/",
+    "https://www.sagano-kanko.co.jp/cms/wp-content/uploads/2026/10/261023_1000_%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9.pdf",
+    "https://www.sagano-kanko.co.jp/news/6346/"
   ]
 }

@@ -1,16 +1,17 @@
 {
   "placeId": "harajuku-mil-gallery-jingumae",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-23",
+  "recheckBy": "2027-01-20",
   "uncertain": [
     "요크모크 행사(11/21~23) 종료로 소식 없음 — 화면에서 빠짐",
-    "11/25 검색에서 다음 일정으로 12/12~13 개인 사진전(유료·팬 대상, 정보 사이트 게시)만 확인 — 여행자 추천 대상이 아니라 소식으로 넣지 않음",
+    "12/23 PR TIMES에서 갤러리 이름으로 찾은 최신 행사는 호카론 양말 팝업 「だれでも合格ランド」(12/18~12/20)로 이미 끝남. 그 뒤 일정은 보도자료·검색에서 찾지 못함",
     "갤러리 공식 사이트는 찾지 못함"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000440.000012005.html",
     "https://yokumoku.co.jp/blogs/news/bs_261112_event_dag",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://prtimes.jp/main/html/rd/p/000000062.000076599.html"
   ]
 }

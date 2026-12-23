@@ -1,12 +1,13 @@
 {
   "placeId": "umeda-muse-m-hep-five",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-23",
+  "recheckBy": "2027-01-06",
   "uncertain": [
-    "HEP FIVE 매장 페이지(hepfive.jp/shop_list/detail/374)가 11/25 재확인 때 503 응답 — 운영사 보도자료 기준",
+    "HEP FIVE 공식 사이트(hepfive.jp, 첫 화면·매장 페이지 shop_list/detail/374)가 12/23 작업 환경에서 연결 시간 초과, 11/25엔 503 — 12/23에 다시 연 운영사 보도자료 기준. 편집자가 직접 열어 볼 곳",
     "취급 아티스트·상품 목록은 보도자료에 없음(「多彩なアイテムを展開予定」)",
-    "휴무일 미확인"
+    "휴무일 미확인",
+    "연말연시 영업 공지는 확인 못 함(HEP FIVE 사이트 연결 안 됨)"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000001.000185926.html",

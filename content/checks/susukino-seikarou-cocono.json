@@ -1,15 +1,18 @@
 {
   "placeId": "susukino-seikarou-cocono",
-  "checkedAt": "2026-11-25",
+  "checkedAt": "2026-12-23",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-23",
+  "recheckBy": "2027-01-20",
   "uncertain": [
-    "COCONO SUSUKINO 공식 사이트가 11/25 재확인 때 503 응답(11/12엔 접속 끊김) — 마켓 운영사(JR北海道フレッシュキヨスク) 보도자료 기준",
     "앉아서 먹을 자리 유무",
-    "한정 만두·생맥주 외 일반 메뉴 가격은 보도자료에 없음. 개업 기념 가격(11/19~23)은 끝남"
+    "COCONO SUSUKINO 공식 사이트가 12/23엔 열려 개점일·영업시간(10:00~21:00) 대조 완료. 연말연시 시간은 공지 그림의 「四季マルシェ」 줄 기준(가게 단독 표기는 없음)",
+    "한정 만두 외 일반 메뉴 가격은 보도자료·공식 사이트에 없음. 390엔은 보도자료의 할인 전 가격",
+    "가게 인스타그램은 로그인 화면만 나와 게시물을 못 봄(12/23)"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000065.000116975.html",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://cocono-susukino.jp/information/detail/87",
+    "https://cocono-susukino.jp/shopnews/detail/842"
   ]
 }
