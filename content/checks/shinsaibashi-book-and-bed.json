@@ -1,18 +1,19 @@
 {
   "placeId": "shinsaibashi-book-and-bed",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-29",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-30",
+  "recheckBy": "2027-01-12",
   "uncertain": [
-    "한정 메뉴는 12/23에도 공식 사이트 카페 메뉴·신사이바시 점포 페이지에 게시 없음 — 운영사 보도자료(판매 기간 11/2~12/31) 기준. 카페 영업시간은 공식 페이지와 일치",
-    "메뉴·가격은 재고·운영 사정으로 바뀔 수 있다고 보도자료에 명시",
-    "연말연시 영업·다음 한정 메뉴 공지는 12/23 공식 사이트·운영사 보도자료 목록에 없음. 12/31 뒤 소식이 없으면 화면에서 빠짐"
+    "한정 메뉴는 12/29에도 공식 신사이바시 페이지에 게시 없음 — 운영사 보도자료(판매 기간 11/2~12/31) 기준. 카페 영업시간은 공식 페이지와 일치",
+    "연말연시 영업·다음 한정 메뉴 공지는 12/29 공식 사이트·운영사 보도자료 목록에 없음(12/15 게시는 신주쿠점). 12/31 뒤 소식이 없으면 화면에서 빠짐",
+    "메뉴·가격은 재고·운영 사정으로 바뀔 수 있다고 보도자료에 명시"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000156.000153230.html",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://bookandbedtokyo.com/ja/shinsaibashi/",
     "https://bookandbedtokyo.com/cafe/",
-    "https://bookandbedtokyo.com/ja/"
+    "https://bookandbedtokyo.com/ja/",
+    "https://prtimes.jp/companyrdf.php?company_id=153230"
   ]
 }

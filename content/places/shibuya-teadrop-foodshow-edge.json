@@ -1,0 +1,24 @@
+{
+  "id": "shibuya-teadrop-foodshow-edge",
+  "name": {
+    "ko": "티드롭 도큐 푸드쇼 엣지점",
+    "ja": "TeaDrop. 東急フードショーエッジ店"
+  },
+  "hood": "shibuya",
+  "category": "food",
+  "tags": [
+    "food",
+    "goods"
+  ],
+  "geo": {
+    "lat": 35.657951,
+    "lng": 139.702316
+  },
+  "address": "東京都渋谷区渋谷2-24-12 渋谷スクランブルスクエア ショップ＆レストラン1階 東急フードショーエッジ内",
+  "official": "https://tea-drop.com/",
+  "image": {
+    "file": "shibuya-teadrop-foodshow-edge.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

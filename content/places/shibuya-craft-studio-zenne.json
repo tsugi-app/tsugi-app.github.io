@@ -1,0 +1,24 @@
+{
+  "id": "shibuya-craft-studio-zenne",
+  "name": {
+    "ko": "크래프트 스튜디오 젠네 시부야",
+    "ja": "Craft Studio ZENNE Shibuya"
+  },
+  "hood": "shibuya",
+  "category": "design",
+  "tags": [
+    "design",
+    "goods"
+  ],
+  "geo": {
+    "lat": 35.657223,
+    "lng": 139.696671
+  },
+  "address": "東京都渋谷区道玄坂1-18-5 VORT渋谷道玄坂 6F",
+  "official": "https://travelingjapan.com/experiences/1353927/",
+  "image": {
+    "file": "shibuya-craft-studio-zenne.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

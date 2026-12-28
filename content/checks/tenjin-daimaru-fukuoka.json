@@ -1,16 +1,17 @@
 {
   "placeId": "tenjin-daimaru-fukuoka",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-29",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-29",
+  "recheckBy": "2027-01-12",
   "uncertain": [
-    "LONDON BAKE GALLERY 팝업(~12/1) 종료로 소식 없음 — 화면에서 빠짐",
-    "공식 이벤트 목록(12/1)에 본관 B2 12월 팝업(菓子工房そらいろ·théomurata 등)이 있으나 이 카드 판단(런던 베이크 갤러리)과 달라 넣지 않음"
+    "공식 이벤트 목록(12/29)의 2027년 1월분은 히나 인형 판매(본관 7층, 12/28~2/23)뿐이라 넣지 않음. 1월 식품 팝업은 아직 미게시",
+    "LONDON BAKE GALLERY 팝업(~12/1) 종료로 소식 없음 — 화면에서 빠짐"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000036.000131021.html",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://www.daimaru-fukuoka.jp/",
-    "https://www.daimaru-fukuoka.jp/eventinformation/"
+    "https://www.daimaru-fukuoka.jp/eventinformation/",
+    "https://www.daimaru-fukuoka.jp/eventinformation/index_yearmonth-2027-01.html"
   ]
 }

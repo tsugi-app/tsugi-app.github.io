@@ -1,0 +1,24 @@
+{
+  "id": "odori-aoao-sapporo",
+  "name": {
+    "ko": "아오아오 삿포로",
+    "ja": "AOAO SAPPORO"
+  },
+  "hood": "odori",
+  "category": "walk",
+  "tags": [
+    "walk",
+    "design"
+  ],
+  "geo": {
+    "lat": 43.057949,
+    "lng": 141.3535
+  },
+  "address": "北海道札幌市中央区南2条西3丁目20 moyuk SAPPORO 4〜6階",
+  "official": "https://aoao-sapporo.blue/",
+  "image": {
+    "file": "odori-aoao-sapporo.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

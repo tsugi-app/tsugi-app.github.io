@@ -1,0 +1,23 @@
+{
+  "id": "shinjuku-horumon-chuka-ishii",
+  "name": {
+    "ko": "신주쿠 호르몬 중화 이시이",
+    "ja": "新宿ホルモン中華 い志井"
+  },
+  "hood": "shinjuku",
+  "category": "food",
+  "tags": [
+    "food"
+  ],
+  "geo": {
+    "lat": 35.691128,
+    "lng": 139.706589
+  },
+  "address": "東京都新宿区新宿3-9-3 高盛第8ビル2階",
+  "official": null,
+  "image": {
+    "file": "shinjuku-horumon-chuka-ishii.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}
