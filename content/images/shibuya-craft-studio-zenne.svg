@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>shibuya-craft-studio-zenne</title>
+<desc>
+모티프: 나란히 놓인 나무 젓가락 한 벌과 가운데 무늬가 남은 동전 반지 하나
+근거: take.why "나무를 대패로 깎아 젓가락을 만들거나 옛 동전으로 반지를 만들어", place.category design
+피한 것: 브랜드 로고, 특정 나라 동전의 도안·글자, 대패의 실제 모습
+제작: Claude Opus 5.6 · 2026-12-29
+</desc>
+<rect width="1200" height="900" fill="#e3e6ec"/>
+<g transform="rotate(18 420 450)" stroke="#233c74" stroke-width="20" stroke-linejoin="round"><path d="M300 150 H372 L352 764 H320 Z" fill="#5873b5"/><path d="M430 150 H502 L482 764 H450 Z" fill="#c3d1ec"/><path d="M302 210 H370 M432 210 H500" fill="none"/></g>
+<ellipse cx="800" cy="500" rx="210" ry="220" fill="#233c74"/>
+<ellipse cx="800" cy="470" rx="130" ry="130" fill="#e3e6ec"/>
+<path d="M622 580 Q800 720 978 580" fill="none" stroke="#c99a2e" stroke-width="30" stroke-linecap="round" stroke-dasharray="2 58"/>
+</svg>

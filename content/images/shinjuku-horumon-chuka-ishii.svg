@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>shinjuku-horumon-chuka-ishii</title>
+<desc>
+모티프: 불꽃 위에 놓인 손잡이 달린 중화 냄비 하나와 김 한 줄기
+근거: take.differsFrom "중화 조리법과 양념으로 내고", place.category food
+피한 것: 가게 로고, 확인되지 않은 메뉴(곱창 요리 모습), 꼬치구이
+제작: Claude Opus 5.6 · 2026-12-29
+</desc>
+<rect width="1200" height="900" fill="#e7e3ea"/>
+<path d="M560 300 Q500 240 560 190 T560 140" fill="none" stroke="#5873b5" stroke-width="34" stroke-linecap="round"/>
+<path d="M820 372 L1030 300" stroke="#233c74" stroke-width="54" stroke-linecap="round"/>
+<path d="M220 380 H880 C870 560 720 640 550 640 C380 640 230 560 220 380 Z" fill="#233c74"/>
+<ellipse cx="550" cy="380" rx="330" ry="62" fill="#5873b5" stroke="#233c74" stroke-width="22"/>
+<ellipse cx="550" cy="388" rx="210" ry="30" fill="#c3d1ec"/>
+<path d="M400 764 Q360 710 410 660 Q430 700 460 690 Q480 730 460 764 Z M640 764 Q620 720 640 690 Q670 700 690 660 Q740 710 700 764 Z" fill="#5873b5"/>
+<path d="M495 764 Q470 710 550 656 Q630 710 605 764 Z" fill="#c99a2e"/>
+</svg>

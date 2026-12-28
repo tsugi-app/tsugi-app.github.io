@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>shibuya-teadrop-foodshow-edge</title>
+<desc>
+모티프: 찻잎 한 장을 얹은 둥근 케이크 한 조각과 받침 접시
+근거: take.why "홍차 잎을 반죽에 넣은 케이크와 쿠키", place.category food
+피한 것: 브랜드 로고·포장, 시부야점 판매를 확인하지 못한 물방울 모양 대표 케이크
+제작: Claude Opus 5.6 · 2026-12-29
+</desc>
+<rect width="1200" height="900" fill="#e3e6ec"/>
+<ellipse cx="600" cy="680" rx="430" ry="70" fill="#233c74"/>
+<ellipse cx="600" cy="664" rx="350" ry="40" fill="#c3d1ec"/>
+<path d="M310 440 L350 650 Q600 710 850 650 L890 440 Z" fill="#5873b5" stroke="#233c74" stroke-width="22" stroke-linejoin="round"/>
+<path d="M430 480 L448 660 M600 490 V672 M770 480 L752 660" stroke="#233c74" stroke-width="22" stroke-linecap="round"/>
+<ellipse cx="600" cy="430" rx="300" ry="92" fill="#faf8f4" stroke="#233c74" stroke-width="22"/>
+<path d="M440 400 C500 230 660 170 780 190 C780 320 680 430 520 420 Z" fill="#233c74"/>
+<path d="M470 410 Q600 330 710 250" fill="none" stroke="#c99a2e" stroke-width="22" stroke-linecap="round"/>
+</svg>

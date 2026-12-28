@@ -1,10 +1,10 @@
 {
   "placeId": "shibuya-mr-men-coffee-stand",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-29",
   "checkedBy": "claude",
-  "recheckBy": "2027-01-01",
+  "recheckBy": "2027-01-26",
   "uncertain": [
-    "しぶちか 공식 사이트 매장 목록엔 12/4 기준으로도 없음(커피 매장은 ありいづみ珈琲焙煎만 게시) — 운영사(Coffee Supreme Japan) 보도자료와 산리오 공식 발표로 날짜·주소·시간 대조, 12/4 값 변경 없음",
+    "12/29 しぶちか 공식 매장 목록 14번에 게시 확인. 영업시간은 운영사 보도자료 기준이고 연말연시 휴무 안내는 찾지 못함",
     "메뉴 가격은 공식 발표에도 없음",
     "정기 휴무일 미확인"
   ],
@@ -12,6 +12,7 @@
     "https://prtimes.jp/main/html/rd/p/000000022.000043018.html",
     "https://corporate.sanrio.co.jp/news/20261105.html",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
-    "https://www.shibuchika.jp/"
+    "https://www.shibuchika.jp/",
+    "https://shibuchika.jp/?page_id=31"
   ]
 }

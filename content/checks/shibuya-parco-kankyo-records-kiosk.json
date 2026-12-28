@@ -1,17 +1,18 @@
 {
   "placeId": "shibuya-parco-kankyo-records-kiosk",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-29",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-29",
+  "recheckBy": "2027-01-12",
   "uncertain": [
-    "매장 영업시간(파르코 매장 페이지에 없음, 파르코 기본 11:00~21:00)",
-    "渋谷PARCO 공식 사이트는 12/1 「サーバメンテナンス中」 화면만 나와 대조 못 함 — 편집자가 직접 열어 볼 곳 — 영업 중인지는 파르코 보도자료(접속 확인) 기준"
+    "渋谷PARCO 공식 사이트는 12/29에도 503 「サーバメンテナンス中」 화면만 나와 매장 페이지·연말연시 영업을 대조 못 함 — 편집자가 직접 열어 볼 곳. 파르코 보도자료 목록(12/25 게시까지)에 이 매장 변경 소식 없음",
+    "매장 영업시간(파르코 매장 페이지에 없음, 파르코 기본 11:00~21:00)"
   ],
   "sources": [
     "https://shibuya.parco.jp/shop/detail/?cd=031589",
     "https://prtimes.jp/main/html/rd/p/000004148.000003639.html",
     "https://shibuya.parco.jp/page/2026new-renewal/",
     "https://shibuya.parco.jp/page/guide/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://prtimes.jp/companyrdf.php?company_id=3639"
   ]
 }

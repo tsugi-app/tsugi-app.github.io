@@ -1,0 +1,16 @@
+{
+  "placeId": "shibuya-teadrop-foodshow-edge",
+  "checkedAt": "2026-12-29",
+  "checkedBy": "claude",
+  "recheckBy": "2027-01-14",
+  "uncertain": [
+    "개점일·시간·가격은 운영사(BAKE) 보도자료 기준. 브랜드 사이트(12/29)의 상품 가격과 일치, 시부야점 게시는 아직 확인하지 못함",
+    "브랜드 대표 상품 「ティードロップケーキ」는 일부 점포에서만 팔아 시부야점 판매 여부를 몰라 쓰지 않음",
+    "휴무는 「館に準ずる」. 좌표는 주소 검색(渋谷二丁目24番12号) 값"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000335.000014043.html",
+    "https://tea-drop.com/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}

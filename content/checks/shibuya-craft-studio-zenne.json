@@ -1,0 +1,18 @@
+{
+  "placeId": "shibuya-craft-studio-zenne",
+  "checkedAt": "2026-12-29",
+  "checkedBy": "claude",
+  "recheckBy": "2027-01-26",
+  "uncertain": [
+    "체험료·정원·영업시간·당일 참가는 운영사(Mediabound) 보도자료 기준. 예약 사이트(12/29)와 주소·소요 시간·30분 간격 회차 일치, 예약 사이트 언어 표기는 English만(본문은 영어·일본어)",
+    "현금 불가는 젓가락 체험 예약 페이지에만 확인 — 반지 쪽은 미확인",
+    "휴무일·연말연시 영업 표기 없음. 예약 사이트에는 12/30 회차가 열려 있음",
+    "고급 목재·각인·희귀 동전은 추가 요금이나 금액 표기 없음"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000035.000181480.html",
+    "https://travelingjapan.com/experiences/1353927/",
+    "https://travelingjapan.com/experiences/1382225/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}

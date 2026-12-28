@@ -1,13 +1,12 @@
 {
   "placeId": "omotesando-farmers-market-unu",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-29",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-29",
+  "recheckBy": "2027-01-05",
   "uncertain": [
-    "정기 개최는 공식 사이트 소개(「毎週末土日、年間ほぼ休むことなく開催」), 첫 화면 「毎週土日 10時-16時 開催」 기준",
-    "12/26~27 소식은 공식 첫 화면(12/23)과 FOOD TO THE PEOPLE 2026 안내(12/21 게시) 기준. 27일이 올해 마지막인 것은 안내의 「2026年も最終開催日」·「2026年を締めくくる」. 음식 나눔 시작 시간·메뉴·수량은 출처에 없음",
-    "2027년 첫 개최일(1/2~3에 쉬는지)은 12/23 첫 화면·뉴스·이벤트 페이지에 공지 없음 — 첫 화면이 다음 주로 바뀌는 12/29 무렵에 다시 볼 것",
-    "연간 일정에 2027년 1월 「Tokyo Coffee Festival」이 있으나 날짜가 없어 소식으로 넣지 않음"
+    "2027년 첫 개최일(1/2~3에 쉬는지)은 12/29에도 공지 없음 — 첫 화면은 아직 12/26·27 안내. 연초에 다시 볼 것",
+    "Tokyo Coffee Festival(1/30~31)은 공식 사이트 개요와 파머스 마켓 뉴스로 날짜·장소 대조, 시간·무료 입장은 행사 사이트 기준. 시음 티켓 가격은 확인하지 않아 note에 쓰지 않음",
+    "정기 개최는 공식 사이트 소개(「毎週末土日、年間ほぼ休むことなく開催」), 첫 화면 「毎週土日 10時-16時 開催」 기준"
   ],
   "sources": [
     "https://farmersmarkets.jp/",
@@ -16,6 +15,7 @@
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://farmersmarkets.jp/news/",
     "https://farmersmarkets.jp/events/food-to-the-people/",
-    "https://farmersmarkets.jp/food-to-the-people-2026/"
+    "https://farmersmarkets.jp/food-to-the-people-2026/",
+    "https://tokyocoffeefestival.co/"
   ]
 }

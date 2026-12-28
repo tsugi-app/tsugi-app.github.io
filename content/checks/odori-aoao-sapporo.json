@@ -1,0 +1,21 @@
+{
+  "placeId": "odori-aoao-sapporo",
+  "checkedAt": "2026-12-29",
+  "checkedBy": "claude",
+  "recheckBy": "2027-01-26",
+  "uncertain": [
+    "雪ミク 행사의 기간·시간·메뉴와 굿즈 가격은 운영사(青々) 보도자료 기준, 공식 사이트 첫 화면·새 소식에도 행사 게시 확인",
+    "새해 붓글씨 행사(1/2~7)는 공식 새 소식(12/28) 기준. 펭귄 후쿠부쿠로는 9개뿐이라 note에 쓰지 않음",
+    "요금은 공식 요금 페이지(12/29) 값이나 「料金カレンダー」가 따로 있어 날짜에 따라 다를 수 있음 — 달력은 대조 못 함",
+    "공식 역 안내가 「大通」역 도보 3분이라 동네는 오도리로 둠",
+    "좌표는 주소 검색(南二条西三丁目) 대표점이라 건물 위치와 조금 다를 수 있음"
+  ],
+  "sources": [
+    "https://prtimes.jp/main/html/rd/p/000000106.000112370.html",
+    "https://aoao-sapporo.blue/",
+    "https://aoao-sapporo.blue/ticket/",
+    "https://aoao-sapporo.blue/all/41852/",
+    "https://aoao-sapporo.blue/actoflove26-27/",
+    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+  ]
+}

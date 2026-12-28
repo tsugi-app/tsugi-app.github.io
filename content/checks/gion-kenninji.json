@@ -1,9 +1,10 @@
 {
   "placeId": "gion-kenninji",
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-29",
   "checkedBy": "claude",
-  "recheckBy": "2026-12-28",
+  "recheckBy": "2027-01-26",
   "uncertain": [
+    "연말연시 관람(쉬지 않음, 10:00~16:30 접수)은 12/20 공지(news/?p=188). 12/31 제야의 종 중지(12/25 공지)·1월 좌선회 휴지·사경 체험 휴지는 관람과 별개라 note에 쓰지 않음",
     "법요·행사로 관람을 쉬는 날이 공지로만 올라옴(정기 휴무 표기 없음)",
     "절 안에 전시된 풍신뇌신도가 복제본인지는 공식 페이지에 직접 쓰여 있지 않음 — 원본 기탁 사실만 적음"
   ],
@@ -13,6 +14,8 @@
     "https://www.kenninji.jp/property/",
     "https://www.kenninji.jp/news/?p=2352",
     "https://www.kenninji.jp/news/?p=1512",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.kenninji.jp/news/",
+    "https://www.kenninji.jp/news/?p=188"
   ]
 }
