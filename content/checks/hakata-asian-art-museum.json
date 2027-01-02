@@ -1,9 +1,11 @@
 {
   "placeId": "hakata-asian-art-museum",
-  "checkedAt": "2026-12-11",
+  "checkedAt": "2027-01-02",
   "checkedBy": "claude",
-  "recheckBy": "2027-01-05",
+  "recheckBy": "2027-01-25",
   "uncertain": [
+    "1/2 공식 사이트 재대조: 남아시아 특별편(~1/11)·MAPPA EXPO(1/30~3/28)·동남아시아편(2/4~8/29)의 기간·관람료·휴관일 그대로",
+    "「アートアジア福岡2027」은 2027년 9~12월 예정으로만 발표돼 아직 넣지 않음",
     "전시 사진 촬영 가능 여부(전시 페이지에 표기 없음, 12/11 재확인)",
     "좌표는 지리원 주소 검색이 블록(下川端町3番) 단위까지만 일치",
     "MAPPA EXPO 관람료는 공식 페이지에 없음(12/11 재확인)"
@@ -14,6 +16,7 @@
     "https://faam.city.fukuoka.lg.jp/about/concept/",
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://faam.city.fukuoka.lg.jp/exhibition/27728/",
-    "https://faam.city.fukuoka.lg.jp/exhibition/26081/"
+    "https://faam.city.fukuoka.lg.jp/exhibition/26081/",
+    "https://faam.city.fukuoka.lg.jp/topics/28194/"
   ]
 }

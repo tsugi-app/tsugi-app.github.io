@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<title>shinjuku-plaza-tokyo-plus</title>
+<desc>
+모티프: 자판기 그림이 찍힌 기념품 쇼핑백
+근거: take.why "편의점과 자판기를 그린 도쿄 기념품", place.category goods
+피한 것: PLAZA·캔메이크·BAGGU 로고와 제품(상표·기간 한정 팝업), Fantasista Utamaro 작품, 마루이 건물 외관, 글자
+제작: Claude Opus 5.6 · 2027-01-02
+</desc>
+<rect width="1200" height="900" fill="#e7e3ea"/>
+<path d="M460 300 V230 Q460 150 600 150 Q740 150 740 230 V300" fill="none" stroke="#5873b5" stroke-width="34" stroke-linecap="round"/>
+<path d="M320 284 L884 276 L916 756 L288 762 Z" fill="#233c74" stroke="#233c74" stroke-width="16" stroke-linejoin="round"/>
+<rect x="450" y="350" width="300" height="350" rx="16" fill="#c3d1ec"/>
+<rect x="484" y="384" width="232" height="150" rx="8" fill="#faf8f4"/>
+<rect x="504" y="410" width="50" height="100" rx="10" fill="#5873b5"/>
+<rect x="575" y="410" width="50" height="100" rx="10" fill="#c99a2e"/>
+<rect x="646" y="410" width="50" height="100" rx="10" fill="#5873b5"/>
+<rect x="484" y="604" width="232" height="62" rx="8" fill="#233c74"/>
+</svg>

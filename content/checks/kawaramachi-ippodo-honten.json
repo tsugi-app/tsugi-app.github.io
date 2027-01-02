@@ -1,13 +1,14 @@
 {
   "placeId": "kawaramachi-ippodo-honten",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2027-01-02",
   "checkedBy": "claude",
-  "recheckBy": "2027-01-06",
+  "recheckBy": "2027-01-08",
   "uncertain": [
+    "1/4~1/7 하나비라모치 세트를 1/2에 추가(12/24자 공식 공지). 그 나흘 동안 新春 말차에 평소 과자를 함께 파는지는 적혀 있지 않음",
+    "1/2 공식 공지 목록 제목에 교토 본점의 1월 「味みの日」·1/8 뒤 다실 메뉴 게시 없음. 첫 화면은 大福茶·新春 말차 「発売中」",
     "다실 메뉴 가격(新春 말차·大福茶 말고는 미확인), 12/29·30 「抹茶と阿闍梨餅のセット」 가격 표기 없음",
     "大福茶 다실 메뉴 종료일·수량 표기 없음",
-    "新春 말차는 「１月上旬頃まで。なくなり次第終了」뿐이라 limited 대신 new로 둠 — 1월 초순 재확인 때 끝났으면 소식을 닫을 것",
-    "연말연시 영업은 공식 공지(12/1자) 12/23 재대조. 1월 「味みの日」(교토 본점)·1월 다실 메뉴 공지는 12/23 현재 없음(1·2월 催事 공지는 백화점 행사뿐)"
+    "新春 말차는 「１月上旬頃まで。なくなり次第終了」뿐이라 limited 대신 new로 둠 — 1월 초순 재확인 때 끝났으면 소식을 닫을 것"
   ],
   "sources": [
     "https://www.ippodo-tea.co.jp/pages/store-kyoto?view=store-detail",
@@ -16,6 +17,7 @@
     "https://www.ippodo-tea.co.jp/blogs/news/kabokumenu_20261115",
     "https://www.ippodo-tea.co.jp/blogs/news/winter-holiday-2026-2027",
     "https://www.ippodo-tea.co.jp/blogs/news/ajiminohi_202612",
-    "https://www.ippodo-tea.co.jp/blogs/news/kabokumenu_20261201"
+    "https://www.ippodo-tea.co.jp/blogs/news/kabokumenu_20261201",
+    "https://www.ippodo-tea.co.jp/blogs/news/kabokumenu_20270104"
   ]
 }

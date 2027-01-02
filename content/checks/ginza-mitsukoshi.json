@@ -1,12 +1,13 @@
 {
   "placeId": "ginza-mitsukoshi",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2027-01-02",
   "checkedBy": "claude",
-  "recheckBy": "2027-01-05",
+  "recheckBy": "2027-01-15",
   "uncertain": [
-    "크리스마스 케이크(12/23~12/25)는 12/23 운영사(三越伊勢丹ホールディングス) 보도자료와 재대조, 값 그대로. 일부 브랜드는 12/22까지 본관 지하 2층에서 먼저 판다고 하나 브랜드마다 달라 note에 넣지 않음",
-    "다음 소식으로 「たべっ子どうぶつLAND」 팝업(2027/1/6~1/18)을 12/23에 추가 — ギンビス와 기획사 TWIN PLANET 보도자료(둘 다 12/23)의 기간·층·시간·가격 일치. 미쓰코시 쪽 안내(mistore.jp/shopping/event/ginza_e/tabekkoland_51)는 열리지 않아 대조 못 함",
-    "긴자 미쓰코시 사이트(mistore.jp)는 12/23에도 연결 시간 초과로 열리지 않음 — 연말연시 휴업·새해 첫 영업일 미확인, official은 비워 둠. 편집자가 직접 열어 볼 곳",
+    "긴자 미쓰코시 사이트는 curl에는 응답하지 않지만 1/2에 브라우저로 열림 — official을 점포 페이지로 채움. 평소 10:00~20:00(층마다 다름), 1/15는 15:30~20:00",
+    "「たべっ子どうぶつLAND」(1/6~1/18)는 1/2 미쓰코시 행사 페이지와 대조: 기간·층·마지막 날 17시·1/15 시간·ハッピーバッグ 5,500엔·스티커 726엔(1/9~)·이름 스티커 500엔·인사 시각 일치",
+    "「銀座スイーツコレクション 2027」(1/20~2/14)을 1/2에 추가 — 미쓰코시 행사 페이지 기준. 행사장 시간은 점포 영업시간으로 적음. 출점 브랜드·가격은 쓰지 않음, 1/20 입장 방법 안내(별도 페이지)는 읽지 않음",
+    "1/2 공식 목록에서 넣지 않은 것: PRADA 팝업(~1/5), フランク ミュラー×헬로키티(1/6~1/12, 한정 시계 2,673,000엔), 겨울 클리어런스(1/2~1/12)",
     "굿즈 팝업이 들어와 태그에 goods를 더함(12/23)",
     "좌표는 주소 검색(銀座四丁目6番16号) 값"
   ],
@@ -16,6 +17,9 @@
     "https://msearch.gsi.go.jp/address-search/AddressSearch",
     "https://hotel-chinzanso-tokyo.jp/page/popup_ginzamitsukoshi/",
     "https://prtimes.jp/main/html/rd/p/000000097.000137275.html",
-    "https://prtimes.jp/main/html/rd/p/000001032.000025517.html"
+    "https://prtimes.jp/main/html/rd/p/000001032.000025517.html",
+    "https://www.mistore.jp/store/ginza.html",
+    "https://www.mistore.jp/shopping/event/ginza_e/tabekkoland_51",
+    "https://www.mistore.jp/shopping/event/ginza_e/sweets_collection_51"
   ]
 }
