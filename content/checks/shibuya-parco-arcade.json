@@ -1,11 +1,12 @@
 {
   "placeId": "shibuya-parco-arcade",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2027-01-02",
   "checkedBy": "claude",
-  "recheckBy": "2027-01-06",
+  "recheckBy": "2027-01-16",
   "uncertain": [
+    "渋谷PARCO 공식 사이트(shibuya.parco.jp)는 1/2에도 503 「サーバメンテナンス」 화면이라 대조 못 함 — 편집자가 직접 열어 볼 곳",
+    "1/2 레이더 W53 후보와 웹 검색에서 다음 ARCADE 팝업을 찾지 못함",
     "SANDY LIANG 팝업(11/20~29) 종료로 소식 없음 — 화면에서 빠짐",
-    "渋谷PARCO 공식 사이트(shibuya.parco.jp)는 12/5·12/11에 이어 12/23에도 503 「サーバメンテナンス」 화면만 나와 대조 못 함 — 편집자가 직접 열어 볼 곳",
     "다음 ARCADE 팝업: 12/23 레이더 후보와 웹 검색에서 찾지 못함. 레이더의 渋谷PARCO 팝업은 5F CORE(BLOFFFu)·1F DAIROKKAN(AGNI, 2027/1/3~1/12)로 ARCADE와 다른 공간이라 넣지 않음",
     "레이더 W49의 「Heaven by Marc Jacobs」(12/1~8)는 1F POP UP SPACE 「GATE」라 ARCADE(SANDY LIANG 보도자료의 「ポップアップスペース ARCADE」)와 다른 공간 — 이 카드에 넣지 않음",
     "좌표는 渋谷PARCO 건물 기준(다른 파르코 카드와 같음)"

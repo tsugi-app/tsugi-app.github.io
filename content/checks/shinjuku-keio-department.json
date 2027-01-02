@@ -1,12 +1,12 @@
 {
   "placeId": "shinjuku-keio-department",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2027-01-02",
   "checkedBy": "claude",
-  "recheckBy": "2027-01-05",
+  "recheckBy": "2027-01-07",
   "uncertain": [
+    "1/2 에키벤 특설 페이지가 공개돼 대조: 기간 1/6~1/24, 도시락마다 하루 판매 예정 수량과 회장 기둥 번호 게시(예: 厚岸駅 かきほたてよくばり弁当 1,950엔, 宮島口駅 あなごめし 2,700엔은 1/18부터). 품절·지연 정보 페이지는 아직 「近日公開」. 개점 전 줄 안내(topics/007469)를 note에 더함",
+    "SNOWS(~1/6)는 1/2 공식 안내 재대조, 변경 없음. 끝나면 take를 에키벤 대회 중심으로 고칠 것",
     "ぴよりん(1/18~20)은 12/29에 운영사(ジェイアール東海フードサービス) 보도자료로 추가 — 백화점 첫 화면에도 같은 기간의 정리권 안내(topics/007478)가 걸려 있음. 나머지 값은 12/23 확인 그대로, 駅弁 목록은 12/29에도 「近日公開」",
-    "게이오백화점 SNOWS 안내 페이지(12/23 재대조): 기간·MB층·1/1 휴관·정리권 방식·구매 제한·가격 그대로. 「雪まくら」는 간토에서 이 매장 한정(take에서는 뺌)",
-    "영업시간 페이지(12/23)로 12/24·25(B1~2F 21시까지)·12/31(MB층 9:30~18:00) 확인. 1/2 9:30~18:00은 보도자료 값",
     "에키벤 대회: 공식 특설 페이지(12/23)엔 장소·시간·17시 폐장일만 있고 기간 1/6~1/24는 신주쿠점 첫 화면과 백화점 보도자료에서 확인. 출점 업체·판매 도시락·정리권 여부는 12/25 저녁 특설 페이지 공개 뒤 확인할 것",
     "「大プロレス展」(12/18~1/4)·신춘 복주머니(1/2~)도 첫 화면에 있으나 카드 성격(먹거리)과 달라 넣지 않음",
     "좌표는 주소 검색(西新宿一丁目1番) 대표점"
@@ -20,6 +20,9 @@
     "https://www.keionet.com/info/shinjuku/ekiben2027/",
     "https://digitalpr.jp/r/149589",
     "https://prtimes.jp/main/html/rd/p/000000274.000124425.html",
-    "https://www.keionet.com/info/shinjuku/topics/007478.html"
+    "https://www.keionet.com/info/shinjuku/topics/007478.html",
+    "https://www.keionet.com/info/shinjuku/ekiben2027/ekiben.html",
+    "https://www.keionet.com/info/shinjuku/ekiben2027/kaijyo.html",
+    "https://www.keionet.com/info/shinjuku/topics/007469.html"
   ]
 }

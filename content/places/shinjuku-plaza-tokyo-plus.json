@@ -1,0 +1,24 @@
+{
+  "id": "shinjuku-plaza-tokyo-plus",
+  "name": {
+    "ko": "플라자 도쿄 플러스 신주쿠점",
+    "ja": "PLAZA TOKYO+ 新宿店"
+  },
+  "hood": "shinjuku",
+  "category": "goods",
+  "tags": [
+    "goods",
+    "cafe"
+  ],
+  "geo": {
+    "lat": 35.691158,
+    "lng": 139.703949
+  },
+  "address": "東京都新宿区新宿3-30-13 新宿マルイ 本館 B1F",
+  "official": "https://www.plazastyle.com/contents/tokyoplus/",
+  "image": {
+    "file": "shinjuku-plaza-tokyo-plus.svg",
+    "credit": "츠기 일러스트 (Claude Opus 제작)",
+    "license": "츠기 자체 제작"
+  }
+}

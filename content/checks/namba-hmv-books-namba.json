@@ -1,19 +1,21 @@
 {
   "placeId": "namba-hmv-books-namba",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2027-01-02",
   "checkedBy": "claude",
-  "recheckBy": "2027-01-06",
+  "recheckBy": "2027-01-05",
   "uncertain": [
+    "HMV 사이트는 12/24~1/4 점검 중이라 1/2에 매장 페이지를 못 봄 — 점검이 끝나면 「ラブライブ！サンシャイン!!」 난바 팝업(12/4 매장 페이지 기준 1/13~1/31)을 다시 확인하고 소식으로 쓸 것",
+    "건물(なんばマルイ)은 12/31~1/3 휴업, 1/4부터 11:00~20:00 — 마루이 공식 연말연시 안내(1/2 확인)",
     "HMV 매장 페이지(12/4, 접속됨)에 ART OF MIKU 팝업 게시 없음 — 주최사(W.creation) 보도자료 기준, 12/4 재대조 값 변경 없음. 12/6 종료 뒤엔 소식 없음 — 화면에서 빠지고 편집 추천으로 남음",
     "다음 소식 후보(매장 페이지 POP UP 목록, 12/4): 「ラブライブ！サンシャイン!!」×HMV POP UP SHOP 난바 2027/1/13~1/31(hmv.co.jp/news/article/261008147/), クリィミーマミ 팝업 난바 2027/3/19~3/31(…/261109107/). ReGLOSS 팝업은 12/6 종료라 쓰지 않음. 12/7~1/12 사이 난바 팝업은 찾지 못함 — 1월 재확인 때 러브라이브 팝업을 카드로 쓸지 정함",
     "caseplay 케이스 말고는 굿즈 품목·가격이 보도자료에 없음, 구매 수량 제한·정리권 여부도 적혀 있지 않음",
-    "휴무일·연말연시 영업은 매장 페이지에 없음(영업시간 11:00~20:00만 게시)",
     "좌표는 難波三丁目8番9号 대표점"
   ],
   "sources": [
     "https://prtimes.jp/main/html/rd/p/000000014.000170915.html",
     "https://artofmiku.com/exhibition/pus_hmv2026",
     "https://www.hmv.co.jp/fl/34/73/1/",
-    "https://msearch.gsi.go.jp/address-search/AddressSearch"
+    "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    "https://www.0101.co.jp/announce/"
   ]
 }
